@@ -1,0 +1,431 @@
+# Blog posts, newest first / Entradas del blog, de la más reciente a la más antigua
+
+287 entradas publicadas en https://manuherran.com.
+
+- **Hypotheses with an immune system: when the objection is passed off as confirmation (2026)**
+  - EN: [Hypotheses with an immune system: when the objection is passed off as confirmation](posts/2026/2026-12-13-hypotheses-with-an-immune-system/index.md) (https://manuherran.com/hypotheses-with-an-immune-system/)
+  - ES: [Hipótesis con sistema inmune: cuando la objeción se presenta como confirmación](posts/2026/2026-12-13-hipotesis-con-sistema-inmune/index.md) (https://manuherran.com/hipotesis-con-sistema-inmune/)
+- **Nothing feeds on our suffering. Believing that something does causes it (2026)**
+  - EN: [Nothing feeds on our suffering. Believing that something does causes it](posts/2026/2026-12-12-nothing-feeds-on-our-suffering-believing-that-something-does-causes-it/index.md) (https://manuherran.com/nothing-feeds-on-our-suffering-believing-that-something-does-causes-it/)
+  - ES: [Nadie se alimenta de nuestro sufrimiento. Creer que sí, lo causa](posts/2026/2026-12-12-nadie-se-alimenta-de-nuestro-sufrimiento-creer-que-si-lo-causa/index.md) (https://manuherran.com/nadie-se-alimenta-de-nuestro-sufrimiento-creer-que-si-lo-causa/)
+- **Suffering-focused ethics is written mostly by men, and mostly in English (2026)**
+  - EN: [Suffering-focused ethics is written mostly by men, and mostly in English](posts/2026/2026-12-07-suffering-focused-ethics-is-written-mostly-by-men-and-mostly-in-english/index.md) (https://manuherran.com/suffering-focused-ethics-is-written-mostly-by-men-and-mostly-in-english/)
+  - ES: [La ética centrada en el sufrimiento la escriben, sobre todo, hombres y en inglés](posts/2026/2026-12-07-la-etica-centrada-en-el-sufrimiento-la-escriben-sobre-todo-hombres-y-en-ingles/index.md) (https://manuherran.com/la-etica-centrada-en-el-sufrimiento-la-escriben-sobre-todo-hombres-y-en-ingles/)
+- **Pain, that defective mechanism (2026)**
+  - EN: [Pain, that defective mechanism](posts/2026/2026-12-07-pain-that-defective-mechanism/index.md) (https://manuherran.com/pain-that-defective-mechanism/)
+  - ES: [El dolor, ese mecanismo defectuoso](posts/2026/2026-12-07-el-dolor-ese-mecanismo-defectuoso/index.md) (https://manuherran.com/el-dolor-ese-mecanismo-defectuoso/)
+- **Listening to heavy metal is not a crime (2026)**
+  - EN: [Listening to heavy metal is not a crime](posts/2026/2026-11-06-listening-to-heavy-metal-is-not-a-crime/index.md) (https://manuherran.com/listening-to-heavy-metal-is-not-a-crime/)
+  - ES: [Escuchar heavy metal no es un crimen](posts/2026/2026-11-06-escuchar-heavy-metal-no-es-un-crimen/index.md) (https://manuherran.com/escuchar-heavy-metal-no-es-un-crimen/)
+- **I Hate Contact Forms Too (2026)**
+  - EN: [I Hate Contact Forms Too](posts/2026/2026-11-01-i-hate-contact-forms-too/index.md) (https://manuherran.com/i-hate-contact-forms-too/)
+  - ES: [Yo también odio los formularios de correo](posts/2026/2026-11-01-yo-tambien-odio-los-formularios-de-correo/index.md) (https://manuherran.com/yo-tambien-odio-los-formularios-de-correo/)
+- **Suffering-First Initiatives. Different Ways of Organizing Around Suffering (2026)**
+  - EN: [Suffering-First Initiatives. Different Ways of Organizing Around Suffering](posts/2026/2026-09-29-suffering-first-initiatives-different-ways-of-organizing-around-suffering/index.md) (https://manuherran.com/suffering-first-initiatives-different-ways-of-organizing-around-suffering/)
+  - ES: [Iniciativas Suffering First. Las distintas formas de organizarse frente al sufrimiento](posts/2026/2026-09-29-iniciativas-suffering-first-las-distintas-formas-de-organizarse-frente-al-sufrimiento/index.md) (https://manuherran.com/iniciativas-suffering-first-las-distintas-formas-de-organizarse-frente-al-sufrimiento/)
+  - FR: [Initiatives Suffering First. Les différentes manières de s’organiser face à la souffrance](posts/2026/2026-09-29-initiatives-suffering-first-les-differentes-manieres-de-sorganiser-face-a-la-souffrance/index.md) (https://manuherran.com/initiatives-suffering-first-les-differentes-manieres-de-sorganiser-face-a-la-souffrance/)
+- **When the Diagnosis Becomes the Goal (2026)**
+  - EN: [When the Diagnosis Becomes the Goal](posts/2026/2026-09-29-when-the-diagnosis-becomes-the-goal/index.md) (https://manuherran.com/when-the-diagnosis-becomes-the-goal/)
+  - ES: [Cuando el diagnóstico se convierte en el objetivo](posts/2026/2026-09-29-cuando-el-diagnostico-se-convierte-en-el-objetivo/index.md) (https://manuherran.com/cuando-el-diagnostico-se-convierte-en-el-objetivo/)
+- **The Lobsters on the Titanic (2026)**
+  - EN: [The Lobsters on the Titanic](posts/2026/2026-09-18-the-lobsters-on-the-titanic/index.md) (https://manuherran.com/the-lobsters-on-the-titanic/)
+  - ES: [Las langostas del Titanic](posts/2026/2026-09-18-las-langostas-del-titanic/index.md) (https://manuherran.com/las-langostas-del-titanic/)
+- **Seven Sources of Epistemic Error (2026)**
+  - EN: [Seven Sources of Epistemic Error](posts/2026/2026-09-16-seven-sources-of-epistemic-error/index.md) (https://manuherran.com/seven-sources-of-epistemic-error/)
+  - ES: [Siete fuentes de error epistémico](posts/2026/2026-09-16-siete-fuentes-de-error-epistemico/index.md) (https://manuherran.com/siete-fuentes-de-error-epistemico/)
+- **Why are some sweeping generalizations more acceptable than others? (2026)**
+  - EN: [Why are some sweeping generalizations more acceptable than others?](posts/2026/2026-09-14-why-are-some-sweeping-generalizations-more-acceptable-than-others/index.md) (https://manuherran.com/why-are-some-sweeping-generalizations-more-acceptable-than-others/)
+  - ES: [¿Por qué algunas generalizaciones indiscriminadas son más aceptables que otras?](posts/2026/2026-09-14-por-que-algunas-generalizaciones-indiscriminadas-son-mas-aceptables-que-otras/index.md) (https://manuherran.com/por-que-algunas-generalizaciones-indiscriminadas-son-mas-aceptables-que-otras/)
+- **Un benchmark filosófico para la inteligencia artificial generativa (2026)**
+  - ES: [Un benchmark filosófico para la inteligencia artificial generativa](posts/2026/2026-09-12-un-benchmark-filosofico-para-la-inteligencia-artificial-generativa/index.md) (https://manuherran.com/un-benchmark-filosofico-para-la-inteligencia-artificial-generativa/)
+- **The Moral Attractor (2026)**
+  - EN: [The Moral Attractor](posts/2026/2026-09-12-the-moral-attractor/index.md) (https://manuherran.com/the-moral-attractor/)
+  - ES: [El atractor moral](posts/2026/2026-09-11-el-atractor-moral/index.md) (https://manuherran.com/el-atractor-moral/)
+- **What Exists Independently of Anyone Being Able to Experience It? (2026)**
+  - EN: [What Exists Independently of Anyone Being Able to Experience It?](posts/2026/2026-09-04-what-exists-independently-of-anyone-being-able-to-experience-it/index.md) (https://manuherran.com/what-exists-independently-of-anyone-being-able-to-experience-it/)
+  - ES: [¿Qué existe independientemente de que haya alguien capaz de experimentarlo?](posts/2026/2026-09-04-que-existe-independientemente-de-que-haya-alguien-capaz-de-experimentarlo/index.md) (https://manuherran.com/que-existe-independientemente-de-que-haya-alguien-capaz-de-experimentarlo/)
+- **The Shape Beneath the Music (2026)**
+  - EN: [The Shape Beneath the Music](posts/2026/2026-09-03-the-shape-beneath-the-music/index.md) (https://manuherran.com/the-shape-beneath-the-music/)
+  - ES: [El dibujo debajo de la música](posts/2026/2026-09-03-el-dibujo-debajo-de-la-musica/index.md) (https://manuherran.com/el-dibujo-debajo-de-la-musica/)
+- **How coercion becomes legitimacy (2026)**
+  - EN: [How coercion becomes legitimacy](posts/2026/2026-07-26-how-coercion-becomes-legitimacy/index.md) (https://manuherran.com/how-coercion-becomes-legitimacy/)
+  - ES: [Cómo la coerción se convierte en legitimidad](posts/2026/2026-07-26-como-la-coercion-se-convierte-en-legitimidad/index.md) (https://manuherran.com/como-la-coercion-se-convierte-en-legitimidad/)
+- **Critique of the parody of dualism and other ontological cartographies in philosophy of mind (2026)**
+  - EN: [Critique of the parody of dualism and other ontological cartographies in philosophy of mind](posts/2026/2026-02-24-critique-of-the-parody-of-dualism-and-other-ontological-cartographies-in-philosophy-of-mind/index.md) (https://manuherran.com/critique-of-the-parody-of-dualism-and-other-ontological-cartographies-in-philosophy-of-mind/)
+  - ES: [Crítica a la parodia del dualismo y otras cartografías ontológicas en filosofía de la mente](posts/2026/2026-02-24-analogias-reductivas-parsimonia-y-cartografia-ontologica-en-filosofia-de-la-mente-de-la-parodia-a-la-comparacion-de-hipotesis/index.md) (https://manuherran.com/analogias-reductivas-parsimonia-y-cartografia-ontologica-en-filosofia-de-la-mente-de-la-parodia-a-la-comparacion-de-hipotesis/)
+- **Self-custody + agents: a governance problem, not a “crypto vs fiat” one (2026)**
+  - EN: [Self-custody + agents: a governance problem, not a “crypto vs fiat” one](posts/2026/2026-02-18-self-custody-agents-a-governance-problem-not-a-crypto-vs-fiat-one/index.md) (https://manuherran.com/self-custody-agents-a-governance-problem-not-a-crypto-vs-fiat-one/)
+  - ES: [Autocustodia + agentes: un problema de gobernabilidad, no de “cripto vs fiat”](posts/2026/2026-02-18-autocustodia-agentes-un-problema-de-gobernabilidad-no-de-cripto-vs-fiat/index.md) (https://manuherran.com/autocustodia-agentes-un-problema-de-gobernabilidad-no-de-cripto-vs-fiat/)
+- **La idea más peligrosa del momento: agentes de IA con claves privadas (2026)**
+  - ES: [La idea más peligrosa del momento: agentes de IA con claves privadas](posts/2026/2026-02-16-la-idea-mas-peligrosa-del-momento-agentes-de-ia-con-claves-privadas/index.md) (https://manuherran.com/la-idea-mas-peligrosa-del-momento-agentes-de-ia-con-claves-privadas/)
+- **Cuando suena razonable decir: es verdad, pero no quiero amplificar a una persona tóxica (2026)**
+  - ES: [Cuando suena razonable decir: es verdad, pero no quiero amplificar a una persona tóxica](posts/2026/2026-02-11-cuando-suena-razonable-decir-es-verdad-pero-no-quiero-amplificar-a-una-persona-toxica/index.md) (https://manuherran.com/cuando-suena-razonable-decir-es-verdad-pero-no-quiero-amplificar-a-una-persona-toxica/)
+- **When Moral Perfection Is Mandatory: Why Vegans Get Attacked and Why Trump Worked (2026)**
+  - EN: [When Moral Perfection Is Mandatory: Why Vegans Get Attacked and Why Trump Worked](posts/2026/2026-01-25-when-moral-perfection-is-mandatory-why-vegans-get-attacked-and-why-trump-worked/index.md) (https://manuherran.com/when-moral-perfection-is-mandatory-why-vegans-get-attacked-and-why-trump-worked/)
+  - ES: [Cuando la perfección moral es obligatoria: la explicación de la hostilidad hacia los veganos y el éxito de Trump](posts/2026/2026-01-25-cuando-la-perfeccion-moral-es-obligatoria-la-explicacion-de-la-hostilidad-hacia-los-veganos-y-el-exito-de-trump/index.md) (https://manuherran.com/cuando-la-perfeccion-moral-es-obligatoria-la-explicacion-de-la-hostilidad-hacia-los-veganos-y-el-exito-de-trump/)
+- **La tercera dimensión de la sintiencia: un experimento de creatividad combinatoria mediante IA (2026)**
+  - ES: [La tercera dimensión de la sintiencia: un experimento de creatividad combinatoria mediante IA](posts/2026/2026-01-23-la-tercera-dimension-de-la-sintiencia-un-experimento-de-creatividad-combinatoria-mediante-ia/index.md) (https://manuherran.com/la-tercera-dimension-de-la-sintiencia-un-experimento-de-creatividad-combinatoria-mediante-ia/)
+- **¿Cómo elegimos nuestras batallas ideológicas? (2026)**
+  - ES: [¿Cómo elegimos nuestras batallas ideológicas?](posts/2026/2026-01-17-como-elegimos-nuestras-batallas-ideologicas/index.md) (https://manuherran.com/como-elegimos-nuestras-batallas-ideologicas/)
+- **Cuando no hay nada positivo que decir: el arte de la crítica amable por metaniveles (2025; updated / actualizado 2026)**
+  - ES: [Cuando no hay nada positivo que decir: el arte de la crítica amable por metaniveles](posts/2025/2025-12-30-cuando-no-hay-nada-positivo-que-decir-el-arte-de-la-critica-amable-por-metaniveles/index.md) (https://manuherran.com/cuando-no-hay-nada-positivo-que-decir-el-arte-de-la-critica-amable-por-metaniveles/)
+- **El sándwich de una sola capa (2025; updated / actualizado 2026)**
+  - ES: [El sándwich de una sola capa](posts/2025/2025-12-23-el-sandwich-de-una-sola-capa/index.md) (https://manuherran.com/el-sandwich-de-una-sola-capa/)
+- **El elefante en la habitación del racionalismo: la vía directa hacia la verdad no siempre funciona (2025; updated / actualizado 2026)**
+  - ES: [El elefante en la habitación del racionalismo: la vía directa hacia la verdad no siempre funciona](posts/2025/2025-12-22-el-elefante-en-la-habitacion-del-racionalismo-la-via-directa-hacia-la-verdad-no-siempre-funciona/index.md) (https://manuherran.com/el-elefante-en-la-habitacion-del-racionalismo-la-via-directa-hacia-la-verdad-no-siempre-funciona/)
+- **Puertas lógicas de madera y agua: un experimento mental que pone en duda el paradigma emergentista evolutivo (2025)**
+  - ES: [Puertas lógicas de madera y agua: un experimento mental que pone en duda el paradigma emergentista evolutivo](posts/2025/2025-10-21-puertas-logicas-de-madera-y-agua-un-experimento-mental-que-pone-en-duda-el-paradigma-emergentista-evolutivo/index.md) (https://manuherran.com/puertas-logicas-de-madera-y-agua-un-experimento-mental-que-pone-en-duda-el-paradigma-emergentista-evolutivo/)
+- **The marketplaces of the future (2025)**
+  - EN: [The marketplaces of the future](posts/2025/2025-09-11-the-marketplaces-of-the-future/index.md) (https://manuherran.com/the-marketplaces-of-the-future/)
+  - ES: [Los marketplaces del futuro](posts/2025/2025-09-11-los-marketplaces-del-futuro/index.md) (https://manuherran.com/los-marketplaces-del-futuro/)
+- **Abu al-Ala al-Ma’arri (2025; updated / actualizado 2026)**
+  - EN: [Abu al-Ala al-Ma’arri](posts/2026/2026-08-08-abu-al-ala-al-maarri-2/index.md) (https://manuherran.com/abu-al-ala-al-maarri-2/)
+  - ES: [Abu al-Ala al-Ma’arri](posts/2025/2025-07-10-abu-al-ala-al-maarri/index.md) (https://manuherran.com/abu-al-ala-al-maarri/)
+- **The principle of the aid paradox (2025; updated / actualizado 2026)**
+  - EN: [The principle of the aid paradox](posts/2025/2025-06-13-the-principle-of-the-aid-paradox/index.md) (https://manuherran.com/the-principle-of-the-aid-paradox/)
+  - ES: [El Principio de la Paradoja de la Ayuda](posts/2025/2025-06-13-el-principio-de-la-paradoja-de-la-ayuda/index.md) (https://manuherran.com/el-principio-de-la-paradoja-de-la-ayuda/)
+- **We live in a moral fantasy for fear of being called hypocrites. (2025)**
+  - EN: [We live in a moral fantasy for fear of being called hypocrites.](posts/2025/2025-06-05-we-live-in-a-moral-fantasy-for-fear-of-being-called-hypocrites/index.md) (https://manuherran.com/we-live-in-a-moral-fantasy-for-fear-of-being-called-hypocrites/)
+  - ES: [Vivimos en una fantasía moral](posts/2025/2025-06-05-vivimos-en-una-fantasia-moral/index.md) (https://manuherran.com/vivimos-en-una-fantasia-moral/)
+- **The abolitionist movement needs a leader and that leader is me. (2025)**
+  - EN: [The abolitionist movement needs a leader and that leader is me.](posts/2025/2025-06-04-the-abolitionist-movement-needs-a-leader-and-that-leader-is-me/index.md) (https://manuherran.com/the-abolitionist-movement-needs-a-leader-and-that-leader-is-me/)
+  - ES: [El movimiento abolicionista necesita un líder y ese líder soy yo](posts/2025/2025-06-04-el-movimiento-abolicionista-necesita-un-lider-y-ese-lider-soy-yo/index.md) (https://manuherran.com/el-movimiento-abolicionista-necesita-un-lider-y-ese-lider-soy-yo/)
+- **Towards a Political Cube: Reformulating the Nolan Diagram in Three Dimensions (2025)**
+  - EN: [Towards a Political Cube: Reformulating the Nolan Diagram in Three Dimensions](posts/2025/2025-05-21-towards-a-political-cube-reformulating-the-nolan-diagram-in-three-dimensions/index.md) (https://manuherran.com/towards-a-political-cube-reformulating-the-nolan-diagram-in-three-dimensions/)
+  - ES: [Hacia un cubo político: reformulando el Diagrama de Nolan en tres dimensiones](posts/2025/2025-05-21-hacia-un-cubo-politico-reformulando-el-diagrama-de-nolan-en-tres-dimensiones/index.md) (https://manuherran.com/hacia-un-cubo-politico-reformulando-el-diagrama-de-nolan-en-tres-dimensiones/)
+- **Confidentiality, Integrity and Availability (CIA) Are Not Principles of Information Security (2025; updated / actualizado 2026)**
+  - EN: [Confidentiality, Integrity and Availability (CIA) Are Not Principles of Information Security](posts/2026/2026-10-04-confidentiality-integrity-and-availability-cia-are-not-principles-of-information-security/index.md) (https://manuherran.com/confidentiality-integrity-and-availability-cia-are-not-principles-of-information-security/)
+  - ES: [Confidencialidad, Integridad y Disponibilidad (CID) no son principios de la Seguridad Informática](posts/2025/2025-05-18-confidencialidad-integridad-y-disponibilidad-cid-no-son-principios-de-la-seguridad-informatica/index.md) (https://manuherran.com/confidencialidad-integridad-y-disponibilidad-cid-no-son-principios-de-la-seguridad-informatica/)
+- **Paralelismo entre los posibles orígenes de las matemáticas, las leyes, la moral, la sintiencia y la consciencia (2025)**
+  - ES: [Paralelismo entre los posibles orígenes de las matemáticas, las leyes, la moral, la sintiencia y la consciencia](posts/2025/2025-04-19-paralelismo-entre-los-posibles-origenes-de-las-matematicas-las-leyes-la-moral-la-sintiencia-y-la-consciencia/index.md) (https://manuherran.com/paralelismo-entre-los-posibles-origenes-de-las-matematicas-las-leyes-la-moral-la-sintiencia-y-la-consciencia/)
+- **We are using the equal symbol incorrectly (2025; updated / actualizado 2026)**
+  - EN: [We are using the equal symbol incorrectly](posts/2025/2025-03-02-we-are-using-the-equal-symbol-incorrectly/index.md) (https://manuherran.com/we-are-using-the-equal-symbol-incorrectly/)
+  - ES: [Estamos usando mal el símbolo igual](posts/2025/2025-03-02-estamos-usando-mal-el-simbolo-igual/index.md) (https://manuherran.com/estamos-usando-mal-el-simbolo-igual/)
+- **Datasets – Número de neuronas (2025)**
+  - ES: [Datasets – Número de neuronas](posts/2025/2025-02-15-datasets-numero-de-neuronas/index.md) (https://manuherran.com/datasets-numero-de-neuronas/)
+- **modelosclasicos – classicmodels en Español (2025)**
+  - ES: [modelosclasicos – classicmodels en Español](posts/2025/2025-01-19-modelosclasicos-classicmodels-en-espanol/index.md) (https://manuherran.com/modelosclasicos-classicmodels-en-espanol/)
+- **Axiology Game (2024; updated / actualizado 2025)**
+  - EN: [Axiology Game](posts/2024/2024-10-08-axiology-game/index.md) (https://manuherran.com/axiology-game/)
+  - ES: [El juego de la axiología](posts/2024/2024-10-08-el-juego-de-la-axiologia/index.md) (https://manuherran.com/el-juego-de-la-axiologia/)
+- **Why are there endless debates about the war in the Middle East? (2024; updated / actualizado 2025)**
+  - EN: [Why are there endless debates about the war in the Middle East?](posts/2024/2024-10-07-why-are-there-endless-debates-about-the-war-in-the-middle-east/index.md) (https://manuherran.com/why-are-there-endless-debates-about-the-war-in-the-middle-east/)
+  - ES: [¿Por qué son interminables los debates sobre la guerra en Oriente Medio?](posts/2024/2024-10-07-por-que-son-interminables-los-debates-sobre-la-guerra-en-oriente-medio/index.md) (https://manuherran.com/por-que-son-interminables-los-debates-sobre-la-guerra-en-oriente-medio/)
+- **Digital computers are also analog machines (2024)**
+  - EN: [Digital computers are also analog machines](posts/2024/2024-10-05-digital-computers-are-also-analog-machines/index.md) (https://manuherran.com/digital-computers-are-also-analog-machines/)
+  - ES: [Los computadores digitales son también máquinas analógicas](posts/2024/2024-10-05-los-computadores-digitales-son-tambien-maquinas-analogicas/index.md) (https://manuherran.com/los-computadores-digitales-son-tambien-maquinas-analogicas/)
+- **Political analogies in computer science and evolutionary theory (2024)**
+  - EN: [Political analogies in computer science and evolutionary theory](posts/2024/2024-10-02-political-analogies-in-computer-science-and-evolutionary-theory/index.md) (https://manuherran.com/political-analogies-in-computer-science-and-evolutionary-theory/)
+  - ES: [Analogías políticas en las ciencias de la computación y en la teoría de la evolución](posts/2024/2024-10-02-analogias-politicas-en-las-ciencias-de-la-computacion-y-en-la-teoria-de-la-evolucion/index.md) (https://manuherran.com/analogias-politicas-en-las-ciencias-de-la-computacion-y-en-la-teoria-de-la-evolucion/)
+- **Illustration of the incompatibility between epiphenomenalism and the evolutionary value of motivation due to subjective experiences, such as pleasure and pain (2024)**
+  - EN: [Illustration of the incompatibility between epiphenomenalism and the evolutionary value of motivation due to subjective experiences, such as pleasure and pain](posts/2024/2024-09-23-illustration-of-the-incompatibility-between-epiphenomenalism-and-the-evolutionary-value-of-motivation-due-to-subjective-experiences-such-as-pleasure-and-pain/index.md) (https://manuherran.com/illustration-of-the-incompatibility-between-epiphenomenalism-and-the-evolutionary-value-of-motivation-due-to-subjective-experiences-such-as-pleasure-and-pain/)
+  - ES: [Ilustración de la incompatibilidad entre el epifenomenalismo y el valor evolutivo de la motivación debida a las experiencias subjetivas, como el placer y el dolor](posts/2024/2024-09-23-ilustracion-de-la-incompatibilidad-entre-el-epifenomenalismo-y-el-valor-evolutivo-de-la-motivacion-debida-a-las-experiencias-subjetivas-como-el-placer-y-el-dolor/index.md) (https://manuherran.com/ilustracion-de-la-incompatibilidad-entre-el-epifenomenalismo-y-el-valor-evolutivo-de-la-motivacion-debida-a-las-experiencias-subjetivas-como-el-placer-y-el-dolor/)
+- **An uncomfortable debate about the scientific method (2024)**
+  - EN: [An uncomfortable debate about the scientific method](posts/2024/2024-05-15-an-uncomfortable-debate-about-the-scientific-method/index.md) (https://manuherran.com/an-uncomfortable-debate-about-the-scientific-method/)
+  - ES: [Un incómodo debate sobre el método científico](posts/2024/2024-05-15-un-incomodo-debate-sobre-el-metodo-cientifico/index.md) (https://manuherran.com/un-incomodo-debate-sobre-el-metodo-cientifico/)
+- **Suffering eliminativism (2024; updated / actualizado 2026)**
+  - EN: [Suffering eliminativism](posts/2024/2024-03-08-suffering-eliminativism/index.md) (https://manuherran.com/suffering-eliminativism/)
+  - ES: [Eliminativismo del sufrimiento](posts/2024/2024-03-08-eliminativismo-del-sufrimiento/index.md) (https://manuherran.com/eliminativismo-del-sufrimiento/)
+- **How to escape from reality? (2023; updated / actualizado 2024)**
+  - EN: [How to escape from reality?](posts/2023/2023-09-27-how-to-escape-from-reality/index.md) (https://manuherran.com/how-to-escape-from-reality/)
+  - ES: [¿Cómo escapar de la realidad?](posts/2023/2023-09-27-como-escapar-de-la-realidad/index.md) (https://manuherran.com/como-escapar-de-la-realidad/)
+- **Optimización, Mejora Total, Gestión de proyectos, Gestión del cambio (2023; updated / actualizado 2024)**
+  - ES: [Optimización, Mejora Total, Gestión de proyectos, Gestión del cambio](posts/2023/2023-06-15-optimizacion-mejora-total-gestion-de-proyectos-gestion-del-cambio/index.md) (https://manuherran.com/optimizacion-mejora-total-gestion-de-proyectos-gestion-del-cambio/)
+- **Measurement of the effectiveness of initiatives aimed at alleviating and preventing intense suffering (2022; updated / actualizado 2026)**
+  - EN: [Measurement of the effectiveness of initiatives aimed at alleviating and preventing intense suffering](posts/2022/2022-12-02-measurement-of-the-effectiveness-of-initiatives-aimed-at-alleviating-and-preventing-intense-suffering/index.md) (https://manuherran.com/measurement-of-the-effectiveness-of-initiatives-aimed-at-alleviating-and-preventing-intense-suffering/)
+  - ES: [Medida de la efectividad de las iniciativas orientadas al alivio y la prevención del sufrimiento intenso](posts/2022/2022-12-02-medida-de-la-efectividad-de-las-iniciativas-orientadas-al-alivio-y-la-prevencion-del-sufrimiento-intenso/index.md) (https://manuherran.com/medida-de-la-efectividad-de-las-iniciativas-orientadas-al-alivio-y-la-prevencion-del-sufrimiento-intenso/)
+- **Different ways to prevent or reduce suffering (2022; updated / actualizado 2023)**
+  - EN: [Different ways to prevent or reduce suffering](posts/2022/2022-04-06-different-ways-to-prevent-or-reduce-suffering/index.md) (https://manuherran.com/different-ways-to-prevent-or-reduce-suffering/)
+  - ES: [Distintas formas de prevenir o reducir el sufrimiento](posts/2022/2022-04-06-distintas-formas-de-prevenir-o-reducir-el-sufrimiento/index.md) (https://manuherran.com/distintas-formas-de-prevenir-o-reducir-el-sufrimiento/)
+- **On whom does the burden of proof fall? (2022; updated / actualizado 2025)**
+  - [On whom does the burden of proof fall?](https://manuherran-com.translate.goog/sobre-quien-recae-la-carga-de-la-prueba/?_x_tr_sl=es&_x_tr_tl=en&_x_tr_hl=es&_x_tr_pto=wapp)
+  - ES: [¿Sobre quién recae la carga de la prueba?](posts/2022/2022-03-09-sobre-quien-recae-la-carga-de-la-prueba/index.md) (https://manuherran.com/sobre-quien-recae-la-carga-de-la-prueba/)
+- **Wonderful Robot 7723 (Next gen) (2020; updated / actualizado 2026)**
+  - EN: [Wonderful Robot 7723 (Next gen)](posts/2020/2020-12-26-wonderful-robot-7723-next-gen/index.md) (https://manuherran.com/wonderful-robot-7723-next-gen/)
+  - ES: [La genialidad de Robot 7723 (Next gen)](posts/2020/2020-12-26-la-genialidad-de-robot-7723-next-gen/index.md) (https://manuherran.com/la-genialidad-de-robot-7723-next-gen/)
+- **“Peter Pan” organizations and “Virus” organizations (2020; updated / actualizado 2024)**
+  - EN: [“Peter Pan” organizations and “Virus” organizations](posts/2020/2020-10-15-peter-pan-organizations-and-virus-organizations/index.md) (https://manuherran.com/peter-pan-organizations-and-virus-organizations/)
+  - ES: [Organizaciones “Peter Pan” y organizaciones “Virus”](posts/2020/2020-10-15-organizaciones-peter-pan-y-organizaciones-virus/index.md) (https://manuherran.com/organizaciones-peter-pan-y-organizaciones-virus/)
+- **How to represent the intuition that there are different categories of suffering? (2020; updated / actualizado 2022)**
+  - EN: [How to represent the intuition that there are different categories of suffering?](posts/2020/2020-08-25-how-to-represent-the-intuition-that-there-are-different-categories-of-suffering/index.md) (https://manuherran.com/how-to-represent-the-intuition-that-there-are-different-categories-of-suffering/)
+  - ES: [¿Cómo representar la intuición de que hay distintas categorías de sufrimiento?](posts/2020/2020-08-25-como-representar-la-intuicion-de-que-hay-distintas-categorias-de-sufrimiento/index.md) (https://manuherran.com/como-representar-la-intuicion-de-que-hay-distintas-categorias-de-sufrimiento/)
+- **Chicken and pigs burned and boiled alive in Europe and USA (2020; updated / actualizado 2026)**
+  - EN: [Chicken and pigs burned and boiled alive in Europe and USA](posts/2020/2020-08-22-chicken-and-pigs-burned-and-boiled-alive-in-europe-and-usa/index.md) (https://manuherran.com/chicken-and-pigs-burned-and-boiled-alive-in-europe-and-usa/)
+- **What can I do to prevent my own intense suffering? (2020; updated / actualizado 2026)**
+  - EN: [What can I do to prevent my own intense suffering?](posts/2020/2020-08-16-what-can-i-do-to-prevent-my-own-intense-suffering/index.md) (https://manuherran.com/what-can-i-do-to-prevent-my-own-intense-suffering/)
+  - ES: [¿Qué puedo hacer para prevenir mi propio sufrimiento intenso?](posts/2020/2020-08-16-que-puedo-hacer-para-prevenir-mi-propio-sufrimiento-intenso/index.md) (https://manuherran.com/que-puedo-hacer-para-prevenir-mi-propio-sufrimiento-intenso/)
+- **Mortem Tirana – Hypothesis Mass (2020; updated / actualizado 2025)**
+  - EN: [Mortem Tirana – Hypothesis Mass](posts/2020/2020-07-26-mortem-tirana-hypothesis-mass/index.md) (https://manuherran.com/mortem-tirana-hypothesis-mass/)
+  - ES: [Hypothesis Mass, por Mortem Tirana](posts/2020/2020-07-26-hypothesis-mass-por-mortem-tirana/index.md) (https://manuherran.com/hypothesis-mass-por-mortem-tirana/)
+- **Foundations of the scientific method (2020)**
+  - EN: [Foundations of the scientific method](posts/2020/2020-05-22-foundations-of-the-scientific-method/index.md) (https://manuherran.com/foundations-of-the-scientific-method/)
+  - ES: [Fundamentos del método científico](posts/2020/2020-05-22-fundamentos-del-metodo-cientifico/index.md) (https://manuherran.com/fundamentos-del-metodo-cientifico/)
+- **What can I do to prevent intense suffering? (2020; updated / actualizado 2023)**
+  - EN: [What can I do to prevent intense suffering?](posts/2020/2020-05-05-what-can-i-do-to-prevent-intense-suffering/index.md) (https://manuherran.com/what-can-i-do-to-prevent-intense-suffering/)
+  - ES: [¿Qué puedo hacer para prevenir el sufrimiento intenso?](posts/2020/2020-05-05-que-puedo-hacer-para-prevenir-el-sufrimiento-intenso/index.md) (https://manuherran.com/que-puedo-hacer-para-prevenir-el-sufrimiento-intenso/)
+- **Psychological biases that impede the success in the reducing intense suffering movement (2020; updated / actualizado 2026)**
+  - EN: [Psychological biases that impede the success in the reducing intense suffering movement](posts/2020/2020-05-02-psychological-biases-that-impede-the-success-in-the-reducing-intense-suffering-movement/index.md) (https://manuherran.com/psychological-biases-that-impede-the-success-in-the-reducing-intense-suffering-movement/)
+  - ES: [Sesgos psicológicos que impiden el éxito del movimiento por la reducción del sufrimiento intenso](posts/2020/2020-05-02-sesgos-psicologicos-que-impiden-el-exito-del-movimiento-por-la-reduccion-del-sufrimiento-intenso/index.md) (https://manuherran.com/sesgos-psicologicos-que-impiden-el-exito-del-movimiento-por-la-reduccion-del-sufrimiento-intenso/)
+- **Another argument against Occam’s razor (2020)**
+  - EN: [Another argument against Occam’s razor](posts/2020/2020-04-17-another-argument-against-occams-razor/index.md) (https://manuherran.com/another-argument-against-occams-razor/)
+  - ES: [Otro argumento contra la navaja de Ockham](posts/2020/2020-04-17-otro-argumento-contra-la-navaja-de-ockham/index.md) (https://manuherran.com/otro-argumento-contra-la-navaja-de-ockham/)
+- **Coronavirus SARS-CoV-2 (COVID-19) (2020)**
+  - ES: [Coronavirus SARS-CoV-2 (COVID-19)](posts/2020/2020-03-03-coronavirus/index.md) (https://manuherran.com/coronavirus/)
+- **On Theories Of Sentience: A Talk With Magnus Vinding (2020; updated / actualizado 2021)**
+  - EN: [On Theories Of Sentience: A Talk With Magnus Vinding](https://sentience-research.org/on-theories-of-sentience-a-talk-with-magnus-vinding/)
+  - ES: [Teorías de la sintiencia: una charla con Magnus Vinding](posts/2020/2020-02-26-teorias-de-la-sintiencia-una-charla-con-magnus-vinding/index.md) (https://manuherran.com/teorias-de-la-sintiencia-una-charla-con-magnus-vinding/)
+- **A formula to calculate the ability of an object to feel (2020; updated / actualizado 2026)**
+  - EN: [A formula to calculate the ability of an object to feel](posts/2020/2020-02-23-a-formula-to-calculate-the-ability-of-an-object-to-feel/index.md) (https://manuherran.com/a-formula-to-calculate-the-ability-of-an-object-to-feel/)
+  - ES: [Una fórmula para calcular la capacidad de sentir de un objeto](posts/2020/2020-02-23-una-formula-para-calcular-la-capacidad-de-sentir-de-un-objeto/index.md) (https://manuherran.com/una-formula-para-calcular-la-capacidad-de-sentir-de-un-objeto/)
+- **Is there more suffering than enjoyment in nature? (2020; updated / actualizado 2026)**
+  - EN: [Is there more suffering than enjoyment in nature?](posts/2020/2020-01-13-is-there-more-suffering-than-enjoyment-in-nature/index.md) (https://manuherran.com/is-there-more-suffering-than-enjoyment-in-nature/)
+  - ES: [¿Hay más sufrimiento que disfrute en la naturaleza?](posts/2020/2020-01-08-hay-mas-sufrimiento-que-disfrute-en-la-naturaleza/index.md) (https://manuherran.com/hay-mas-sufrimiento-que-disfrute-en-la-naturaleza/)
+- **What are the different types of elements that constitute reality in its most essential aspect? (2019; updated / actualizado 2024)**
+  - EN: [What are the different types of elements that constitute reality in its most essential aspect?](posts/2019/2019-12-15-what-are-the-different-types-of-elements-that-constitute-reality-in-its-most-essential-aspect/index.md) (https://manuherran.com/what-are-the-different-types-of-elements-that-constitute-reality-in-its-most-essential-aspect/)
+  - ES: [¿Cuáles son los diferentes tipos de elementos que constituyen la realidad en su aspecto más esencial?](posts/2019/2019-12-15-cuales-son-los-diferentes-tipos-de-elementos-que-constituyen-la-realidad-en-su-aspecto-mas-esencial/index.md) (https://manuherran.com/cuales-son-los-diferentes-tipos-de-elementos-que-constituyen-la-realidad-en-su-aspecto-mas-esencial/)
+- **AI (Artificial Intelligence) human values alignment scenarios (2019; updated / actualizado 2025)**
+  - EN: [AI (Artificial Intelligence) human values alignment scenarios](posts/2019/2019-12-05-ai-artificial-intelligence-human-values-alignment-scenarios/index.md) (https://manuherran.com/ai-artificial-intelligence-human-values-alignment-scenarios/)
+  - ES: [Escenarios de alineamiento de la AI (Inteligencia Artificial)](posts/2019/2019-12-05-escenarios-de-alineamiento-de-la-ai-inteligencia-artificial/index.md) (https://manuherran.com/escenarios-de-alineamiento-de-la-ai-inteligencia-artificial/)
+- **How to demonstrate sentience? (2019; updated / actualizado 2025)**
+  - EN: [How to demonstrate sentience?](posts/2019/2019-11-22-how-to-demonstrate-sentience/index.md) (https://manuherran.com/how-to-demonstrate-sentience/)
+  - ES: [¿Como demostrar la sintiencia?](posts/2019/2019-11-22-como-demostrar-la-sintiencia/index.md) (https://manuherran.com/como-demostrar-la-sintiencia/)
+- **Disadvantages of the measures (2019; updated / actualizado 2025)**
+  - EN: [Disadvantages of the measures](posts/2019/2019-11-10-disadvantages-of-the-measures/index.md) (https://manuherran.com/disadvantages-of-the-measures/)
+  - ES: [Inconvenientes de hacer mediciones](posts/2019/2019-11-10-inconvenientes-de-hacer-mediciones/index.md) (https://manuherran.com/inconvenientes-de-hacer-mediciones/)
+- **Thoughts on negative utilitarianism (2019; updated / actualizado 2024)**
+  - EN: [Thoughts on negative utilitarianism](posts/2019/2019-11-05-thoughts-on-negative-utilitarianism/index.md) (https://manuherran.com/thoughts-on-negative-utilitarianism/)
+  - ES: [Reflexiones sobre el utilitarismo negativo](posts/2019/2019-11-05-reflexiones-sobre-el-utilitarismo-negativo/index.md) (https://manuherran.com/reflexiones-sobre-el-utilitarismo-negativo/)
+- **Who wants to destroy the world? (2019; updated / actualizado 2020)**
+  - EN: [Who wants to destroy the world?](posts/2019/2019-10-23-who-wants-to-destroy-the-world/index.md) (https://manuherran.com/who-wants-to-destroy-the-world/)
+  - ES: [¿Quién quiere destruir el mundo?](posts/2019/2019-10-23-quien-quiere-destruir-el-mundo/index.md) (https://manuherran.com/quien-quiere-destruir-el-mundo/)
+- **Simulation of pleasure and orgasm (2019; updated / actualizado 2020)**
+  - [Simulation of pleasure and orgasm](https://manuherran-com.translate.goog/simulacion-de-placer-y-orgasmo/?_x_tr_sl=es&_x_tr_tl=en&_x_tr_hl=es&_x_tr_pto=wapp)
+  - ES: [Simulación de placer y orgasmo](posts/2019/2019-10-09-simulacion-de-placer-y-orgasmo/index.md) (https://manuherran.com/simulacion-de-placer-y-orgasmo/)
+- **Experiments with human beings (2019; updated / actualizado 2020)**
+  - EN: [Experiments with human beings](posts/2019/2019-09-24-experiments-with-human-beings/index.md) (https://manuherran.com/experiments-with-human-beings/)
+  - ES: [Experimentos con seres humanos](posts/2019/2019-09-24-experimentos-con-seres-humanos/index.md) (https://manuherran.com/experimentos-con-seres-humanos/)
+- **Why is the sentience of machines morally relevant? (2019)**
+  - ES: [¿Por qué es moralmente relevante la sintiencia de las máquinas?](posts/2019/2019-09-15-por-que-es-moralmente-relevante-la-sintiencia-de-las-maquinas/index.md) (https://manuherran.com/por-que-es-moralmente-relevante-la-sintiencia-de-las-maquinas/)
+- **On animal experimentation (2019; updated / actualizado 2020)**
+  - EN: [On animal experimentation](posts/2019/2019-09-03-on-animal-experimentation/index.md) (https://manuherran.com/on-animal-experimentation/)
+  - ES: [Sobre la experimentación con animales](posts/2019/2019-09-03-sobre-la-experimentacion-con-animales/index.md) (https://manuherran.com/sobre-la-experimentacion-con-animales/)
+- **Where are social organizations headed? (2019; updated / actualizado 2023)**
+  - EN: [Where are social organizations headed?](posts/2019/2019-07-13-where-are-social-organizations-headed/index.md) (https://manuherran.com/where-are-social-organizations-headed/)
+  - ES: [¿Hacia dónde se dirigen las organizaciones sociales?](posts/2019/2019-07-13-hacia-donde-se-dirigen-las-organizaciones-sociales/index.md) (https://manuherran.com/hacia-donde-se-dirigen-las-organizaciones-sociales/)
+- **Why I think we should seriously consider the possibility that sentience and motivation play no role in evolution (2019; updated / actualizado 2025)**
+  - EN: [Why I think we should seriously consider the possibility that sentience and motivation play no role in evolution](posts/2019/2019-06-21-why-i-think-we-should-seriously-consider-the-possibility-that-sentience-and-motivation-play-no-role-in-evolution/index.md) (https://manuherran.com/why-i-think-we-should-seriously-consider-the-possibility-that-sentience-and-motivation-play-no-role-in-evolution/)
+  - ES: [Por qué creo que debemos considerar seriamente la posibilidad de que la sintiencia y la motivación no jueguen ningún papel en la evolución](posts/2019/2019-06-21-por-que-creo-que-debemos-considerar-seriamente-la-posibilidad-de-que-la-sintiencia-y-la-motivacion-no-jueguen-ningun-papel-en-la-evolucion/index.md) (https://manuherran.com/por-que-creo-que-debemos-considerar-seriamente-la-posibilidad-de-que-la-sintiencia-y-la-motivacion-no-jueguen-ningun-papel-en-la-evolucion/)
+- **Asymmetries and compensations between pleasure and pain (2019; updated / actualizado 2026)**
+  - EN: [Asymmetries and compensations between pleasure and pain](posts/2019/2019-06-12-asymmetries-and-compensations-between-pleasure-and-pain-good-and-bad/index.md) (https://manuherran.com/asymmetries-and-compensations-between-pleasure-and-pain-good-and-bad/)
+  - ES: [Asimetrías y compensaciones entre placer y dolor](posts/2019/2019-06-12-asimetrias-y-compensaciones-entre-placer-y-dolor-lo-bueno-y-lo-malo/index.md) (https://manuherran.com/asimetrias-y-compensaciones-entre-placer-y-dolor-lo-bueno-y-lo-malo/)
+- **NU / SFE vs CU debates in EA (2019; updated / actualizado 2022)**
+  - EN: [NU / SFE vs CU debates in EA](posts/2019/2019-05-26-nu-vs-cu-debates-in-ea/index.md) (https://manuherran.com/nu-vs-cu-debates-in-ea/)
+- **Opportunities for an astronomical reduction of suffering (2019; updated / actualizado 2020)**
+  - EN: [Opportunities for an astronomical reduction of suffering](posts/2019/2019-05-26-opportunities-for-an-astronomical-reduction-of-suffering/index.md) (https://manuherran.com/opportunities-for-an-astronomical-reduction-of-suffering/)
+  - ES: [Oportunidades para una reducción astronómica del sufrimiento](posts/2019/2019-09-13-oportunidades-para-una-reduccion-astronomica-del-sufrimiento/index.md) (https://manuherran.com/oportunidades-para-una-reduccion-astronomica-del-sufrimiento/)
+- **About evidence (2019; updated / actualizado 2025)**
+  - EN: [About evidence](posts/2019/2019-04-24-about-evidence/index.md) (https://manuherran.com/about-evidence/)
+  - ES: [Sobre las evidencias](posts/2019/2019-04-24-sobre-las-evidencias/index.md) (https://manuherran.com/sobre-las-evidencias/)
+- **The principle of stability, inertia and recurrence (2019; updated / actualizado 2024)**
+  - EN: [The principle of stability, inertia and recurrence](posts/2019/2019-03-08-the-principle-of-stability-inertia-and-recurrence/index.md) (https://manuherran.com/the-principle-of-stability-inertia-and-recurrence/)
+  - ES: [El principio de estabilidad, inercia y recurrencia](posts/2019/2019-03-08-el-principio-de-estabilidad-inercia-y-recurrencia/index.md) (https://manuherran.com/el-principio-de-estabilidad-inercia-y-recurrencia/)
+- **A quick summary on Paneudaimonia (2019; updated / actualizado 2025)**
+  - EN: [A quick summary on Paneudaimonia](posts/2019/2019-02-26-a-quick-summary-on-paneudaimonia/index.md) (https://manuherran.com/a-quick-summary-on-paneudaimonia/)
+  - ES: [Un rápido resumen sobre la Paneudaimonia](posts/2019/2019-02-26-un-rapido-resumen-sobre-la-paneudaimonia/index.md) (https://manuherran.com/un-rapido-resumen-sobre-la-paneudaimonia/)
+- **A quick summary on Sentient Platonism (2019; updated / actualizado 2024)**
+  - EN: [A quick summary on Sentient Platonism](posts/2019/2019-02-25-a-quick-summary-on-sentient-platonism/index.md) (https://manuherran.com/a-quick-summary-on-sentient-platonism/)
+  - ES: [Un rápido resumen sobre el platonismo de la sintiencia](posts/2019/2019-02-24-un-rapido-resumen-sobre-el-platonismo-de-la-sintiencia/index.md) (https://manuherran.com/un-rapido-resumen-sobre-el-platonismo-de-la-sintiencia/)
+- **The irrelevance of the objective world (2019; updated / actualizado 2020)**
+  - EN: [The irrelevance of the objective world](posts/2019/2019-02-15-the-irrelevance-of-the-objective-world/index.md) (https://manuherran.com/the-irrelevance-of-the-objective-world/)
+  - ES: [La irrelevancia del mundo objetivo](posts/2019/2019-02-14-la-irrelevancia-del-mundo-objetivo/index.md) (https://manuherran.com/la-irrelevancia-del-mundo-objetivo/)
+- **Three solutions for the hard problems of sentience (2019; updated / actualizado 2020)**
+  - EN: [Three solutions for the hard problems of sentience](posts/2019/2019-02-07-three-solutions-for-the-hard-problems-of-sentience/index.md) (https://manuherran.com/three-solutions-for-the-hard-problems-of-sentience/)
+  - ES: [Tres soluciones para los problemas difíciles de la sintiencia](posts/2019/2019-02-07-tres-soluciones-para-los-problemas-dificiles-de-la-sintiencia/index.md) (https://manuherran.com/tres-soluciones-para-los-problemas-dificiles-de-la-sintiencia/)
+- **Reasons for and against cryonics and immortality (2019)**
+  - EN: [Reasons for and against cryonics and immortality](posts/2019/2019-02-04-reasons-for-and-against-cryonics-and-immortality/index.md) (https://manuherran.com/reasons-for-and-against-cryonics-and-immortality/)
+  - ES: [Razones a favor y en contra de la criónica y la inmortalidad](posts/2019/2019-02-04-razones-a-favor-y-en-contra-de-la-crionica-y-la-inmortalidad/index.md) (https://manuherran.com/razones-a-favor-y-en-contra-de-la-crionica-y-la-inmortalidad/)
+- **The rules of creativity: generic techniques to solve problems (2019; updated / actualizado 2026)**
+  - EN: [The Rules of Creativity: Generic Techniques for Solving Problems and Producing Creative Works](posts/2019/2019-02-04-the-rules-of-creativity-generic-techniques-for-solving-problems-and-producing-creative-works/index.md) (https://manuherran.com/the-rules-of-creativity-generic-techniques-for-solving-problems-and-producing-creative-works/)
+  - ES: [Las reglas de la creatividad: técnicas genéricas para resolver problemas y producir obras creativas](posts/2019/2019-02-04-las-reglas-de-la-creatividad-tecnicas-genericas-para-resolver-problemas-y-producir-obras-creativas/index.md) (https://manuherran.com/las-reglas-de-la-creatividad-tecnicas-genericas-para-resolver-problemas-y-producir-obras-creativas/)
+- **About violence and punishment (2019; updated / actualizado 2025)**
+  - EN: [About violence and punishment](posts/2019/2019-01-18-about-violence-and-punishment/index.md) (https://manuherran.com/about-violence-and-punishment/)
+  - ES: [Sobre la violencia y el castigo](posts/2019/2019-01-18-sobre-la-violencia-y-el-castigo/index.md) (https://manuherran.com/sobre-la-violencia-y-el-castigo/)
+- **Types of suffering based on their uncertainty (2019; updated / actualizado 2025)**
+  - EN: [Types of suffering based on their uncertainty](posts/2019/2019-01-18-types-of-suffering-based-on-their-uncertainty/index.md) (https://manuherran.com/types-of-suffering-based-on-their-uncertainty/)
+  - ES: [Tipos de sufrimiento en función de su incertidumbre](posts/2019/2019-01-18-tipos-de-sufrimiento-en-funcion-de-su-incertidumbre/index.md) (https://manuherran.com/tipos-de-sufrimiento-en-funcion-de-su-incertidumbre/)
+- **Stuff that repels the attention (2019; updated / actualizado 2023)**
+  - EN: [Stuff that repels the attention](posts/2019/2019-01-05-stuff-that-repels-the-attention/index.md) (https://manuherran.com/stuff-that-repels-the-attention/)
+  - ES: [Cosas que repelen la atención](posts/2019/2019-01-11-cosas-que-repelen-la-atencion/index.md) (https://manuherran.com/cosas-que-repelen-la-atencion/)
+  - RU: [Вещи, которые отталкивают внимание](https://vk.com/@reducing_suffering-manu-herran-stuff-that-repels-the-attention)
+- **Why to focus on reducing intense suffering? (2019; updated / actualizado 2020)**
+  - EN: [Why to focus on reducing intense suffering?](posts/2019/2019-01-05-why-to-focus-on-reducing-intense-suffering/index.md) (https://manuherran.com/why-to-focus-on-reducing-intense-suffering/)
+  - ES: [¿Por qué enfocarse en reducir el sufrimiento intenso?](posts/2019/2019-01-11-por-que-enfocarse-en-reducir-el-sufrimiento-intenso/index.md) (https://manuherran.com/por-que-enfocarse-en-reducir-el-sufrimiento-intenso/)
+  - RU: [Зачем фокусироваться на уменьшении интенсивного страдания?](https://vk.com/@reducing_suffering-manu-herran-why-to-focus-on-reducing-intense-suffering)
+- **The incomprehension of mental suffering (2019; updated / actualizado 2026)**
+  - EN: [The incomprehension of mental suffering](posts/2019/2019-01-02-the-incomprehension-of-mental-suffering/index.md) (https://manuherran.com/the-incomprehension-of-mental-suffering/)
+  - ES: [La incomprensión del sufrimiento mental](posts/2019/2019-01-02-la-incomprension-del-sufrimiento-mental/index.md) (https://manuherran.com/la-incomprension-del-sufrimiento-mental/)
+- **Values, axiology and saved lives (2018; updated / actualizado 2026)**
+  - EN: [Values, axiology and saved lives](posts/2018/2018-12-01-values-axiology-and-saved-lives/index.md) (https://manuherran.com/values-axiology-and-saved-lives/)
+  - ES: [Valores, axiología y vidas salvadas](posts/2018/2018-12-01-valores-axiologia-y-vidas-salvadas/index.md) (https://manuherran.com/valores-axiologia-y-vidas-salvadas/)
+- **Future suffering (2018; updated / actualizado 2020)**
+  - EN: [Future suffering](posts/2018/2018-11-21-future-suffering/index.md) (https://manuherran.com/future-suffering/)
+  - ES: [Sufrimiento futuro](posts/2018/2018-11-21-sufrimiento-futuro/index.md) (https://manuherran.com/sufrimiento-futuro/)
+- **Does god exist? (2018; updated / actualizado 2023)**
+  - EN: [Does god exist?](posts/2018/2018-11-28-does-god-exist/index.md) (https://manuherran.com/does-god-exist/)
+  - ES: [¿Dios existe?](posts/2018/2018-11-20-dios-existe/index.md) (https://manuherran.com/dios-existe/)
+- **How and why quantum computers (2018; updated / actualizado 2024)**
+  - EN: [How and why quantum computers](posts/2018/2018-11-14-how-and-why-quantum-computers/index.md) (https://manuherran.com/how-and-why-quantum-computers/)
+  - ES: [Ordenadores cuánticos: cómo y por qué](posts/2018/2018-11-14-ordenadores-cuanticos-como-y-por-que/index.md) (https://manuherran.com/ordenadores-cuanticos-como-y-por-que/)
+- **Humanism (2018; updated / actualizado 2026)**
+  - EN: [Humanism](posts/2018/2018-11-13-humanism/index.md) (https://manuherran.com/humanism/)
+  - ES: [Humanismo](posts/2018/2018-11-13-humanismo/index.md) (https://manuherran.com/humanismo/)
+- **Reasoning with analogies and coffee stir sticks: Can robots feel? (2018; updated / actualizado 2019)**
+  - EN: [Reasoning with analogies and coffee stir sticks: Can robots feel?](posts/2018/2018-10-31-reasoning-with-analogies-and-coffee-stir-sticks-can-robots-feel/index.md) (https://manuherran.com/reasoning-with-analogies-and-coffee-stir-sticks-can-robots-feel/)
+  - ES: [Razonando con analogías y palitos de café: ¿los robots pueden sentir?](posts/2018/2018-10-31-razonando-con-analogias-y-palitos-de-cafe-los-robots-pueden-sentir/index.md) (https://manuherran.com/razonando-con-analogias-y-palitos-de-cafe-los-robots-pueden-sentir/)
+- **Metaphors of Empty Individualism (2018; updated / actualizado 2020)**
+  - EN: [Metaphors of Empty Individualism](posts/2018/2018-08-12-metaphors-of-empty-individualism/index.md) (https://manuherran.com/metaphors-of-empty-individualism/)
+  - ES: [Metáforas del Individualismo Vacío](posts/2018/2018-08-12-metaforas-del-individualismo-vacio/index.md) (https://manuherran.com/metaforas-del-individualismo-vacio/)
+- **A map of theories, approaches and paradigms related to consciousness, sentience and identity (2018; updated / actualizado 2024)**
+  - EN: [A map of theories, approaches and paradigms related to consciousness, sentience and identity](posts/2018/2018-08-01-a-map-of-theories-approaches-and-paradigms-related-to-consciousness-sentience-and-identity/index.md) (https://manuherran.com/a-map-of-theories-approaches-and-paradigms-related-to-consciousness-sentience-and-identity/)
+  - ES: [Un mapa de teorías, enfoques y paradigmas relacionados con la consciencia, la sintiencia y la identidad](posts/2018/2018-08-01-un-mapa-de-teorias-enfoques-y-paradigmas-relacionados-con-la-consciencia-la-sintiencia-y-la-identidad/index.md) (https://manuherran.com/un-mapa-de-teorias-enfoques-y-paradigmas-relacionados-con-la-consciencia-la-sintiencia-y-la-identidad/)
+- **Assessment of transhumanism and technology from an effective altruism perspective based on hedonism (2018; updated / actualizado 2021)**
+  - EN: [Assessment of transhumanism and technology from an effective altruism perspective based on hedonism](posts/2018/2018-07-24-assessment-of-transhumanism-and-technology-from-an-effective-altruism-perspective-based-on-hedonism/index.md) (https://manuherran.com/assessment-of-transhumanism-and-technology-from-an-effective-altruism-perspective-based-on-hedonism/)
+  - ES: [Valoración del transhumanismo y la tecnología desde una perspectiva de altruismo eficaz basado en el hedonismo](posts/2018/2018-07-24-valoracion-del-transhumanismo-y-la-tecnologia-desde-una-perspectiva-de-altruismo-eficaz-basado-en-el-hedonismo/index.md) (https://manuherran.com/valoracion-del-transhumanismo-y-la-tecnologia-desde-una-perspectiva-de-altruismo-eficaz-basado-en-el-hedonismo/)
+- **Empty, Open and Closed Individualism (2018; updated / actualizado 2020)**
+  - EN: [Empty, Open and Closed Individualism](posts/2018/2018-07-09-empty-open-and-closed-individualism/index.md) (https://manuherran.com/empty-open-and-closed-individualism/)
+  - ES: [Individualismo Vacío, Abierto y Cerrado](posts/2018/2018-07-09-individualismo-vacio-abierto-y-cerrado/index.md) (https://manuherran.com/individualismo-vacio-abierto-y-cerrado/)
+- **Metaphors of Open Individualism (2018; updated / actualizado 2020)**
+  - EN: [Metaphors of Open Individualism](posts/2018/2018-06-06-metaphors-of-open-individualism/index.md) (https://manuherran.com/metaphors-of-open-individualism/)
+  - ES: [Metáforas del Individualismo Abierto](posts/2018/2018-06-06-metaforas-del-individualismo-abierto/index.md) (https://manuherran.com/metaforas-del-individualismo-abierto/)
+- **Simulation of philosophical hypotheses about sentience: a system for understanding and assessment of metaphysical theories of sentience (2018; updated / actualizado 2020)**
+  - EN: [Simulation of philosophical hypotheses about sentience: a system for understanding and assessment of metaphysical theories of sentience](posts/2018/2018-06-03-simulation-of-philosophical-hypotheses-about-sentience-a-system-for-understanding-and-assessment-of-metaphysical-theories-of-sentience/index.md) (https://manuherran.com/simulation-of-philosophical-hypotheses-about-sentience-a-system-for-understanding-and-assessment-of-metaphysical-theories-of-sentience/)
+  - ES: [Simulación de hipótesis filosóficas sobre la sintiencia: un sistema para comprender y evaluar teorías metafísicas de la sintiencia](posts/2018/2018-06-03-simulacion-de-hipotesis-filosoficas-sobre-la-sintiencia-un-sistema-para-comprender-y-evaluar-teorias-metafisicas-de-la-sintiencia/index.md) (https://manuherran.com/simulacion-de-hipotesis-filosoficas-sobre-la-sintiencia-un-sistema-para-comprender-y-evaluar-teorias-metafisicas-de-la-sintiencia/)
+- **How to recognize sentience? (2018; updated / actualizado 2026)**
+  - EN: [How to recognize sentience?](posts/2018/2018-04-19-how-to-recognize-sentience/index.md) (https://www.manuherran.com/how-to-recognize-sentience/)
+  - ES: [¿Cómo reconocer la sintiencia?](posts/2018/2018-04-19-como-reconocer-la-sintiencia/index.md) (https://www.manuherran.com/como-reconocer-la-sintiencia/)
+- **The origin of selfishness (2018; updated / actualizado 2019)**
+  - EN: [The origin of selfishness](posts/2018/2018-01-17-the-origin-of-selfishness/index.md) (https://www.manuherran.com/the-origin-of-selfishness/)
+  - ES: [El origen del egoísmo](posts/2018/2018-01-17-el-origen-del-egoismo/index.md) (https://www.manuherran.com/el-origen-del-egoismo/)
+- **Existential biases (2017; updated / actualizado 2026)**
+  - EN: [Existential biases](posts/2017/2017-12-31-existential-biases/index.md) (https://www.manuherran.com/existential-biases/)
+  - ES: [Sesgos existenciales](posts/2017/2017-12-31-sesgos-existenciales/index.md) (https://www.manuherran.com/sesgos-existenciales/)
+- **Healing disease? Or alleviating suffering? (2017; updated / actualizado 2019)**
+  - EN: [Healing disease? Or alleviating suffering?](posts/2019/2019-07-07-healing-disease-or-alleviating-suffering/index.md) (https://manuherran.com/healing-disease-or-alleviating-suffering/)
+  - ES: [De la curación de la enfermedad al cuidado de la salud](posts/2017/2017-11-20-de-la-curacion-de-la-enfermedad-al-cuidado-de-la-salud/index.md) (https://manuherran.com/de-la-curacion-de-la-enfermedad-al-cuidado-de-la-salud/)
+- **Interests, preferences, pain and suffering (2017; updated / actualizado 2024)**
+  - EN: [Interests, preferences, pain and suffering](posts/2017/2017-10-30-interests-preferences-pain-and-suffering/index.md) (https://www.manuherran.com/interests-preferences-pain-and-suffering/)
+  - ES: [Intereses, preferencias, dolor y sufrimiento](posts/2017/2017-10-30-intereses-preferencias-dolor-y-sufrimiento/index.md) (https://www.manuherran.com/intereses-preferencias-dolor-y-sufrimiento/)
+- **The big lie (2017; updated / actualizado 2026)**
+  - EN: [The big lie](posts/2017/2017-09-06-the-big-lie/index.md) (https://www.manuherran.com/the-big-lie/)
+  - [(Amazon Paperback)](https://www.amazon.com/dp/1549654934)
+  - [(Amazon Kindle Edition)](https://www.amazon.com/dp/B075BGS6RL)
+  - ES: [La gran mentira](posts/2017/2017-09-06-la-gran-mentira/index.md) (https://www.manuherran.com/la-gran-mentira/)
+  - FR: [Le grand mensonge](https://lamorce.co/le-grand-mensonge/)
+  - [L’Amorce – Revue contre le spécisme](https://lamorce.co/)
+- **Paneudaimonia: making plausible the idea of a happy universe, plus a technique to quit smoking (2017; updated / actualizado 2023)**
+  - EN: [Paneudaimonia: making plausible the idea of a happy universe, plus a technique to quit smoking](posts/2017/2017-09-01-paneudaimonia-making-plausible-the-idea-of-a-happy-universe-plus-a-technique-to-quit-smoking/index.md) (https://www.manuherran.com/paneudaimonia-making-plausible-the-idea-of-a-happy-universe-plus-a-technique-to-quit-smoking/)
+  - ES: [Paneudaimonia: haciendo plausible la idea de un universo feliz, más una técnica para dejar de fumar](posts/2017/2017-09-01-paneudaimonia-haciendo-plausible-la-idea-de-un-universo-feliz-mas-una-tecnica-para-dejar-de-fumar/index.md) (https://www.manuherran.com/paneudaimonia-haciendo-plausible-la-idea-de-un-universo-feliz-mas-una-tecnica-para-dejar-de-fumar/)
+- **Implications of a plausible Sentience Platonism in the prevention of suffering (2017; updated / actualizado 2024)**
+  - EN: [Implications of a plausible Sentience Platonism in the prevention of suffering](posts/2017/2017-06-09-implications-of-a-plausible-sentience-platonism-in-the-prevention-of-suffering/index.md) (https://www.manuherran.com/implications-of-a-plausible-sentience-platonism-in-the-prevention-of-suffering/)
+  - [(PDF)](https://manuherran.com/wp-content/uploads/2018/03/Implications-of-a-plausible-Sentience-Platonism-in-the-prevention-of-suffering.pdf)
+  - ES: [Implicaciones de un plausible platonismo de la sintiencia en la prevención del sufrimiento](posts/2017/2017-06-09-implicaciones-de-un-plausible-platonismo-de-la-sintiencia-en-la-prevencion-del-sufrimiento/index.md) (https://www.manuherran.com/implicaciones-de-un-plausible-platonismo-de-la-sintiencia-en-la-prevencion-del-sufrimiento/)
+  - [(PDF)](https://manuherran.com/wp-content/uploads/2018/03/Implicaciones-de-un-plausible-platonismo-de-la-sintiencia-en-la-prevención-del-sufrimiento.pdf)
+- **Five common mistakes in the interpretation of the concept of speciesism (2017; updated / actualizado 2020)**
+  - EN: [Five common mistakes in the interpretation of the concept of speciesism](posts/2017/2017-04-23-five-common-mistakes-in-the-interpretation-of-the-concept-of-speciesism/index.md) (https://manuherran.com/five-common-mistakes-in-the-interpretation-of-the-concept-of-speciesism/)
+  - ES: [Cinco errores comunes en la interpretación del concepto de especismo](posts/2017/2017-04-23-cinco-errores-comunes-en-la-interpretacion-del-concepto-de-especismo/index.md) (https://manuherran.com/cinco-errores-comunes-en-la-interpretacion-del-concepto-de-especismo/)
+- **Ethics is a masquerade, the show must go on (2017; updated / actualizado 2022)**
+  - EN: [Ethics is a masquerade, the show must go on](posts/2017/2017-01-04-ethics-is-a-masquerade-the-show-must-go-on/index.md) (https://manuherran.com/ethics-is-a-masquerade-the-show-must-go-on/)
+  - ES: [La ética es una farsa, el espectáculo debe continuar](posts/2017/2017-01-04-la-etica-es-una-farsa-el-espectaculo-debe-continuar/index.md) (https://manuherran.com/la-etica-es-una-farsa-el-espectaculo-debe-continuar/)
+- **Sentience platonism (2016; updated / actualizado 2026)**
+  - EN: [Sentience platonism](posts/2016/2016-09-28-sentience-platonism/index.md) (https://www.manuherran.com/sentience-platonism/)
+  - [(PDF)](https://manuherran.com/wp-content/uploads/Sentience-Platonism.pdf)
+  - [(Academia)](https://www.academia.edu/30182614/Sentience_Platonism)
+  - ES: [Platonismo sentiente](posts/2016/2016-09-28-platonismo-sentiente/index.md) (https://www.manuherran.com/platonismo-sentiente/)
+  - [(PDF)](https://manuherran.com/wp-content/uploads/Platonismo-sentiente.pdf)
+  - [(Academia)](https://www.academia.edu/30182627/Platonismo_sentiente)
+- **How does it work the mechanism that ignores the sentience of non-human animals (2016; updated / actualizado 2026)**
+  - EN: [How does it work the mechanism that ignores the sentience of non-human animals](posts/2016/2016-09-04-how-does-it-work-the-mechanism-that-ignores-the-sentience-of-non-human-animals/index.md) (https://manuherran.com/how-does-it-work-the-mechanism-that-ignores-the-sentience-of-non-human-animals/)
+  - ES: [Cómo funciona el mecanismo que ignora la sintiencia de los animales no humanos](posts/2016/2016-09-04-como-funciona-el-mecanismo-que-ignora-la-sintiencia-de-los-animales-no-humanos/index.md) (https://manuherran.com/como-funciona-el-mecanismo-que-ignora-la-sintiencia-de-los-animales-no-humanos/)
+- **Symmetry between emergentism and immersionism (2016; updated / actualizado 2020)**
+  - EN: [Symmetry between emergentism and immersionism](posts/2016/2016-02-07-symmetry-between-emergentism-and-immersionism/index.md) (https://www.manuherran.com/symmetry-between-emergentism-and-immersionism/)
+  - ES: [Simetría entre emergentismo e inmersionismo](posts/2016/2016-02-07-simetria-entre-emergentismo-e-inmersionismo/index.md) (https://www.manuherran.com/simetria-entre-emergentismo-e-inmersionismo/)
+- **Patterns, coherence, and the strange spaces of sentiocentrism (2016; updated / actualizado 2026)**
+  - EN: [Patterns, coherence, and the strange spaces of sentiocentrism](posts/2016/2016-02-07-patterns-coherence-and-the-strange-spaces-of-sentiocentrism/index.md) (https://www.manuherran.com/patterns-coherence-and-the-strange-spaces-of-sentiocentrism/)
+  - ES: [Patrones, coherencia y los lugares extraños del sensocentrismo](posts/2016/2016-02-07-patrones-coherencia-y-los-lugares-extranos-del-sensocentrismo/index.md) (https://www.manuherran.com/patrones-coherencia-y-los-lugares-extranos-del-sensocentrismo/)
+- **A map of metaphysical theories of sentience (2015; updated / actualizado 2026)**
+  - EN: [A map of metaphysical theories of sentience](posts/2018/2018-10-02-a-map-of-metaphysical-theories-of-sentience/index.md) (https://manuherran.com/a-map-of-metaphysical-theories-of-sentience/)
+  - ES: [Un mapa de las teorías metafísicas de la sintiencia](posts/2018/2018-10-02-un-mapa-de-las-teorias-metafisicas-de-la-sintiencia/index.md) (https://manuherran.com/un-mapa-de-las-teorias-metafisicas-de-la-sintiencia/)
+- **The radio metaphor explanation in the description of reality and subjectivity (2014; updated / actualizado 2022)**
+  - EN: [The radio metaphor explanation in the description of reality and subjectivity](posts/2014/2014-12-30-the-radio-metaphor-explanation-in-the-description-of-reality-and-subjectivity/index.md) (https://www.manuherran.com/the-radio-metaphor-explanation-in-the-description-of-reality-and-subjectivity/)
+  - ES: [Explicación de la metáfora de la radio en la descripción de la Realidad y la subjetividad](posts/2014/2014-12-30-explicacion-de-la-metafora-de-la-radio-en-la-descripcion-de-la-realidad-y-la-subjetividad/index.md) (https://www.manuherran.com/explicacion-de-la-metafora-de-la-radio-en-la-descripcion-de-la-realidad-y-la-subjetividad/)
+
+## Other posts / Otras entradas
+
+Entradas publicadas que no aparecen en la lista de https://manuherran.com/articles/.
+
+- 2026-12-18 [The alignment problem is not a problem, it is a solution](posts/2026/2026-12-18-the-alignment-problem-is-not-a-problem-it-is-a-solution/index.md)
+- 2026-12-18 [El problema del alineamiento no es un problema, es una solución](posts/2026/2026-12-18-el-problema-del-alineamiento-no-es-un-problema-es-una-solucion/index.md)
+- 2026-09-12 [Benchmark filosófico de IA · Resultado 02](posts/2026/2026-09-12-benchmark-filosofico-de-ia-·-resultado-02/index.md)
+- 2026-09-12 [Benchmark filosófico de IA · Resultado 01](posts/2026/2026-09-12-benchmark-filosofico-de-ia-·-resultado-01/index.md)
+- 2023-05-30 [A sentient world that works by gradients of bliss](posts/2023/2023-05-30-a-sentient-world-that-works-by-gradients-of-bliss/index.md)
+- 2023-04-29 [Metaphors of immersionism](posts/2023/2023-04-29-metaphors-of-immersionism/index.md)
+- 2022-04-06 [Dan Geinster’s texts](posts/2022/2022-04-06-dan-geinsters-texts/index.md)
+- 2022-02-27 [Cómo sobrevivir a un ataque nuclear, en 60 segundos](posts/2022/2022-02-27-como-sobrevivir-a-un-ataque-nuclear-en-60-segundos/index.md)
+- 2020-04-01 [Consecuencias sociales, políticas y económicas del COVID-19](posts/2020/2020-04-01-consecuencias-sociales-politicas-y-economicas-del-covid-19/index.md)
+- 2019-09-07 [Una visión de un mundo sin dinero.](posts/2019/2019-09-07-una-vision-de-un-mundo-sin-dinero/index.md)
+- 2019-09-07 [A vision of a world without money](posts/2019/2019-09-07-a-vision-of-a-world-without-money/index.md)
+- 2019-08-14 [What the hell is “to emerge”?](posts/2019/2019-08-14-what-the-hell-is-to-emerge/index.md)
+- 2019-08-14 [¿Qué diantres es “emerger”?](posts/2019/2019-08-14-que-diantres-es-emerger/index.md)
+- 2019-06-30 [On theories of sentience: a talk with Magnus Vinding](posts/2019/2019-06-30-on-theories-of-sentience-a-talk-with-magnus-vinding/index.md)
+- 2019-06-23 [Project evaluation: simulate theories about sentience?](posts/2019/2019-06-23-project-evaluation-simulate-theories-about-sentience/index.md)
+- 2019-06-23 [Evaluación de proyectos: ¿Simular teorías sobre la sintiencia?](posts/2019/2019-06-23-evaluacion-de-proyectos-simular-teorias-sobre-la-sintiencia/index.md)
+- 2019-06-06 [Entendemos bien las experiencias y comportamientos en relación al sexo?](posts/2019/2019-06-06-entendemos-bien-las-experiencias-y-comportamientos-en-relacion-al-sexo/index.md)
+- 2019-05-25 [Jiwoon Hwang Resources](posts/2019/2019-05-25-jiwoon-hwang-resources/index.md)
+- 2019-04-25 [Sensaciones (o Sentidos), Emociones y Sentimientos](posts/2019/2019-04-25-sensaciones-o-sentidos-emociones-y-sentimientos/index.md)
+- 2019-04-25 [Sensations (or Senses), Emotions and Feelings](posts/2019/2019-04-25-sensations-or-senses-emotions-and-feelings/index.md)
+- 2019-04-14 [Definiciones](posts/2019/2019-04-14-definiciones/index.md)
+- 2019-03-25 [About Sentience Platonism and removing past suffering](posts/2019/2019-03-25-about-sentience-platonism-and-removing-past-suffering/index.md)
+- 2019-03-25 [Sobre el platonismo de la sintiencia y la eliminación del sufrimiento del pasado](posts/2019/2019-03-25-sobre-el-platonismo-de-la-sintiencia-y-la-eliminacion-del-sufrimiento-del-pasado/index.md)
+- 2019-02-22 [Why trying to commit suicide is a bad idea](posts/2019/2019-02-22-why-trying-to-commit-suicide-is-a-bad-idea/index.md)
+- 2019-02-22 [Por qué intentar suicidarse es una mala idea](posts/2019/2019-02-22-por-que-intentar-suicidarse-es-una-mala-idea/index.md)
+- 2019-01-29 [Taller de sintiencia en máquinas (Altruismo Eficaz Madrid)](posts/2019/2019-01-29-taller-de-sintiencia-en-maquinas-altruismo-eficaz-madrid/index.md)
+- 2019-01-20 [Sentience in machines flash talk (suffering focused ethics retreat)](posts/2019/2019-01-20-sentience-in-machines-flash-talk-suffering-focused-ethics-retreat/index.md)
+- 2018-12-15 [Attributes, attitudes and behaviors to avoid existential and technological risks](posts/2018/2018-12-15-attributes-attitudes-and-behaviors-to-avoid-existential-and-technological-risks/index.md)
+- 2018-12-15 [Atributos, actitudes y comportamientos para evitar los riesgos existenciales y tecnológicos](posts/2018/2018-12-15-atributos-actitudes-y-comportamientos-para-evitar-los-riesgos-existenciales-y-tecnologicos/index.md)
+- 2018-11-28 [Definition of psychological suffering, physical suffering, psychological pleasure and physical pleasure](posts/2018/2018-11-28-definition-of-psychological-suffering-physical-suffering-psychological-pleasure-and-physical-pleasure/index.md)
+- 2018-11-28 [Definición de sufrimiento psicológico, sufrimiento físico, placer psicológico y placer físico](posts/2018/2018-11-28-definicion-de-sufrimiento-psicologico-sufrimiento-fisico-placer-psicologico-y-placer-fisico/index.md)
+- 2018-10-25 [Un ejemplo de simulación de teorías de la sintiencia](posts/2018/2018-10-25-un-ejemplo-de-simulacion-de-teorias-de-la-sintiencia/index.md)
+- 2018-10-25 [An example of simulation of theories of sentience](posts/2018/2018-10-25-an-example-of-simulation-of-theories-of-sintience/index.md)
+- 2018-10-21 [Maximizing pleasure, reducing suffering (about two types of orgasms)](posts/2018/2018-10-21-maximizing-pleasure-reducing-suffering/index.md)
+- 2018-10-07 [Freedom](posts/2018/2018-10-07-freedom/index.md)
+- 2018-10-07 [Libertad](posts/2018/2018-10-07-libertad/index.md)
+- 2018-10-07 [Humans needed](posts/2018/2018-10-07-humans-needed/index.md)
+- 2018-10-07 [Se necesitan humanos](posts/2018/2018-10-07-se-necesitan-humanos/index.md)
+- 2018-10-07 [No castigues al culpable](posts/2018/2018-10-07-no-castigues-al-culpable/index.md)
+- 2018-10-07 [Don’t punish the guilty](posts/2018/2018-10-07-dont-punish-the-guilty/index.md)
+- 2018-10-07 [El hombre que vino del futuro](posts/2018/2018-10-07-el-hombre-que-vino-del-futuro/index.md)
+- 2018-09-02 [Maximizando el placer, reduciendo el sufrimiento (sobre dos tipos de orgasmos)](posts/2018/2018-09-02-maximizando-el-placer-reduciendo-el-sufrimiento/index.md)
+- 2018-07-30 [El principito](posts/2018/2018-07-30-el-principito/index.md)
+- 2018-07-30 [The little prince](posts/2018/2018-07-30-the-little-prince/index.md)
+- 2018-04-11 [Quick reference to translate large figures from English to Spanish](posts/2018/2018-04-11-quick-reference-to-translate-large-figures-from-english-to-spanish/index.md)
+- 2018-04-11 [Referencia rápida para traducir grandes números del inglés al español](posts/2018/2018-04-11-referencia-rapida-para-traducir-grandes-numeros-del-ingles-al-espanol/index.md)
+- 2018-03-27 [¿Sienten las máquinas? (Parte 1)](posts/2018/2018-03-27-sienten-las-maquinas-parte-1/index.md)
+- 2017-12-10 [Inteligencia General Artificial Utilitarista (IGAU)](posts/2017/2017-12-10-inteligencia-general-artificial-utilitarista-igau/index.md)
+- 2017-12-10 [Utilitarian Artificial General Intelligence (UAGI)](posts/2017/2017-12-10-utilitarian-artificial-general-intelligence-uagi/index.md)
+- 2017-12-01 [La especie más poderosa](posts/2017/2017-12-01-la-especie-mas-poderosa/index.md)
+- 2017-11-30 [The streetlight principle](posts/2017/2017-11-30-the-streetlight-principle/index.md)
+- 2017-11-30 [El principio de la farola encendida](posts/2017/2017-11-30-el-principio-de-la-farola-encendida/index.md)
+- 2017-11-20 [Gestión del talento antes que desarrollo de habilidades](posts/2017/2017-11-20-gestion-del-talento-antes-que-desarrollo-de-habilidades/index.md)
+- 2017-11-20 [Ciencia y creencia – El factor cooperación en la evolución](posts/2017/2017-11-20-ciencia-y-creencia-el-factor-cooperacion-en-la-evolucion/index.md)
+- 2017-11-20 [Atreverse a ser diferente](posts/2017/2017-11-20-atreverse-a-ser-diferente/index.md)
+- 2017-11-20 [Racionalismo, empirismo y extremidades fantasma](posts/2017/2017-11-20-racionalismo-empirismo-y-extremidades-fantasma/index.md)
+- 2017-09-12 [Sentience experiment with a bottle of vodka](posts/2017/2017-09-12-sentience-experiment-with-a-bottle-of-vodka/index.md)
+- 2017-09-12 [Experimento de sintiencia con una botella de vodka](posts/2017/2017-09-12-experimento-de-sintiencia-con-una-botella-de-vodka/index.md)
+- 2016-04-01 [Cuando el cliente no es lo primero y la rentabilidad tampoco](posts/2016/2016-04-01-cuando-el-cliente-no-es-lo-primero-y-la-rentabilidad-tampoco/index.md)
+- 2015-09-05 [Hypotesis: Subjectivity is neither created nor destroyed only revealed](posts/2015/2015-09-05-hypotesis-subjectivity-is-neither-created-nor-destroyed-only-revealed/index.md)
+- 2015-09-05 [La subjetividad ni se crea ni se destruye, sólo se desvela](posts/2015/2015-09-05-la-subjetividad-ni-se-crea-ni-se-destruye-solo-se-desvela/index.md)
+- 2007-08-07 [Masters of the Nematollahi sufi order](posts/2007/2007-08-07-masters-of-the-nematollahi-sufi-order/index.md)
+- 2002-09-14 [Una introducción y una gramática para el dilema del prisionero](posts/2002/2002-09-14-una-introduccion-y-una-gramatica-para-el-dilema-del-prisionero/index.md)
+- 2000-07-15 [Cómo diseñar grandes variables en bases de datos multidimensionales](posts/2000/2000-07-15-como-disenar-grandes-variables-en-bases-de-datos-multidimensionales/index.md)
+- 2000-05-15 [Sobre mí](posts/2000/2000-05-15-sobre-mi/index.md)
+- 2000-05-15 [About me](posts/2000/2000-05-15-about-me/index.md)
