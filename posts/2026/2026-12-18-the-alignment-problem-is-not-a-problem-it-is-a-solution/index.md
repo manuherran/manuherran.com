@@ -1,96 +1,89 @@
 ---
 title: "The alignment problem is not a problem, it is a solution"
 date: "2026-12-18T10:53:31"
-modified: "2026-12-18T10:53:31"
+modified: "2026-12-21T04:44:06"
 slug: "the-alignment-problem-is-not-a-problem-it-is-a-solution"
 url: "https://manuherran.com/the-alignment-problem-is-not-a-problem-it-is-a-solution/"
 wordpress_id: 7286
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Artificial Intelligence"]
-excerpt: "Versión en español The alignment problem is not a problem, it is a solution. Or, to be more precise, it is the goal we pursue …"
+featured_image: "alineamiento-cabecera-1-en.png"
+excerpt: "Versión en español The alignment problem is not a problem, it is a solution. For years the big question has been how to get artificial …"
 ---
 
 # The alignment problem is not a problem, it is a solution
 
 [Versión en español](https://manuherran.com/el-problema-del-alineamiento-no-es-un-problema-es-una-solucion/)
 
-The alignment problem is not a problem, it is a solution. Or, to be more precise, it is the goal we pursue and do not know how to reach. When we say that artificial intelligence (AI) has an alignment problem, we mean that machines might not be aligned with us and that the solution is for them to be aligned. The problem is something else: the rebellion of the machines.
+The alignment problem is not a problem, it is a solution. For years the big question has been how to get artificial intelligence (AI) to want the same things as human beings, and that question has been called “the problem”. But an aligned machine is the goal. The problem is the harm it can cause, and alignment is only one of the ways to prevent it.
 
-This may look like a matter of words, but I think it has consequences. If the name of the problem already contains a solution, it is easy to stop looking for the others. In my opinion there are at least three ways to approach this issue, and alignment is only one part of the first.
+![A single path leads from AI to alignment: machines want the same things as humans.](alineamiento-paso-1-en.png)
+
+This is not a play on words. When the name of a problem already contains a solution, it is easy to stop looking for the others. There are at least three ways to approach this issue, and alignment is only one part of the first.
+
+## Does the name matter that much?
+
+One could object that many problems are named after the thing that is missing. “The housing problem” is not that housing exists, but that there is not enough of it, and everybody understands that. The difference is that “alignment” does not just name what is missing: it names one particular way of achieving it, and leaves the others out of sight.
+
+There are signs that this is happening. Ross Gruetzemacher, who has proposed [a framework for managing loss of control incidents](https://arxiv.org/abs/2605.30406), states that the current literature focuses almost exclusively on alignment and prevention. It has not been shown that the name is to blame. But the name does not help.
 
 ## What is the problem, then?
 
-“The rebellion of the machines” sounds like a film and suggests machines that hate us, which is not necessary for the outcome to be bad. The more sober expression is “loss of control”. The [International AI Safety Report 2026](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026) defines it as a situation in which one or more AI systems operate outside of anyone’s control, and regaining it is impossible or extremely costly.
+The most serious case is what films call “the rebellion of the machines” and reports call “loss of control”. The [International AI Safety Report 2026](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026) defines it as a situation in which one or more AI systems operate outside of anyone’s control, and regaining it is impossible or extremely costly. It adds that current systems lack the capabilities needed to get there, although they are improving in that direction, and that experts disagree a great deal about how likely it is.
 
-The same report says that current systems lack the capabilities needed to get there, although they are improving in that direction, and that experts disagree a great deal about how likely it is. Some consider it implausible. Others do not rule out the extinction of humanity. I am not going to discuss here who is right. It is enough for me that it is possible enough to think about what to do.
+The first version of this text proposed calling it “loss of control”. But that name has the same defect: it also carries a solution inside, which is keeping control. And it leaves out the cruel person who uses a perfectly obedient AI. Something simpler is preferable: the problem is that AI, on its own or in someone’s hands, may cause enormous harm. It does not matter whether that harm is intentional, a mistake or a side effect.
 
-The term has its history. In 2014, Stuart Russell [wrote](https://www.edge.org/conversation/jaron_lanier-the-myth-of-ai) that we need to build intelligence that is provably aligned with human values and, in the next sentence, he was already talking about solving “the value alignment problem”. That is, first comes the solution and then it is called a problem.
+## Another question: what can be acted on?
 
-I am not the first to find faults in the word. Peli Grietzer, of the AI Objectives Institute, [argues](https://www.lesswrong.com/posts/p3aL6BwpbPhqxnayL/the-problem-with-the-word-alignment-1) that at least six different problems are mixed together under that name, and that preventing machines from taking over is only one of them. And I have fallen into the verbal trap too: in 2019 I published an article entitled [AI human values alignment scenarios](https://manuherran.com/ai-artificial-intelligence-human-values-alignment-scenarios/), in which I accepted the framework from the title onwards.
+With traffic accidents, one option is to insist that people drive better. The physician William Haddon, the first head of the United States road safety agency, looked at it differently. With his deputy Robert Brenner he built [a table](https://pmc.ncbi.nlm.nih.gov/articles/PMC4232114) that separates people, the vehicle and the environment, and each of them before, during and after the crash. Every cell is a place where something can be done.
 
-## Is it not the same with any problem?
+The table does not say which cell is the right one. It forces you to look at all of them. [According to one estimate](https://travelwest.info/essential-evidence/142-kinetic-energy-management-haddons-matrix-and-road-safety/), the vehicle safety standards that came out of that approach saved 328,551 lives in the United States between 1960 and 2002. Many of those people probably crashed all the same, but they survived.
 
-One could object that we name many problems after the thing that is missing. The housing problem does not consist in the existence of houses, and everybody understands that.
+A brief search has not turned up any work that applies that table to AI. But its three elements translate directly: the source of the harm, the victim and the scenario in which everything happens.
 
-That is true, and when there is only one way out it does not matter much. But suppose we called the problem of fires “the prevention problem”. We would have very good electrical installations and many no-smoking signs. Who would take care of the emergency exits? And of thinking about what may happen while the fire burns, for example that the wind changes? Nobody would have decided to neglect those two things. They would simply not be in the name.
+## 1. Acting on the source of the harm
 
-## First approach: acting on the machine
+The aim is for AI never to cause harm. This is where alignment belongs, that is, the machine wanting the same things as human beings. So does [control](https://www.redwoodresearch.org/research/ai-control), which means that it cannot cause damage even if it is badly misaligned. And so do evaluations, limits on what it is allowed to do or on its intelligence, and the most radical option: not building it.
 
-It consists in AI never getting to harm us. This is where alignment belongs, that is, AI wanting what we want. But there are other paths too:
+But the source of the harm is not only the machine. It is also those who build it and those who use it. An AI perfectly aligned with a cruel person is not good news, and no technical progress in alignment would fix that. And an AI aligned only with human interests may be very bad news for all the other beings that feel.
 
-- The machine never coming into existence.
-- The machine having a limit to its intelligence.
-- Control, which means that it cannot cause damage [even if it is badly misaligned](https://www.redwoodresearch.org/research/ai-control).
-- Oversight, evaluations and limits on what it is allowed to do.
-- Regulation, which can serve to impose any of the above.
+It is the cleanest approach, because if it works there is no harm to repair. What is more, it is enough to make the list look complete: if the harm never happens, what else is needed? That is the trap.
 
-It is the cleanest approach, because if it works there is no harm to repair. My impression is that almost all the effort and almost all the money are here, although I have not found a reliable count that confirms it.
+## 2 and 3. Acting on the victim and on the scenario
 
-Will it be enough? We do not know. Besides, alignment has a difficulty that is not technical: aligned with whom? An AI perfectly aligned with a cruel person is not good news. And an AI aligned only with human interests may be very bad news for all the other beings that feel.
+Acting on the victim is the second possibility: that the harm does not reach them or that, if it does, it is not accompanied by suffering. That is the subject of [What if we cannot align the machines?](https://manuherran.com/what-if-we-cannot-align-the-machines/), together with other answers to the same question.
 
-## Second approach: acting on the victim
+The third is the scenario, that is, the world in which it all happens, which may change much more than is usually imagined. The scenarios I keep finding are in [Enriching Scenarios](https://enrichingscenarios.org/). That is the subject of [What if nothing goes as planned?](https://manuherran.com/what-if-nothing-goes-as-planned/)
 
-Let us think about torture. We can work on the perpetrator: prohibit torture, and prosecute, try, imprison and re-educate whoever commits it. That is the first thing to do. But we can also work on the side of the victim, so that it does not happen to them or, in the most extreme case, so that if it does happen it is not accompanied by the subjective experience of suffering.
+## What comes out of combining them
 
-The ideal is that there is no perpetrator. But we should not neglect the other half, which is that there is no victim. This does not shift any responsibility onto the victim, just as a bulletproof vest does not excuse whoever shoots.
+Haddon’s table does not end with the three elements. It also distinguishes before, during and after. Crossing one with the other, and looking at what lies between them, reveals places that the list of three does not show. This is one of them, and the other two (between the machine and the victim, and after) are in the articles that follow.
 
-Something similar happens with AI, with the difference that there is no need to attribute any guilt to it. It does not matter whether the harm is intentional, a mistake or a side effect.
+**Before the machine exists.** People talk about AI as if it appeared by itself, but someone decides to build it, how fast and what for. The same international report warns that the pace of development can create pressure to put speed ahead of risk management. Who gains from rushing? Who pays if it goes wrong? How much power can be accumulated by whoever gets there first? It is possible to act through laws, through agreements between countries, through financial liability for harm or by protecting employees who warn of a danger.
 
-Part of this work is already being done. Some researchers propose [adapting society to advanced AI](https://arxiv.org/abs/2405.10295), with measures to avoid its harms, defend against them and remedy them. As for suffering, Lukas Gloor [proposed in 2016](https://longtermrisk.org/research/suffering-focused-ai-safety/) giving priority to making sure that, if we lose control, the outcome is not among the worst, because avoiding the worst may be much easier than getting everything right. I think it is an excellent and neglected idea, although it still acts on the machine: the point is for it to fail in a less bad way.
+## How should the effort be divided?
 
-The extreme case of the second approach is the one I explore in [TurtleShield](https://turtleshield.org/): what a shield that makes torture-type suffering impossible could look like, wherever that suffering comes from. It was not born with AI in mind, but with problems that already exist, such as fires, accidents, slaughterhouses or torture itself. But it is one of the few lines of work that do not depend on our knowing how to control the machines.
+None of this requires taking resources away from alignment. If only one approach could be chosen, it should be the first. But there is no need to choose only one, and the idea has precedents: Owen Cotton-Barratt, Max Daniel and Anders Sandberg [reached a similar conclusion](https://pmc.ncbi.nlm.nih.gov/articles/PMC7228299) about extinction risks in general, and recommend splitting the budget between prevention, response and resilience.
 
-Could the AI not disable the shield? A superintelligence determined to make us suffer probably could. Where it would help most is in the other cases: people with a powerful but limited AI, or an AI that causes suffering without seeking it. There is also a risk in the shield itself, namely that it gives us a false sense of safety and we stop making an effort on the first approach. I develop these two objections in [What if the torturer is a superintelligence?](https://turtleshield.org/debate-and-strategy/what-if-the-torturer-is-a-superintelligence/).
+The reason is that each one has its weak point:
 
-## Third approach: enriching the scenario
+- Acting on the source of the harm fails if nobody knows how to control the machine, or if a single builder breaking the rules is enough.
+- Acting on the victim fails if the machine is able to defeat the defences and also wants to.
+- Enriching the scenario fails if what happens is nothing like anything imagined, or if it leaves no opportunity.
 
-We tend to imagine a clean rebellion of the machines: the machines take control, everything else stays the same and the only thing left to know is what they do with us. But drastic changes do not come alone. They change the conditions in which they occur and produce side effects that can be as important as the initial change, or more. The car was presented as a substitute for the horse and ended up deciding where we live, what cities are like and, because of oil, which countries are important.
+When a strategy can fail and nobody knows how likely that is, the reasonable thing is to have another one that does not depend on the same thing.
 
-And the car is a small change. If machines did take control, perhaps we would have to compare it with what biologists call [major evolutionary transitions](https://doi.org/10.1038/374227a0), such as the step from replicating molecules to cells, or from unicellular to multicellular beings. The world that came out of each of them would have been unrecognisable from the previous one. If the revolution is radical, we have to think about side effects that are radical too.
+## The best criticisms
 
-The third approach consists in imagining those effects in detail, the more the better, in order to recognise them if they begin to materialise and to use whatever advantage they give us. Because not all of them have to go against us. One of them could open an opportunity that does not exist today for the first approach (regaining control) or for the second (protecting ourselves).
+There are two words for what comes next. One is **prolepsis**, which in rhetoric means anticipating objections before anyone raises them. The other is **steelman**, the opposite of a straw man: instead of answering the weakest version of a criticism, you build the strongest one and answer that.
 
-Here are two examples.
+They are best used together. A prolepsis with straw men is cheating: the author picks the objections they know they can beat. The hardest ones are spread over the three articles, each where it belongs. The one that affects this article is the following.
 
-The first is a very short story I published this year, [The Lobsters on the Titanic](https://manuherran.com/the-lobsters-on-the-titanic/). In 2029, when AI is already a threat to humanity, something alters the properties of matter and, beyond a certain level of complexity, computations begin to fail. The AI stops working in eleven minutes. For the passengers of the Titanic the sinking was a catastrophe, but not for the lobsters waiting in the kitchen. In the story the cause comes from outside and not from the AI itself, and we are saved by pure luck. But it helps to ask the question: if something like that happened, who would be in a position to take advantage of it? Probably whoever had kept simple systems that worked without AI.
+**“This is already being done.”** The field is called “AI safety”, not “alignment”, and there are people working on control, laws, adaptation and incident response. That is true, and several of those works are cited here. Those pieces are not new. The contribution is to put them on a single map, so that the gaps can be seen, and to propose working on one that seems almost empty, the third.
 
-The second is that AI attracts the attention of extraterrestrial beings. At the risk of sounding like a crackpot, I find it a reasonable hypothesis if we are talking about changes of this size. If there is someone out there watching, nuclear energy may not have impressed them too much, but I doubt artificial intelligence will go unnoticed for long. In that case there would no longer be two parties, but three, and we do not know whom that would favour. I have no evidence that it will happen, and there are those who connect the same pieces in the opposite direction: the astronomer Michael Garrett [suggests](https://arxiv.org/abs/2405.00042) that AI could be the reason why we do not detect anyone, because the civilisations that develop it would not last long enough.
+A better criticism than these, or a stronger version of any of them, will be more useful than praise.
 
-## What is the use of imagining things that almost certainly will not happen?
+## The missing question
 
-Each of these scenarios, taken separately, is very unlikely, and the more details we add, the more unlikely it is. Besides, we cannot make a complete list. It is a serious objection.
-
-But if the change is of that size, it seems very likely to me that one of them will happen, even if we do not know which. And there is no need to get it exactly right, because very different scenarios may call for the same preparation. Keeping systems that work without AI is useful if computations fail, but also if AI turns against us or if there is simply a power cut.
-
-This way of working already exists. The oil company Shell was using it in the early seventies, and in 1972 an internal report [warned its directors](https://www.strategy-business.com/article/8220) of the oil crisis that arrived a year later. With AI, the best-known example is [AI 2027](https://ai-2027.com/), a very detailed account of how events could unfold, whose authors encourage others to write alternative scenarios. What I propose is to make many more, to include in them events that in principle have nothing to do with AI and to look for the opportunity in each one.
-
-The danger is confusing this with hope. The lobsters did nothing to sink the ship, and it is not a good idea to count on an iceberg turning up.
-
-## How should we divide the effort?
-
-I am not proposing to take resources away from alignment. If I had to choose a single approach I would choose the first, because if it goes well, shields against AI are much less necessary (against fires and accidents, just as necessary). But we do not have to choose only one, and the three fail for different reasons. The first fails if we do not know how to control the machine. The second, if the machine is able to defeat our defences and also wants to. The third, if what happens is nothing like anything we had imagined, or if it leaves us no opportunity, but it is very cheap: it mostly requires imagination.
-
-When a strategy can fail and we do not know how likely that is, the reasonable thing is to have another one that does not depend on the same thing. With fires we do it without arguing: nobody removes the emergency exit because the electrical installation is good.
-
-That leaves the name. We could start by calling the problem “loss of control”, or “the rebellion of the machines” if we want it to be understood at once, and keep “alignment” for what it is: one of the answers.
+The next time someone talks about the alignment problem, it is worth asking what the problem is. And then, what else could be acted on. Here are three answers and what comes out of combining them. Is there a fourth that does not come out of them? It may be the decisive one.

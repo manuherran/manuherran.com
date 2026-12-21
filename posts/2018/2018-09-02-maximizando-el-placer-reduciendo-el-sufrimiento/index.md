@@ -1,13 +1,14 @@
 ---
 title: "Maximizando el placer, reduciendo el sufrimiento (sobre dos tipos de orgasmos)"
 date: "2018-09-02T16:42:10"
-modified: "2026-12-07T06:39:55"
+modified: "2026-12-21T05:32:36"
 slug: "maximizando-el-placer-reduciendo-el-sufrimiento"
 url: "https://manuherran.com/maximizando-el-placer-reduciendo-el-sufrimiento/"
 wordpress_id: 816
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Suffering Focused Ethics"]
+featured_image: "cabecera-dos-curvas.png"
 excerpt: "English version English version (pending) Se puede decir que hay dos tipos de orgasmos: aquellos en los que podemos recordar perfectamente los niveles de placer, …"
 ---
 

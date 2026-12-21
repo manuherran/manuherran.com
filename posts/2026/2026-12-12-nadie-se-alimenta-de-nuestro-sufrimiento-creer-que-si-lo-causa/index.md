@@ -1,13 +1,14 @@
 ---
 title: "Nadie se alimenta de nuestro sufrimiento. Creer que sí, lo causa"
 date: "2026-12-12T23:41:19"
-modified: "2026-12-15T11:12:44"
+modified: "2026-12-21T05:41:58"
 slug: "nadie-se-alimenta-de-nuestro-sufrimiento-creer-que-si-lo-causa"
 url: "https://manuherran.com/nadie-se-alimenta-de-nuestro-sufrimiento-creer-que-si-lo-causa/"
 wordpress_id: 7072
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Reducing Suffering", "Suffering Focused Ethics"]
+featured_image: "cabecera-nadie-se-alimenta-blanco.png"
 excerpt: "English version Hay una idea que aparece una y otra vez, en épocas y lugares que no tienen nada que ver entre sí: que el …"
 ---
 
@@ -70,7 +71,7 @@ Tomarlas en serio, pero como causa, no como explicación. Cuando el sufrimiento 
 
 ## ¿Y si alguna de estas teorías fuera cierta?
 
-Hay que contemplar esa posibilidad, aunque sea remota. Yo mismo tomo en serio hipótesis especulativas sobre el sufrimiento: en [Tipos de sufrimiento en función de su incertidumbre](https://manuherran.com/tipos-de-sufrimiento-en-funcion-de-su-incertidumbre/) ordeno el sufrimiento desde el que está bien documentado hasta el especulativo, sobre el que apenas hay evidencias, ni a favor ni en contra. Rechazar una idea solo porque suena descabellada no es una actitud científica.
+Hay que contemplar esa posibilidad, aunque sea remota. Yo mismo tomo en serio hipótesis especulativas sobre el sufrimiento: en [Tipos de sufrimiento en función de su incertidumbre](https://manuherran.com/tipos-de-sufrimiento-en-funcion-de-su-incertidumbre/) ordeno el sufrimiento desde el que está bien documentado hasta el especulativo, sobre el que apenas hay evidencias, ni a favor ni en contra. Rechazar una idea solo porque suena descabellada no es una actitud científica. Tomarla en serio sin darla por cierta es lo que intento en [El mapa del miedo](https://enrichingscenarios.org/es/escenarios/el-mapa-del-miedo/), un escenario muy especulativo en el que las emociones tienen un lugar en el mundo físico: digo qué lo haría creíble y qué lo descartaría.
 
 La actitud caritativa es tratar estas ideas como hipótesis, no como teorías probadas ni como verdades reveladas, y buscar evidencias, sin descartarlas de forma impulsiva. Es lo mismo que se hace con otras hipótesis metafísicas, como el dualismo y los demás [modelos de la sintiencia](https://sentience-research.org/category/models-of-sentience/): explorarlas, buscar contradicciones dentro de su propia lógica y compararlas con lo que sabemos. En el campo de las ideas filosóficas no podemos hacer predicciones con facilidad, pero, como explico en [Cómo demostrar la sintiencia](https://manuherran.com/como-demostrar-la-sintiencia/), sí podemos exigir a una hipótesis:
 

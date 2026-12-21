@@ -1,13 +1,14 @@
 ---
 title: "Yo también odio los formularios de correo"
 date: "2026-11-01T11:01:03"
-modified: "2026-11-01T11:36:41"
+modified: "2026-12-21T05:31:41"
 slug: "yo-tambien-odio-los-formularios-de-correo"
 url: "https://manuherran.com/yo-tambien-odio-los-formularios-de-correo/"
 wordpress_id: 6909
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Offtopic"]
+featured_image: "cabecera-formularios-blanco.png"
 excerpt: "English version Sí, yo también odio los formularios de correo. Esos pequeños recuadros que aparecen en las páginas web y que nos invitan a escribir …"
 ---
 

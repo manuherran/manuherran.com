@@ -1,13 +1,14 @@
 ---
 title: "What can I do to prevent my own intense suffering?"
 date: "2020-08-16T01:43:51"
-modified: "2026-12-03T18:52:00"
+modified: "2026-12-21T05:33:13"
 slug: "what-can-i-do-to-prevent-my-own-intense-suffering"
 url: "https://manuherran.com/what-can-i-do-to-prevent-my-own-intense-suffering/"
 wordpress_id: 4101
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: []
+tags: ["Reducing Suffering", "Suffering Focused Ethics"]
+featured_image: "cabecera-juntos-bajo-el-paraguas.png"
 excerpt: "Versión en español If you are thinking about suicide or self-harm, talk to someone today.By phone (free call, dial the number): UK and Ireland 116 …"
 ---
 

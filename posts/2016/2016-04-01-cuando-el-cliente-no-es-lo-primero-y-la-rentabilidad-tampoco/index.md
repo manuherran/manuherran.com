@@ -1,13 +1,14 @@
 ---
 title: "Cuando el cliente no es lo primero y la rentabilidad tampoco"
 date: "2016-04-01T16:03:09"
-modified: "2023-06-15T16:04:59"
+modified: "2026-12-21T05:32:46"
 slug: "cuando-el-cliente-no-es-lo-primero-y-la-rentabilidad-tampoco"
 url: "https://manuherran.com/cuando-el-cliente-no-es-lo-primero-y-la-rentabilidad-tampoco/"
 wordpress_id: 5114
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Optimization"]
+featured_image: "cabecera-cliente-octavo.png"
 excerpt: "Reseña del libro de Art Kleiner ¿Alguna vez te has preguntado por qué tantas compañías actúan de forma irracional? Lugares comunes como: “El objetivo principal de …"
 ---
 

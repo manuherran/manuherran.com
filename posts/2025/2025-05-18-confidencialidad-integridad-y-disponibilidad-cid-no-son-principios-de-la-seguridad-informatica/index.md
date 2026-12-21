@@ -1,13 +1,14 @@
 ---
 title: "Confidencialidad, Integridad y Disponibilidad (CID) no son principios de la Seguridad Informática"
 date: "2025-05-18T10:18:49"
-modified: "2026-12-13T01:21:47"
+modified: "2026-12-21T05:31:59"
 slug: "confidencialidad-integridad-y-disponibilidad-cid-no-son-principios-de-la-seguridad-informatica"
 url: "https://manuherran.com/confidencialidad-integridad-y-disponibilidad-cid-no-son-principios-de-la-seguridad-informatica/"
 wordpress_id: 6270
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Teaching"]
+featured_image: "cabecera-cid-blanco.png"
 excerpt: "La tríada de Confidencialidad, Integridad y Disponibilidad (CID) es frecuentemente descrita como el conjunto de “principios fundamentales” de la seguridad informática. Esta caracterización, ampliamente difundida …"
 ---
 

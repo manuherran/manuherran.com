@@ -1,7 +1,7 @@
 ---
 title: "Simulación de placer y orgasmo"
 date: "2019-10-09T18:28:38"
-modified: "2020-01-13T06:56:13"
+modified: "2026-12-21T05:38:08"
 slug: "simulacion-de-placer-y-orgasmo"
 url: "https://manuherran.com/simulacion-de-placer-y-orgasmo/"
 wordpress_id: 2230
@@ -30,7 +30,7 @@ La investigación que aquí se propone, parte de un modelo que a priori se consi
 
 En este proyecto se propone asumir este esquema como válido y crear un sistema de vida artificial en el que se pueda producir la evolución de distintos comportamientos y experiencias en relación al sexo, y en concreto, [anorgasmia](https://es.wikipedia.org/wiki/Anorgasmia), monoorgasmia y [multiorgasmia](https://es.wikipedia.org/wiki/Multiorgasmo) / poliorgasmia. La simulación servirá para entender de qué forma puede la evolución seleccionar determinados comportamientos y experiencias y bajo qué condiciones. Si este proyecto únicamente estuviera orientado a representar y entender los comportamientos externos, no aportaría realmente gran novedad, siendo otro estudio más del campo de la [etología](https://es.wikipedia.org/wiki/Etolog%C3%ADa). La novedad en este caso es que estamos incluyendo y poniendo el foco en las experiencias subjetivas (placer).
 
-Este proyecto podría aportar evidencia adicional en el asunto acerca de si los insectos tienen experiencias subjetivas o no, al comparar la coherencia del modelo con los comportamientos y observaciones que disponemos de los insectos. En el caso de que este proyecto pudiera aportar evidencia a favor de la sintiencia de los insectos, también sería útil para aclarar el debate sobre la posible [sintiencia](https://es.wikipedia.org/wiki/Sintiencia) de las máquinas, lo que podría resultar valioso para la reducción del riesgo de la [catástrofe moral astronómica](https://manuherran.com/oportunidades-para-una-reduccion-astronomica-del-sufrimiento/) que sería la expansión de máquinas con capacidad de sufrir por todo el universo, algo que quizás estemos a tiempo de detener, por lo que parece razonable que sería interesante saber algo más acerca de si las máquinas pueden sentir o no.
+Este proyecto podría aportar evidencia adicional en el asunto acerca de si los insectos tienen experiencias subjetivas o no, al comparar la coherencia del modelo con los comportamientos y observaciones que disponemos de los insectos. En el caso de que este proyecto pudiera aportar evidencia a favor de la sintiencia de los insectos, también sería útil para aclarar el debate sobre la posible [sintiencia](https://es.wikipedia.org/wiki/Sintiencia) de las máquinas, lo que podría resultar valioso para la reducción del riesgo de la [catástrofe moral astronómica](https://manuherran.com/oportunidades-para-una-reduccion-astronomica-del-sufrimiento/) que sería la [expansión de máquinas con capacidad de sufrir](https://enrichingscenarios.org/es/escenarios/el-grito-copiado/) por todo el universo, algo que quizás estemos a tiempo de detener, por lo que parece razonable que sería interesante saber algo más acerca de si las máquinas pueden sentir o no.
 
 El proyecto también podría ayudar a entender mejor las agresiones sexuales entre humanos, para prevenirlas y minimizarlas.
 

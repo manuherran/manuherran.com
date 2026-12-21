@@ -1,13 +1,13 @@
 ---
 title: "Otro argumento contra la navaja de Ockham"
 date: "2020-04-17T04:21:46"
-modified: "2026-12-13T01:16:15"
+modified: "2026-12-21T06:17:04"
 slug: "otro-argumento-contra-la-navaja-de-ockham"
 url: "https://manuherran.com/otro-argumento-contra-la-navaja-de-ockham/"
 wordpress_id: 597
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Epistemology", "Scientific Methods"]
 featured_image: "Rasiermesser.jpg"
 excerpt: "English version   “Todo debe hacerse tan simple como sea posible, pero no más.” –Einstein?   La navaja de Ockham se suele resumir en una …"
 ---

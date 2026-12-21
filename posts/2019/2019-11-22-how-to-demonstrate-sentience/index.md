@@ -1,13 +1,13 @@
 ---
 title: "How to demonstrate sentience?"
 date: "2019-11-22T08:06:23"
-modified: "2026-12-13T01:16:43"
+modified: "2026-12-21T06:21:24"
 slug: "how-to-demonstrate-sentience"
 url: "https://manuherran.com/how-to-demonstrate-sentience/"
 wordpress_id: 1332
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: ["Scientific Methods", "Sentience models", "Simulating Sentience", "Understanding Sentience"]
+tags: ["Epistemology", "Scientific Methods", "Sentience models", "Simulating Sentience", "Understanding Sentience"]
 featured_image: "deer.jpg"
 excerpt: "Versión en español Related article: How to recognize sentience? (2016) It is common to ask: how can sentience (the ability to feel) be demonstrated? Fortunately, …"
 ---

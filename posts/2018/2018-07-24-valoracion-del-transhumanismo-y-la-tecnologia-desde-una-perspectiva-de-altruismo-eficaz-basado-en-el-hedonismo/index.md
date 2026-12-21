@@ -1,7 +1,7 @@
 ---
 title: "Valoración del transhumanismo y la tecnología desde una perspectiva de altruismo eficaz basado en el hedonismo"
 date: "2018-07-24T10:34:08"
-modified: "2026-12-13T01:19:03"
+modified: "2026-12-21T05:38:05"
 slug: "valoracion-del-transhumanismo-y-la-tecnologia-desde-una-perspectiva-de-altruismo-eficaz-basado-en-el-hedonismo"
 url: "https://manuherran.com/valoracion-del-transhumanismo-y-la-tecnologia-desde-una-perspectiva-de-altruismo-eficaz-basado-en-el-hedonismo/"
 wordpress_id: 605
@@ -28,7 +28,7 @@ El [transhumanismo](https://es.wikipedia.org/wiki/Transhumanismo) es un movimien
   - Super inteligencia o super sabiduría. El establecimiento de modificaciones y mejoras en la máquina de pensar para alcanzar las más altas cotas de excelencia cognitiva.
   - Super empatía, super altruismo o super moralidad. Evolucionar los seres humanos hacia seres tan bondadosos como sea posible.
 - El tránsito hacia otra especie, completamente diferente de la especie humana actual (trans-humanismo como camino hacia el post-humanismo), y entre ellas:
-  - “Subir” (enviar) a la “nube” (a una infraestructura de tecnologías de la información) la propia identidad, incluyendo la digitalización del ser, con todos sus recuerdos y forma de pensar.
+  - “Subir” (enviar) a la “nube” (a una infraestructura de tecnologías de la información) la propia identidad, incluyendo la [digitalización del ser](https://enrichingscenarios.org/es/escenarios/mil-veces-tu/), con todos sus recuerdos y forma de pensar.
   - Alcanzar una suerte de divinidad o naturaleza angelical.
   - Fusión de las entidades o almas en una gran entidad de alto nivel.
 

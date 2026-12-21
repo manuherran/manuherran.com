@@ -1,7 +1,7 @@
 ---
 title: "Attributes, attitudes and behaviors to avoid existential and technological risks"
 date: "2018-12-15T11:14:35"
-modified: "2019-12-15T15:05:20"
+modified: "2026-12-21T05:38:08"
 slug: "attributes-attitudes-and-behaviors-to-avoid-existential-and-technological-risks"
 url: "https://manuherran.com/attributes-attitudes-and-behaviors-to-avoid-existential-and-technological-risks/"
 wordpress_id: 2685
@@ -25,7 +25,7 @@ Without pretending to establish well-defined categories, but rather recognizing 
 In the case of existential risks associated with Artificial Intelligence, we need
 
 - Transparency in designs, developments and implementations
-- A healthy debate about the impact of AI
+- A [healthy debate about the impact of AI](https://enrichingscenarios.org/)
 - International cooperation
 - Prudence
 

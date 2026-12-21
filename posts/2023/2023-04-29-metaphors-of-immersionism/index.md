@@ -1,13 +1,13 @@
 ---
 title: "Metaphors of immersionism"
 date: "2023-04-29T11:40:05"
-modified: "2023-04-29T11:45:49"
+modified: "2026-12-21T05:34:02"
 slug: "metaphors-of-immersionism"
 url: "https://manuherran.com/metaphors-of-immersionism/"
 wordpress_id: 5066
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: []
+tags: ["Sentience models"]
 featured_image: "radio.png"
 excerpt: "Metaphors of immersionism Radio receiver Drops in the sky The veil of the ego (Sufi symbolism) Buckets with hot and cold water Object Oriented Programming …"
 ---

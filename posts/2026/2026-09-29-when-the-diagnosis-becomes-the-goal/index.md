@@ -1,13 +1,14 @@
 ---
 title: "When the Diagnosis Becomes the Goal"
 date: "2026-09-29T01:56:51"
-modified: "2026-12-07T06:39:28"
+modified: "2026-12-21T05:31:48"
 slug: "when-the-diagnosis-becomes-the-goal"
 url: "https://manuherran.com/when-the-diagnosis-becomes-the-goal/"
 wordpress_id: 6832
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Axiology", "Reducing Suffering"]
+featured_image: "cabecera-diagnostico-blanco.png"
 excerpt: "Versión en español In a conflict such as the one between Russia and Ukraine, at least in principle, two symmetrical questions could be asked. Could …"
 ---
 

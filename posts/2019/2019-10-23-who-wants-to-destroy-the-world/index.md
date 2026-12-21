@@ -1,13 +1,13 @@
 ---
 title: "Who wants to destroy the world?"
 date: "2019-10-23T07:38:42"
-modified: "2026-12-13T01:17:09"
+modified: "2026-12-21T06:27:09"
 slug: "who-wants-to-destroy-the-world"
 url: "https://manuherran.com/who-wants-to-destroy-the-world/"
 wordpress_id: 2323
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: ["Effective Altruism", "Negative Utilitarianism", "Suffering Focused Ethics"]
+tags: ["Axiology", "Effective Altruism", "Negative Utilitarianism", "Suffering Focused Ethics"]
 featured_image: "atomic-bomb.jpg"
 excerpt: "Versión en Español “I hope the Russians love their children too” –Sting   Spoiler: Yes, Russians love their children too. NU (Negative Utilitarianism) has been …"
 ---

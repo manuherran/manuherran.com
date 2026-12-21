@@ -1,13 +1,14 @@
 ---
 title: "The rules of creativity. Generic techniques for solving problems and producing creative works"
 date: "2019-02-04T06:42:38"
-modified: "2026-07-26T04:38:58"
+modified: "2026-12-21T05:33:43"
 slug: "the-rules-of-creativity-generic-techniques-for-solving-problems-and-producing-creative-works"
 url: "https://manuherran.com/the-rules-of-creativity-generic-techniques-for-solving-problems-and-producing-creative-works/"
 wordpress_id: 4448
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: []
+tags: ["Scientific Methods"]
+featured_image: "cabecera-reglas-creatividad.png"
 excerpt: "Versión en español Are there rules for creativity? Isn’t this a paradox? No, it is not a paradox. There are rules, procedures, tricks and methods …"
 ---
 

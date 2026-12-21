@@ -1,13 +1,14 @@
 ---
 title: "¿Qué puedo hacer para prevenir mi propio sufrimiento intenso?"
 date: "2020-08-16T01:07:50"
-modified: "2026-12-03T18:52:05"
+modified: "2026-12-21T05:33:14"
 slug: "que-puedo-hacer-para-prevenir-mi-propio-sufrimiento-intenso"
 url: "https://manuherran.com/que-puedo-hacer-para-prevenir-mi-propio-sufrimiento-intenso/"
 wordpress_id: 4105
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Reducing Suffering", "Suffering Focused Ethics"]
+featured_image: "cabecera-juntos-bajo-el-paraguas.png"
 excerpt: "English version Si estás pensando en suicidarte o en hacerte daño, habla hoy con alguien.Por teléfono (llamada gratuita, marca el número): España 024 · México …"
 ---
 

@@ -1,13 +1,14 @@
 ---
 title: "What Exists Independently of Anyone Being Able to Experience It?"
 date: "2026-09-04T18:39:35"
-modified: "2026-12-02T15:00:02"
+modified: "2026-12-21T05:31:54"
 slug: "what-exists-independently-of-anyone-being-able-to-experience-it"
 url: "https://manuherran.com/what-exists-independently-of-anyone-being-able-to-experience-it/"
 wordpress_id: 6699
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Ontology", "Platonism"]
+featured_image: "cabecera-existir-sin-nadie-blanco.png"
 excerpt: "[Versión en español] A classic question in the philosophy of mathematics asks whether mathematics is invented or discovered. However, this question can be understood as …"
 ---
 

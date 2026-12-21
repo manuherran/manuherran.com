@@ -1,13 +1,14 @@
 ---
 title: "The origin of selfishness"
 date: "2018-01-17T12:15:45"
-modified: "2019-11-23T16:21:23"
+modified: "2026-12-21T05:32:44"
 slug: "the-origin-of-selfishness"
 url: "https://manuherran.com/the-origin-of-selfishness/"
 wordpress_id: 347
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Reducing Suffering"]
+featured_image: "cabecera-origen-del-egoismo.png"
 excerpt: "Versión en español Recently I have found two cases of people who openly acknowledge their selfishness and something that could even be described as moral …"
 ---
 

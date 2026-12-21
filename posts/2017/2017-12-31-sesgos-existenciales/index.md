@@ -1,13 +1,14 @@
 ---
 title: "Sesgos existenciales"
 date: "2017-12-31T15:39:34"
-modified: "2026-09-16T07:10:46"
+modified: "2026-12-21T06:27:00"
 slug: "sesgos-existenciales"
 url: "https://manuherran.com/sesgos-existenciales/"
 wordpress_id: 326
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: ["Axiology", "Reducing Suffering", "Scientific Methods", "Understanding Sentience"]
+tags: ["Axiology", "Epistemology", "Reducing Suffering", "Scientific Methods", "Understanding Sentience"]
+featured_image: "cabecera-sesgos-existenciales.png"
 excerpt: "English version Así como existen falacias argumentales y sesgos cognitivos, creo que existe también una suerte de falacias existenciales y sesgos existenciales: creencias falsas difíciles …"
 ---
 

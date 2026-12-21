@@ -1,13 +1,14 @@
 ---
 title: "Abu al-Ala al-Ma’arri"
 date: "2026-08-08T11:37:14"
-modified: "2026-08-08T11:39:11"
+modified: "2026-12-21T05:33:49"
 slug: "abu-al-ala-al-maarri-2"
 url: "https://manuherran.com/abu-al-ala-al-maarri-2/"
 wordpress_id: 6690
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: []
+tags: ["Axiology", "Reducing Suffering"]
+featured_image: "cabecera-al-maarri-blanco.png"
 excerpt: "[Versión en Español] Abu al-Ala al-Ma’arri is one of the most fascinating examples of radical thought in medieval intellectual history. A Syrian poet and prose …"
 ---
 

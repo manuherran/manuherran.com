@@ -1,13 +1,14 @@
 ---
 title: "A map of metaphysical theories of sentience"
 date: "2018-10-02T05:12:34"
-modified: "2026-12-13T01:22:52"
+modified: "2026-12-21T05:32:42"
 slug: "a-map-of-metaphysical-theories-of-sentience"
 url: "https://manuherran.com/a-map-of-metaphysical-theories-of-sentience/"
 wordpress_id: 529
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Maps on Sentience"]
+featured_image: "cabecera-mapa-de-teorias.png"
 excerpt: "Versión en español See also this other map Map of existential alternatives to the sentient experience First version 12/07/2015 Sentience is the ability to experience sensations, …"
 ---
 

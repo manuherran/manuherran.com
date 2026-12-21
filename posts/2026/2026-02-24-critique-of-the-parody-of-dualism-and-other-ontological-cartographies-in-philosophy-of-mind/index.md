@@ -1,13 +1,14 @@
 ---
 title: "Critique of the parody of dualism and other ontological cartographies in philosophy of mind"
 date: "2026-02-24T07:24:21"
-modified: "2026-09-12T07:00:09"
+modified: "2026-12-21T05:33:52"
 slug: "critique-of-the-parody-of-dualism-and-other-ontological-cartographies-in-philosophy-of-mind"
 url: "https://manuherran.com/critique-of-the-parody-of-dualism-and-other-ontological-cartographies-in-philosophy-of-mind/"
 wordpress_id: 6635
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: []
+tags: ["Ontology", "Sentience models", "Understanding Sentience"]
+featured_image: "cabecera-cartografia-ontologica-blanco.png"
 excerpt: "Versión en Español Reductive analogies, parsimony, and ontological cartography in philosophy of mind: from parody to hypothesis comparison Abstract In contemporary debates about consciousness, some …"
 ---
 

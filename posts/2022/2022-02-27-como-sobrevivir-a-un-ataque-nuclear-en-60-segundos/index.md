@@ -1,13 +1,13 @@
 ---
 title: "Cómo sobrevivir a un ataque nuclear, en 60 segundos"
 date: "2022-02-27T21:11:38"
-modified: "2026-12-13T01:15:45"
+modified: "2026-12-21T05:34:10"
 slug: "como-sobrevivir-a-un-ataque-nuclear-en-60-segundos"
 url: "https://manuherran.com/como-sobrevivir-a-un-ataque-nuclear-en-60-segundos/"
 wordpress_id: 4699
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Offtopic"]
 featured_image: "nuclear-small.png"
 excerpt: "Versión original en inglés [Sugerir cambios en Google docs: ESP, ENG]   60 segundos de consejos sobre cómo sobrevivir a un ataque nuclear Cómo sobrevivir …"
 ---

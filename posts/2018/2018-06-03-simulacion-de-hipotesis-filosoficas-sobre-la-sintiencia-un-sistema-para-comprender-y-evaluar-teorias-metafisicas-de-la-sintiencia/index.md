@@ -1,13 +1,14 @@
 ---
 title: "Simulación de hipótesis filosóficas sobre la sintiencia: un sistema para comprender y evaluar teorías metafísicas de la sintiencia"
 date: "2018-06-03T21:02:32"
-modified: "2026-12-13T01:19:19"
+modified: "2026-12-21T05:32:41"
 slug: "simulacion-de-hipotesis-filosoficas-sobre-la-sintiencia-un-sistema-para-comprender-y-evaluar-teorias-metafisicas-de-la-sintiencia"
 url: "https://manuherran.com/simulacion-de-hipotesis-filosoficas-sobre-la-sintiencia-un-sistema-para-comprender-y-evaluar-teorias-metafisicas-de-la-sintiencia/"
 wordpress_id: 523
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Simulating Sentience"]
+featured_image: "cabecera-automata-celular.png"
 excerpt: "English version La sintiencia es un hecho. Reconocemos la sintiencia en otros por su parecido con nosotros. Pero ¿cómo podemos saber si otros objetos muy …"
 ---
 

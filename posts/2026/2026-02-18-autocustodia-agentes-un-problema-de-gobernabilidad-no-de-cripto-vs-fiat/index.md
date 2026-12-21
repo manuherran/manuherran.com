@@ -1,13 +1,14 @@
 ---
 title: "Autocustodia + agentes: un problema de gobernabilidad, no de “cripto vs fiat”"
 date: "2026-02-18T06:56:40"
-modified: "2026-09-12T07:46:50"
+modified: "2026-12-21T05:33:21"
 slug: "autocustodia-agentes-un-problema-de-gobernabilidad-no-de-cripto-vs-fiat"
 url: "https://manuherran.com/autocustodia-agentes-un-problema-de-gobernabilidad-no-de-cripto-vs-fiat/"
 wordpress_id: 6634
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Artificial Intelligence"]
+featured_image: "cabecera-autocustodia-blanco.png"
 excerpt: "English version Como sabéis, llevo unos días dándole vueltas a una idea que me incomoda, no porque sea “inevitable”, sino porque combina varias piezas ya …"
 ---
 

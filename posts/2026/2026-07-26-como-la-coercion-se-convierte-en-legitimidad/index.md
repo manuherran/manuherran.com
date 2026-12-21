@@ -1,13 +1,14 @@
 ---
 title: "Cómo la coerción se convierte en legitimidad"
 date: "2026-07-26T05:02:28"
-modified: "2026-12-13T01:14:35"
+modified: "2026-12-21T05:31:58"
 slug: "como-la-coercion-se-convierte-en-legitimidad"
 url: "https://manuherran.com/como-la-coercion-se-convierte-en-legitimidad/"
 wordpress_id: 6685
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Communication"]
+featured_image: "cabecera-coercion-blanco.png"
 excerpt: "Alineamiento protector, miedo y producción social del consentimiento [English version] ¿Por qué algunas personas defienden a quien las domina: una persona, un grupo, una institución …"
 ---
 

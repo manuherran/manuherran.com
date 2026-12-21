@@ -1,13 +1,14 @@
 ---
 title: "The radio metaphor explanation in the description of Reality and subjectivity"
 date: "2014-12-30T17:07:49"
-modified: "2022-04-20T15:36:04"
+modified: "2026-12-21T04:35:09"
 slug: "the-radio-metaphor-explanation-in-the-description-of-reality-and-subjectivity"
 url: "https://manuherran.com/the-radio-metaphor-explanation-in-the-description-of-reality-and-subjectivity/"
 wordpress_id: 265
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Sentience models"]
+featured_image: "radio-cabecera.png"
 excerpt: "Apparently, we are all different kind of people who get born and die. However, it would be more logical to think that we are all …"
 ---
 

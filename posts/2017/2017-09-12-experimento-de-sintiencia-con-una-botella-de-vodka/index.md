@@ -1,13 +1,14 @@
 ---
 title: "Experimento de sintiencia con una botella de vodka"
 date: "2017-09-12T12:37:12"
-modified: "2019-11-23T06:15:17"
+modified: "2026-12-21T04:08:12"
 slug: "experimento-de-sintiencia-con-una-botella-de-vodka"
 url: "https://manuherran.com/experimento-de-sintiencia-con-una-botella-de-vodka/"
 wordpress_id: 1136
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Scientific Methods", "Suffering Focused Ethics"]
+featured_image: "leighton-vodka.jpg"
 excerpt: "English version Mucha gente lee este artículo y me dice que no está de acuerdo porque: – El sufrimiento no es tan malo – No …"
 ---
 

@@ -1,12 +1,12 @@
 ---
 title: "No castigues al culpable"
 date: "2018-10-07T16:48:15"
-modified: "2021-02-04T06:08:14"
+modified: "2026-12-21T05:13:34"
 slug: "no-castigues-al-culpable"
 url: "https://manuherran.com/no-castigues-al-culpable/"
 wordpress_id: 700
 author: "Manu Herrán"
-categories: ["Español", "Very short"]
+categories: ["Article", "Español", "Very short"]
 tags: ["Reducing Suffering"]
 featured_image: "prision.jpg"
 excerpt: "English version Mi objetivo es reducir el sufrimiento, no identificar y castigar a los culpables. Pensad en cualquier acción que os parezca abominable. El castigo …"

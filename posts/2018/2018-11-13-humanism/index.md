@@ -1,13 +1,14 @@
 ---
 title: "Humanism"
 date: "2018-11-13T11:26:38"
-modified: "2026-12-07T06:39:48"
+modified: "2026-12-21T05:32:36"
 slug: "humanism"
 url: "https://manuherran.com/humanism/"
 wordpress_id: 763
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Reducing Suffering", "Sentience in machines"]
+featured_image: "cabecera-humanismo.png"
 excerpt: "Versión en español The key of the humanism of the future is 1) anti-substratism and 2) compassion: 1) No matter the substrate to generate awareness. …"
 ---
 

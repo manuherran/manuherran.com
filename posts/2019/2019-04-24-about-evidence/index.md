@@ -1,13 +1,13 @@
 ---
 title: "About evidence"
 date: "2019-04-24T21:53:12"
-modified: "2026-12-13T01:22:34"
+modified: "2026-12-21T06:26:41"
 slug: "about-evidence"
 url: "https://manuherran.com/about-evidence/"
 wordpress_id: 1310
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: ["Optimization", "Scientific Methods"]
+tags: ["Epistemology", "Optimization", "Scientific Methods"]
 featured_image: "Evidence-and-factors.png"
 excerpt: "Versión en Español   “How do you know that science is a better belief system than others? Because it works. Planes fly. Cars drive. Computers …"
 ---

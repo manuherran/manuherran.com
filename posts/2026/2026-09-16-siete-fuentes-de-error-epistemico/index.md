@@ -1,13 +1,14 @@
 ---
 title: "Siete fuentes de error epistémico"
 date: "2026-09-16T07:01:10"
-modified: "2026-12-07T06:39:38"
+modified: "2026-12-21T06:15:09"
 slug: "siete-fuentes-de-error-epistemico"
 url: "https://manuherran.com/siete-fuentes-de-error-epistemico/"
 wordpress_id: 6809
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Epistemology", "Scientific Methods"]
+featured_image: "cabecera-siete-fuentes-blanco.png"
 excerpt: "English version Cuando un razonamiento falla, no siempre falla por la misma razón. A veces el problema está en el argumento: se incurre en una …"
 ---
 

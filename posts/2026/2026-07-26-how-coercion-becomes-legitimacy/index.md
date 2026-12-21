@@ -1,13 +1,14 @@
 ---
 title: "How coercion becomes legitimacy"
 date: "2026-07-26T04:56:54"
-modified: "2026-12-13T01:14:37"
+modified: "2026-12-21T05:32:00"
 slug: "how-coercion-becomes-legitimacy"
 url: "https://manuherran.com/how-coercion-becomes-legitimacy/"
 wordpress_id: 6682
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Communication", "Organizations", "Reducing Suffering"]
+featured_image: "cabecera-coercion-blanco.png"
 excerpt: "Protective Alignment, Fear, and the Social Production of Consent [Versión en español] Why do people sometimes defend the person, group, institution, or ideology that dominates …"
 ---
 

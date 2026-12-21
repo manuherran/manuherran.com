@@ -1,13 +1,14 @@
 ---
 title: "When Moral Perfection Is Mandatory: Why Vegans Get Attacked and Why Trump Worked"
 date: "2026-01-25T20:32:55"
-modified: "2026-01-25T22:09:56"
+modified: "2026-12-21T05:32:07"
 slug: "when-moral-perfection-is-mandatory-why-vegans-get-attacked-and-why-trump-worked"
 url: "https://manuherran.com/when-moral-perfection-is-mandatory-why-vegans-get-attacked-and-why-trump-worked/"
 wordpress_id: 6571
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Communication", "Identity", "Organizations"]
+featured_image: "cabecera-perfeccion-moral-blanco.png"
 excerpt: "[Versión en español] We live in a hyper-moralized society that threatens ostracism when moral imperfection shows. Moral perfection is unattainable, yet we maintain a fiction …"
 ---
 

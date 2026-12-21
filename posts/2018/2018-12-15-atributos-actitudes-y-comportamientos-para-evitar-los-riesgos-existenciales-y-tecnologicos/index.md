@@ -1,7 +1,7 @@
 ---
 title: "Atributos, actitudes y comportamientos para evitar los riesgos existenciales y tecnológicos"
 date: "2018-12-15T10:55:43"
-modified: "2019-12-15T15:05:26"
+modified: "2026-12-21T05:38:07"
 slug: "atributos-actitudes-y-comportamientos-para-evitar-los-riesgos-existenciales-y-tecnologicos"
 url: "https://manuherran.com/atributos-actitudes-y-comportamientos-para-evitar-los-riesgos-existenciales-y-tecnologicos/"
 wordpress_id: 2680
@@ -25,7 +25,7 @@ Sin pretender establecer categorías bien delimitadas, sino más bien reconocien
 En el caso de los riesgos existenciales asociados a la Inteligencia Artificial, necesitamos
 
 - Transparencia en los diseños, desarrollos e implementaciones
-- Un debate sano sobre el impacto de la IA
+- Un [debate sano sobre el impacto de la IA](https://enrichingscenarios.org/es/)
 - Cooperación internacional
 - Prudencia
 

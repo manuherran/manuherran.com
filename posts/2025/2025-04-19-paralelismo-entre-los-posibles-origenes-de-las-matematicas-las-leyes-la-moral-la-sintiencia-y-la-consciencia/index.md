@@ -1,13 +1,14 @@
 ---
 title: "Paralelismo entre los posibles orígenes de las matemáticas, las leyes, la moral, la sintiencia y la consciencia"
 date: "2025-04-19T21:49:38"
-modified: "2025-09-08T06:18:04"
+modified: "2026-12-21T05:32:14"
 slug: "paralelismo-entre-los-posibles-origenes-de-las-matematicas-las-leyes-la-moral-la-sintiencia-y-la-consciencia"
 url: "https://manuherran.com/paralelismo-entre-los-posibles-origenes-de-las-matematicas-las-leyes-la-moral-la-sintiencia-y-la-consciencia/"
 wordpress_id: 6172
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Platonism"]
+featured_image: "cabecera-tres-origenes-blanco.png"
 excerpt: "En esta tabla se pretenden completar los vacíos existentes en cuanto a algunos posibles orígenes de las matemáticas, las leyes, la moral, la sintiencia y …"
 ---
 

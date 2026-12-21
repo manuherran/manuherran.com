@@ -1,13 +1,14 @@
 ---
 title: "Suffering-focused ethics is written mostly by men, and mostly in English"
 date: "2026-12-07T23:26:31"
-modified: "2026-12-16T22:32:18"
+modified: "2026-12-21T05:33:32"
 slug: "suffering-focused-ethics-is-written-mostly-by-men-and-mostly-in-english"
 url: "https://manuherran.com/suffering-focused-ethics-is-written-mostly-by-men-and-mostly-in-english/"
 wordpress_id: 7036
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: []
+tags: ["Organizations", "Suffering Focused Ethics"]
+featured_image: "cabecera-censo-blanco.png"
 excerpt: "Versión en español Results of a census of who produces and organises suffering-focused ethics. Status as of 7 December 2026. Updated 12 December 2026: figures …"
 ---
 

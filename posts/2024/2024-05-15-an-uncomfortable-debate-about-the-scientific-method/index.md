@@ -1,13 +1,13 @@
 ---
 title: "An uncomfortable debate about the scientific method"
 date: "2024-05-15T17:43:56"
-modified: "2026-12-13T00:35:48"
+modified: "2026-12-21T06:15:45"
 slug: "an-uncomfortable-debate-about-the-scientific-method"
 url: "https://manuherran.com/an-uncomfortable-debate-about-the-scientific-method/"
 wordpress_id: 5621
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: ["Scientific Methods"]
+tags: ["Epistemology", "Scientific Methods"]
 featured_image: "plane.png"
 excerpt: "Versión en español Well, it turns out that now I am teaching the scientific method. Science is the search for knowledge (I mean good knowledge!) …"
 ---

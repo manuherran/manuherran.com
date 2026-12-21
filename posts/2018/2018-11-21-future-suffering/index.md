@@ -1,7 +1,7 @@
 ---
 title: "Future suffering"
 date: "2018-11-21T13:17:20"
-modified: "2020-08-02T10:31:44"
+modified: "2026-12-21T05:38:04"
 slug: "future-suffering"
 url: "https://manuherran.com/future-suffering/"
 wordpress_id: 775
@@ -30,7 +30,7 @@ In any case, this can hardly be done by creating or maintaining sentient beings 
 
 Of course, there are many things that do not need to be changed or disappear. Vertebrate mammals with fur, such as cats, will continue to have that grace, softness, and playful spirit. Humans can compose or enjoy symphonies, or football, or artistic expression of any kind. Love and beauty, in all its forms, can continue to exist as before. What cannot exist in a happy world is suffering, murder, torture, hatred, envy, etc.
 
-Being very pessimistic, humans will also be able to create astronomical amounts of negative value in the future, in astronomical factory farms of biological wet beings suffering all around the universe, or in astronomical number of suffering subroutines, turning the dry matter of the universe into agonizing dry brains, made of sand, plastic and metal.
+Being very pessimistic, humans will also be able to create astronomical amounts of negative value in the future, in astronomical factory farms of biological wet beings suffering all around the universe, or in [astronomical number of suffering subroutines](https://enrichingscenarios.org/scenarios/the-copied-scream/), turning the dry matter of the universe into agonizing dry brains, made of sand, plastic and metal.
 
 In summary, the current situation is negative but it’s not yet astronomically negative, and humans would be able to:
 

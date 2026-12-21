@@ -1,13 +1,14 @@
 ---
 title: "I Hate Contact Forms Too"
 date: "2026-11-01T11:34:21"
-modified: "2026-11-01T11:36:56"
+modified: "2026-12-21T05:31:43"
 slug: "i-hate-contact-forms-too"
 url: "https://manuherran.com/i-hate-contact-forms-too/"
 wordpress_id: 6914
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Offtopic"]
+featured_image: "cabecera-formularios-blanco.png"
 excerpt: "Versión en español Yes, I hate contact forms too. Those little boxes that appear on websites, inviting us to enter our name, email address, and …"
 ---
 

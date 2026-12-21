@@ -1,13 +1,14 @@
 ---
 title: "Cinco errores comunes en la interpretación del concepto de especismo"
 date: "2017-04-23T07:41:53"
-modified: "2026-12-13T01:19:37"
+modified: "2026-12-21T04:08:14"
 slug: "cinco-errores-comunes-en-la-interpretacion-del-concepto-de-especismo"
 url: "https://manuherran.com/cinco-errores-comunes-en-la-interpretacion-del-concepto-de-especismo/"
 wordpress_id: 3519
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Suffering Focused Ethics"]
+featured_image: "Cinco-errores-comunes-en-la-interpretación-del-concepto-de-especismo.png"
 excerpt: "English version El especismo es una preferencia moral que discrimina (positiva o negativamente) a los seres de ciertas especies por el simple hecho de pertenecer …"
 ---
 

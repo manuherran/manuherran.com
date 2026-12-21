@@ -1,13 +1,14 @@
 ---
 title: "El origen del egoísmo"
 date: "2018-01-17T11:39:20"
-modified: "2019-11-23T16:21:37"
+modified: "2026-12-21T05:32:43"
 slug: "el-origen-del-egoismo"
 url: "https://manuherran.com/el-origen-del-egoismo/"
 wordpress_id: 344
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Reducing Suffering"]
+featured_image: "cabecera-origen-del-egoismo.png"
 excerpt: "English version Recientemente me he encontrado dos casos de personas que reconocen abiertamente su egoísmo y algo que incluso podría calificarse como miseria moral, pero …"
 ---
 

@@ -1,13 +1,13 @@
 ---
 title: "The streetlight principle"
 date: "2017-11-30T11:06:56"
-modified: "2023-06-15T17:40:57"
+modified: "2026-12-21T06:27:01"
 slug: "the-streetlight-principle"
 url: "https://manuherran.com/the-streetlight-principle/"
 wordpress_id: 2544
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: ["Optimization", "Scientific Methods"]
+tags: ["Epistemology", "Optimization", "Scientific Methods"]
 featured_image: "The-streetlight-effect.png"
 excerpt: "“The things we see are the same things that are within us” –Hermann Hesse (Demian) Versión en español Most of the arguments are used to …"
 ---

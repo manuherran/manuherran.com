@@ -1,13 +1,14 @@
 ---
 title: "How does it work the mechanism that ignores the sentience of non-human animals"
 date: "2016-09-04T08:14:30"
-modified: "2026-12-13T01:20:00"
+modified: "2026-12-21T05:32:48"
 slug: "how-does-it-work-the-mechanism-that-ignores-the-sentience-of-non-human-animals"
 url: "https://manuherran.com/how-does-it-work-the-mechanism-that-ignores-the-sentience-of-non-human-animals/"
 wordpress_id: 4311
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Reducing Suffering"]
+featured_image: "cabecera-circulos-de-cercania.png"
 excerpt: "Versión en Español   How does it work the mechanism that ignores the sentience of non-human animals? Manuel de la Herrán Gascón 2016 Many humans …"
 ---
 

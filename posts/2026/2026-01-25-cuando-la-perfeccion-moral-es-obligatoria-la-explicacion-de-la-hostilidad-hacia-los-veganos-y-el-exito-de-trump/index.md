@@ -1,13 +1,14 @@
 ---
 title: "Cuando la perfección moral es obligatoria: la explicación de la hostilidad hacia los veganos y el éxito de Trump"
 date: "2026-01-25T20:37:45"
-modified: "2026-01-25T22:09:43"
+modified: "2026-12-21T05:32:06"
 slug: "cuando-la-perfeccion-moral-es-obligatoria-la-explicacion-de-la-hostilidad-hacia-los-veganos-y-el-exito-de-trump"
 url: "https://manuherran.com/cuando-la-perfeccion-moral-es-obligatoria-la-explicacion-de-la-hostilidad-hacia-los-veganos-y-el-exito-de-trump/"
 wordpress_id: 6573
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Communication", "Identity", "Organizations"]
+featured_image: "cabecera-perfeccion-moral-blanco.png"
 excerpt: "[English version] Vivimos en una sociedad hipermoralizada que amenaza con el ostracismo cuando se manifiesta la imperfección moral. La perfección moral es inalcanzable, pero mantenemos …"
 ---
 

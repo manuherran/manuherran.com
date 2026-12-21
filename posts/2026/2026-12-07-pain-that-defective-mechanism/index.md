@@ -1,13 +1,14 @@
 ---
 title: "Pain, that defective mechanism"
 date: "2026-12-07T06:28:32"
-modified: "2026-12-11T06:15:36"
+modified: "2026-12-21T05:31:42"
 slug: "pain-that-defective-mechanism"
 url: "https://manuherran.com/pain-that-defective-mechanism/"
 wordpress_id: 7008
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Reducing Suffering", "Sentience models", "Suffering Focused Ethics", "Understanding Sentience"]
+featured_image: "cabecera-dolor-blanco.png"
 excerpt: "Versión en español In 2016 I read an article by Facundo Cesa on the Spanish-language blog Activismo Eficaz that stuck with me: ¿Por qué duele …"
 ---
 

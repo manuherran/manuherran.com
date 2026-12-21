@@ -1,13 +1,14 @@
 ---
 title: "Sentience experiment with a bottle of vodka"
 date: "2017-09-12T19:37:10"
-modified: "2019-11-23T06:14:59"
+modified: "2026-12-21T04:08:12"
 slug: "sentience-experiment-with-a-bottle-of-vodka"
 url: "https://manuherran.com/sentience-experiment-with-a-bottle-of-vodka/"
 wordpress_id: 1137
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Scientific Methods", "Suffering Focused Ethics"]
+featured_image: "leighton-vodka.jpg"
 excerpt: "Versión en Español Many people read this piece and tell me that they do not agree because: – Suffering is not so bad – There …"
 ---
 

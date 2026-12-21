@@ -1,13 +1,13 @@
 ---
 title: "Entendemos bien las experiencias y comportamientos en relación al sexo?"
 date: "2019-06-06T12:07:18"
-modified: "2020-01-12T13:14:52"
+modified: "2026-12-21T05:34:15"
 slug: "entendemos-bien-las-experiencias-y-comportamientos-en-relacion-al-sexo"
 url: "https://manuherran.com/entendemos-bien-las-experiencias-y-comportamientos-en-relacion-al-sexo/"
 wordpress_id: 2874
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Offtopic"]
 featured_image: "LionsMating.jpg"
 excerpt: "“En 2017 el gobierno británico eliminó un programa de tratamiento para agresores sexuales que se venía aplicando en Inglaterra y Gales desde los primeros años …"
 ---

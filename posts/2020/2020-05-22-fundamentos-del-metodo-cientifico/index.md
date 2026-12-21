@@ -1,13 +1,13 @@
 ---
 title: "Fundamentos del método científico"
 date: "2020-05-22T06:31:16"
-modified: "2020-06-07T04:30:44"
+modified: "2026-12-21T06:16:15"
 slug: "fundamentos-del-metodo-cientifico"
 url: "https://manuherran.com/fundamentos-del-metodo-cientifico/"
 wordpress_id: 1467
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Epistemology", "Scientific Methods"]
 featured_image: "Madame-Curie.png"
 excerpt: "English version ¿Cuáles son los fundamentos del método científico? En relación con el método científico se manejan una serie de conceptos como son: hipótesis, prueba, …"
 ---

@@ -1,13 +1,13 @@
 ---
 title: "Inconvenientes de hacer mediciones"
 date: "2019-11-10T05:14:18"
-modified: "2026-12-13T01:22:14"
+modified: "2026-12-21T06:26:36"
 slug: "inconvenientes-de-hacer-mediciones"
 url: "https://manuherran.com/inconvenientes-de-hacer-mediciones/"
 wordpress_id: 2220
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: ["Effective Altruism", "Optimization", "Scientific Methods"]
+tags: ["Effective Altruism", "Epistemology", "Optimization", "Scientific Methods"]
 featured_image: "regla.jpg"
 excerpt: "English version Este artículo advierte, entre otros, del riesgo de enamorarnos de sistemas de medición que parecen muy precisos, por ejemplo, porque ofrecen resultados con …"
 ---

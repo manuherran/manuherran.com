@@ -1,13 +1,14 @@
 ---
 title: "Benchmark filosófico de IA · Resultado 02"
 date: "2026-09-12T09:32:37"
-modified: "2026-09-12T09:34:45"
+modified: "2026-12-21T05:33:46"
 slug: "benchmark-filosofico-de-ia-·-resultado-02"
 url: "https://manuherran.com/benchmark-filosofico-de-ia-%c2%b7-resultado-02/"
 wordpress_id: 6761
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Artificial Intelligence", "Understanding Sentience"]
+featured_image: "cabecera-benchmark-blanco.png"
 excerpt: "Repetición no estructurada y transición hacia un protocolo longitudinal 12 de septiembre de 2026 · Segundo antecedente · formalización del benchmark Documento marco: Benchmark_filosofico_IA_generativa 1. …"
 ---
 

@@ -1,13 +1,13 @@
 ---
 title: "Escuchar heavy metal no es un crimen"
 date: "2026-11-06T16:17:46"
-modified: "2026-12-07T06:39:31"
+modified: "2026-12-21T06:13:00"
 slug: "escuchar-heavy-metal-no-es-un-crimen"
 url: "https://manuherran.com/escuchar-heavy-metal-no-es-un-crimen/"
 wordpress_id: 6919
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Communication", "Epistemology", "Scientific Methods"]
 featured_image: "file_00000000270081f48aa1a3d9fcf6465d.png"
 excerpt: "English version En una población de 100 personas, 10 son moteras y 15 escuchan heavy metal. Cinco pertenecen a ambos grupos: +————-+——————–+———————–+——-+ | Grupo | …"
 ---

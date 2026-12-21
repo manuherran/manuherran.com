@@ -1,7 +1,7 @@
 ---
 title: "Oportunidades para una reducción astronómica del sufrimiento"
 date: "2019-09-13T06:11:02"
-modified: "2020-01-14T05:45:26"
+modified: "2026-12-21T05:37:59"
 slug: "oportunidades-para-una-reduccion-astronomica-del-sufrimiento"
 url: "https://manuherran.com/oportunidades-para-una-reduccion-astronomica-del-sufrimiento/"
 wordpress_id: 1501
@@ -24,12 +24,12 @@ Insisto en que el único criterio para aparecer en esta lista es que dicho proye
 2. Que desarrollemos una tecnología que permita eliminar el sufrimiento, como las propuestas por [David Pearce](https://en.wikipedia.org/wiki/David_Pearce_(philosopher)) relacionadas con genética y neurociencia (realmente creo que esta es una opción dentro del punto anterior) [2].
 3. Que descubramos algún mecanismo para actuar reduciendo el sufrimiento en el multiverso (en otros universos); o en nuestro universo gracias al multiverso [3].
 4. Que exista algún tipo de realidad multinivel, como el argumento de la simulación y que podamos actuar sobre ese nivel superior [4].
-5. Que la sintiencia digital sea una realidad (sufrimiento en el software, sufrimiento en subrutinas, sufrimiento en aprendizaje de refuerzo), y de alguna manera podamos prevenir este sufrimiento (y de forma muy relacionada con el primer punto de esta lista) [5].
+5. Que la [sintiencia digital](https://enrichingscenarios.org/es/escenarios/el-grito-copiado/) sea una realidad (sufrimiento en el software, sufrimiento en subrutinas, sufrimiento en aprendizaje de refuerzo), y de alguna manera podamos prevenir este sufrimiento (y de forma muy relacionada con el primer punto de esta lista) [5].
 6. Que exista algún tipo de sufrimiento en física, como que los átomos sientan (sufran) y que a su vez, podamos de alguna manera de reducir su sufrimiento [6].
 7. Que exista algún tipo de Platonismo de la Sintiencia y que a su vez, podamos de alguna forma actuar sobre ese mundo platónico eliminando el sufrimiento, tal vez instantáneamente, para siempre y incluso tal vez incluyendo el sufrimiento del pasado [7].
 8. Que descubramos que el sufrimiento intenso no existe o al menos no existe para multitud de casos en los que creíamos que existía como por ejemplo el sufrimiento de insectos, animales no humanos, o en máquinas [8].
 9. Que descubramos que el sufrimiento intenso no es tan relevante y/o que puede ser compensado con grandes cantidades de placer y satisfacción [9].
-10. Que descubramos algún mecanismo para actuar reduciendo el sufrimiento del pasado [10].
+10. Que descubramos algún mecanismo para [actuar reduciendo el sufrimiento del pasado](https://enrichingscenarios.org/es/escenarios/el-ion-de-sodio/) [10].
 
 Reducir el sufrimiento del pasado es un poco menos inverosímil de lo que parece. Bajo el paradigma del [Eternalismo](https://es.wikipedia.org/wiki/Eternalismo), las experiencias pasadas son tan reales como las experiencias presentes. La mala noticia es que bajo este enfoque, las experiencias de sufrimiento pasadas son reales, como si estuvieran sucediendo ahora. La buena noticia es que si son reales, podemos actuar sobre ellas.
 

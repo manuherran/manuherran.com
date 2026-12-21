@@ -1,13 +1,14 @@
 ---
 title: "¿Qué existe independientemente de que haya alguien capaz de experimentarlo?"
 date: "2026-09-04T06:33:01"
-modified: "2026-12-02T15:00:08"
+modified: "2026-12-21T05:31:52"
 slug: "que-existe-independientemente-de-que-haya-alguien-capaz-de-experimentarlo"
 url: "https://manuherran.com/que-existe-independientemente-de-que-haya-alguien-capaz-de-experimentarlo/"
 wordpress_id: 6726
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Ontology", "Platonism"]
+featured_image: "cabecera-existir-sin-nadie-blanco.png"
 excerpt: "[English version] Una pregunta clásica de la filosofía de las matemáticas plantea si las matemáticas se inventan o se descubren. Sin embargo, esta cuestión puede …"
 ---
 

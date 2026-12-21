@@ -1,13 +1,14 @@
 ---
 title: "Una introducción y una gramática para el dilema del prisionero"
 date: "2002-09-14T11:35:26"
-modified: "2023-09-14T11:43:02"
+modified: "2026-12-21T05:34:19"
 slug: "una-introduccion-y-una-gramatica-para-el-dilema-del-prisionero"
 url: "https://manuherran.com/una-introduccion-y-una-gramatica-para-el-dilema-del-prisionero/"
 wordpress_id: 5220
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Optimization"]
+featured_image: "doc200202270001pris.gif"
 excerpt: "Dos prisioneros se encuentran encerrados en celdas separadas acusados de algún delito. Ambos van a ser interrogados por separado por sus carceleros. Cada uno va …"
 ---
 

@@ -1,12 +1,12 @@
 ---
 title: "Sentience in machines flash talk (suffering focused ethics retreat)"
 date: "2019-01-20T17:18:11"
-modified: "2026-12-07T06:44:36"
+modified: "2026-12-21T05:13:35"
 slug: "sentience-in-machines-flash-talk-suffering-focused-ethics-retreat"
 url: "https://manuherran.com/sentience-in-machines-flash-talk-suffering-focused-ethics-retreat/"
 wordpress_id: 884
 author: "Manu Herrán"
-categories: ["English", "Talks"]
+categories: ["Article", "English", "Talks"]
 tags: ["Artificial Intelligence", "Sentience in machines"]
 featured_image: "robotic-arm.jpg"
 excerpt: "Personal notes to organize my talk on this topic at the event. Sentience in machines Why it is important? Do machines feel? Evidence Evidence of …"

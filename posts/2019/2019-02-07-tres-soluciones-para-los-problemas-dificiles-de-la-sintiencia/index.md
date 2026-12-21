@@ -1,13 +1,14 @@
 ---
 title: "Tres soluciones para los problemas difíciles de la sintiencia"
 date: "2019-02-07T19:10:50"
-modified: "2020-01-09T07:58:34"
+modified: "2026-12-21T05:32:28"
 slug: "tres-soluciones-para-los-problemas-dificiles-de-la-sintiencia"
 url: "https://manuherran.com/tres-soluciones-para-los-problemas-dificiles-de-la-sintiencia/"
 wordpress_id: 949
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Sentience models"]
+featured_image: "cabecera-tres-llaves.png"
 excerpt: "English version En encuentro del grupo de Altruismo Eficaz Madrid dedicado al futuro de la sintiencia artificial y sus consideraciones éticas el pasado 29/01/2019 estuvimos …"
 ---
 

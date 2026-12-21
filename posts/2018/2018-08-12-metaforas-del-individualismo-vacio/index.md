@@ -1,13 +1,13 @@
 ---
 title: "Metáforas del individualismo vacío"
 date: "2018-08-12T05:57:19"
-modified: "2026-12-13T01:18:54"
+modified: "2026-12-21T05:34:05"
 slug: "metaforas-del-individualismo-vacio"
 url: "https://manuherran.com/metaforas-del-individualismo-vacio/"
 wordpress_id: 4386
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Sentience models"]
 featured_image: "ants-and-plants.jpg"
 excerpt: "English version Videojuegos y simulaciones El procesamiento secuencial de los computadores con un único procesador (o los algoritmos no paralelos en general, que únicamente tienen …"
 ---

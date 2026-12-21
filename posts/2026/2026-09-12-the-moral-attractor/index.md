@@ -1,13 +1,14 @@
 ---
 title: "The Moral Attractor"
 date: "2026-09-12T06:23:10"
-modified: "2026-09-14T09:51:46"
+modified: "2026-12-21T06:27:05"
 slug: "the-moral-attractor"
 url: "https://manuherran.com/the-moral-attractor/"
 wordpress_id: 6720
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: ["Communication", "Identity", "Reducing Suffering", "Suffering Focused Ethics"]
+tags: ["Axiology", "Communication", "Identity", "Reducing Suffering", "Suffering Focused Ethics"]
+featured_image: "cabecera-atractor-moral-blanco.png"
 excerpt: "[Versión en español] Abstract Why do some conflicts come to occupy an enormous space in public debate while others, involving comparable or even greater suffering, …"
 ---
 

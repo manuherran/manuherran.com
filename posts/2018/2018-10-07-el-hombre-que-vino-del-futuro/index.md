@@ -1,13 +1,14 @@
 ---
 title: "El hombre que vino del futuro"
 date: "2018-10-07T16:43:40"
-modified: "2020-01-09T07:58:40"
+modified: "2026-12-21T05:32:39"
 slug: "el-hombre-que-vino-del-futuro"
 url: "https://manuherran.com/el-hombre-que-vino-del-futuro/"
 wordpress_id: 695
 author: "Manu Herrán"
-categories: ["Español", "Very short"]
+categories: ["Article", "Español", "Very short"]
 tags: ["Sentience models"]
+featured_image: "cabecera-hombre-del-futuro.png"
 excerpt: "Observo tu cuerpo desnudo con la nostalgia retrospectiva del hombre que vino de Marte. O del futuro. – ¿Así que consideras que el balance neto …"
 ---
 

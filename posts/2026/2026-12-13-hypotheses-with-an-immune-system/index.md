@@ -1,13 +1,14 @@
 ---
 title: "Hypotheses with an immune system: when the objection is passed off as confirmation"
 date: "2026-12-13T00:37:19"
-modified: "2026-12-15T11:11:00"
+modified: "2026-12-21T06:13:05"
 slug: "hypotheses-with-an-immune-system"
 url: "https://manuherran.com/hypotheses-with-an-immune-system/"
 wordpress_id: 7088
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: []
+tags: ["Communication", "Epistemology", "Scientific Methods"]
+featured_image: "cabecera-sistema-inmune-blanco.png"
 excerpt: "Versión en español “If you accept my thesis, I am right; if you reject it, your rejection proves the very mechanism my thesis describes.” What …"
 ---
 

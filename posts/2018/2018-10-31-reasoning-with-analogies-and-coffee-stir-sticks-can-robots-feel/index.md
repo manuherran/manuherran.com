@@ -1,13 +1,14 @@
 ---
 title: "Reasoning with analogies and coffee stir sticks: Can robots feel?"
 date: "2018-10-31T16:42:45"
-modified: "2019-12-01T08:26:10"
+modified: "2026-12-21T06:26:46"
 slug: "reasoning-with-analogies-and-coffee-stir-sticks-can-robots-feel"
 url: "https://manuherran.com/reasoning-with-analogies-and-coffee-stir-sticks-can-robots-feel/"
 wordpress_id: 750
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: ["Sentience in machines"]
+tags: ["Epistemology", "Sentience in machines"]
+featured_image: "cabecera-casa-de-palitos.png"
 excerpt: "Versión en español 1. The experience of redness is obtained from wavelength light of about 660 nanometers. This does not mean that all the beings …"
 ---
 

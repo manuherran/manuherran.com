@@ -1,13 +1,14 @@
 ---
 title: "What can I do to prevent intense suffering?"
 date: "2020-05-05T06:42:26"
-modified: "2023-07-30T09:10:55"
+modified: "2026-12-21T05:33:17"
 slug: "what-can-i-do-to-prevent-intense-suffering"
 url: "https://manuherran.com/what-can-i-do-to-prevent-intense-suffering/"
 wordpress_id: 3572
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: []
+tags: ["Reducing Suffering", "Suffering Focused Ethics"]
+featured_image: "cabecera-parar-la-caida.png"
 excerpt: "Versión en Español Related: What can I do to prevent my own intense suffering? Here are some things we can do to prevent intense suffering: …"
 ---
 

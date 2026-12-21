@@ -1,13 +1,14 @@
 ---
 title: "El dolor, ese mecanismo defectuoso"
 date: "2026-12-07T06:22:45"
-modified: "2026-12-11T06:15:26"
+modified: "2026-12-21T05:31:41"
 slug: "el-dolor-ese-mecanismo-defectuoso"
 url: "https://manuherran.com/el-dolor-ese-mecanismo-defectuoso/"
 wordpress_id: 7003
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Reducing Suffering", "Sentience models", "Suffering Focused Ethics", "Understanding Sentience"]
+featured_image: "cabecera-dolor-blanco.png"
 excerpt: "English version En 2016 leí en el blog Activismo Eficaz un artículo de Facundo Cesa que se me quedó grabado: ¿Por qué duele tanto el …"
 ---
 

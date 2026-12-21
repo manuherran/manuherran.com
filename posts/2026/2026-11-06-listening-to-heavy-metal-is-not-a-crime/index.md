@@ -1,13 +1,13 @@
 ---
 title: "Listening to heavy metal is not a crime"
 date: "2026-11-06T17:53:55"
-modified: "2026-12-07T06:39:32"
+modified: "2026-12-21T06:15:00"
 slug: "listening-to-heavy-metal-is-not-a-crime"
 url: "https://manuherran.com/listening-to-heavy-metal-is-not-a-crime/"
 wordpress_id: 6931
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: []
+tags: ["Communication", "Epistemology", "Scientific Methods"]
 featured_image: "2e82b817-5cd0-4117-9808-2794e9c1e3e3.png"
 excerpt: "Versión en español In a population of 100 people, 10 are bikers and 15 listen to heavy metal. Five belong to both groups: +————–+————————+——————————+——-+ | …"
 ---

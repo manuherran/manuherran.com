@@ -1,13 +1,14 @@
 ---
 title: "Existential biases"
 date: "2017-12-31T16:48:45"
-modified: "2026-09-16T07:10:14"
+modified: "2026-12-21T06:26:57"
 slug: "existential-biases"
 url: "https://manuherran.com/existential-biases/"
 wordpress_id: 334
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: ["Axiology", "Reducing Suffering", "Scientific Methods", "Understanding Sentience"]
+tags: ["Axiology", "Epistemology", "Reducing Suffering", "Scientific Methods", "Understanding Sentience"]
+featured_image: "cabecera-sesgos-existenciales.png"
 excerpt: "Versión en español Just as there are argumentative fallacies and cognitive biases, I believe there are also existential fallacies and existential biases: false beliefs that …"
 ---
 

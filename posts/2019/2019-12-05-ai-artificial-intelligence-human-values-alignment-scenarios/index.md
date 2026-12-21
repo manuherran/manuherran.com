@@ -1,7 +1,7 @@
 ---
 title: "AI (Artificial Intelligence) human values alignment scenarios"
 date: "2019-12-05T09:54:48"
-modified: "2026-12-13T01:16:33"
+modified: "2026-12-21T04:41:30"
 slug: "ai-artificial-intelligence-human-values-alignment-scenarios"
 url: "https://manuherran.com/ai-artificial-intelligence-human-values-alignment-scenarios/"
 wordpress_id: 2375
@@ -9,12 +9,14 @@ author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Artificial Intelligence", "Transhumanism"]
 featured_image: "20191105_105932.jpg"
-excerpt: "Versión en español The voluntary and intentional creation of an Utilitarian Artificial General Intelligence (UAGI) (a kind of great automated global police that makes the …"
+excerpt: "Versión en español I continue this idea in Enriching Scenarios, a collection of possible futures with artificial intelligence. The voluntary and intentional creation of an …"
 ---
 
 # AI (Artificial Intelligence) human values alignment scenarios
 
 [Versión en español](https://manuherran.com/escenarios-de-alineamiento-de-la-ai-inteligencia-artificial/)
+
+I continue this idea in [Enriching Scenarios](https://enrichingscenarios.org/), a collection of possible futures with artificial intelligence.
 
 The voluntary and intentional creation of an Utilitarian Artificial General Intelligence (UAGI) (a kind of great automated global police that makes the best decisions under the criterion of maximizing happiness and minimizing suffering, and which will determine many aspects of the lives of almost all that we inhabit this planet and its nearby provinces), is an increasingly real possibility. I think this creation is inevitable in one way or another. A personal goal is to influence it as much as possible, to ensure that no sentient beings are left out on moral consideration and that decisions are the best. This can be done, of course by working directly in its construction, or being in some more indirect way an adviser or influencer which determine its operation. The effect of this UAGI will be extraordinary, radical, exponentially superior to any known precedent, Studying and researching moral problems are, because of this, of extreme importance and urgency.
 

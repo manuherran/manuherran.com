@@ -1,7 +1,7 @@
 ---
 title: "Assessment of transhumanism and technology from an effective altruism perspective based on hedonism"
 date: "2018-07-24T10:55:04"
-modified: "2026-12-13T01:19:00"
+modified: "2026-12-21T05:38:06"
 slug: "assessment-of-transhumanism-and-technology-from-an-effective-altruism-perspective-based-on-hedonism"
 url: "https://manuherran.com/assessment-of-transhumanism-and-technology-from-an-effective-altruism-perspective-based-on-hedonism/"
 wordpress_id: 607
@@ -28,7 +28,7 @@ excerpt: "Versión en español Effective altruism is a philosophy and social
   - Super intelligence or super wisdom. The establishment of modifications and improvements in the thinking machine to reach the highest levels of cognitive excellence.
   - Super empathy, super altruism or super morality. Evolve human beings towards beings as kind as possible.
 - The transit to another species, completely different from the current human species (trans-humanism as a path to post-humanism), and among them:
-  - “Upload” (move) your own identity to the “cloud” (to an Information Technologies infrastructure), including the digitization of the being, with all its memories and way of thinking.
+  - “Upload” (move) your own identity to the “cloud” (to an Information Technologies infrastructure), including the [digitization of the being](https://enrichingscenarios.org/scenarios/a-thousand-of-you/), with all its memories and way of thinking.
   - Achieve a sort of divinity or angelic nature.
   - A merge of all entities or souls into a large high-level entity.
 

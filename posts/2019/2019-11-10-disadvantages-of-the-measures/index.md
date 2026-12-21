@@ -1,13 +1,13 @@
 ---
 title: "Disadvantages of the measures"
 date: "2019-11-10T05:17:57"
-modified: "2026-12-13T01:16:52"
+modified: "2026-12-21T06:23:10"
 slug: "disadvantages-of-the-measures"
 url: "https://manuherran.com/disadvantages-of-the-measures/"
 wordpress_id: 2224
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: ["Effective Altruism", "Optimization", "Scientific Methods"]
+tags: ["Effective Altruism", "Epistemology", "Optimization", "Scientific Methods"]
 featured_image: "regla.jpg"
 excerpt: "Versión en español This article warns, among others, of the risk of falling in love with measurement systems that seem very precise, for example, because …"
 ---

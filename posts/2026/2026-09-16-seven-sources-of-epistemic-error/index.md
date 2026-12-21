@@ -1,13 +1,14 @@
 ---
 title: "Seven Sources of Epistemic Error"
 date: "2026-09-16T07:02:12"
-modified: "2026-12-07T06:39:39"
+modified: "2026-12-21T06:15:23"
 slug: "seven-sources-of-epistemic-error"
 url: "https://manuherran.com/seven-sources-of-epistemic-error/"
 wordpress_id: 6811
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: []
+tags: ["Epistemology", "Scientific Methods"]
+featured_image: "cabecera-siete-fuentes-blanco.png"
 excerpt: "Versión en español When reasoning goes wrong, it does not always go wrong for the same reason. Sometimes the problem lies in the argument itself: …"
 ---
 

@@ -1,13 +1,14 @@
 ---
 title: "La tercera dimensión de la sintiencia: un experimento de creatividad combinatoria mediante IA"
 date: "2026-01-23T06:43:31"
-modified: "2026-01-24T05:05:49"
+modified: "2026-12-21T05:33:48"
 slug: "la-tercera-dimension-de-la-sintiencia-un-experimento-de-creatividad-combinatoria-mediante-ia"
 url: "https://manuherran.com/la-tercera-dimension-de-la-sintiencia-un-experimento-de-creatividad-combinatoria-mediante-ia/"
 wordpress_id: 6561
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Artificial Intelligence", "Understanding Sentience"]
+featured_image: "cabecera-tercera-dimension-blanco.png"
 excerpt: "Planteamiento: por qué “solo es una amalgama” es una explicación pobre Es razonable sospechar que muchos sistemas de IA generativa producen resultados recombinando patrones previos. …"
 ---
 

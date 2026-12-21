@@ -1,13 +1,14 @@
 ---
 title: "Cuando el diagnóstico se convierte en el objetivo"
 date: "2026-09-29T01:39:35"
-modified: "2026-12-07T06:39:26"
+modified: "2026-12-21T05:31:47"
 slug: "cuando-el-diagnostico-se-convierte-en-el-objetivo"
 url: "https://manuherran.com/cuando-el-diagnostico-se-convierte-en-el-objetivo/"
 wordpress_id: 6830
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Axiology", "Reducing Suffering"]
+featured_image: "cabecera-diagnostico-blanco.png"
 excerpt: "English version En un conflicto como el de Rusia y Ucrania podrían plantearse, al menos en principio, dos preguntas formuladas de manera simétrica. ¿Podrían determinadas …"
 ---
 

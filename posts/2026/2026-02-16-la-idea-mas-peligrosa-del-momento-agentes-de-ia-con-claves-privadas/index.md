@@ -1,13 +1,14 @@
 ---
 title: "La idea más peligrosa del momento: agentes de IA con claves privadas"
 date: "2026-02-16T20:39:05"
-modified: "2026-02-16T21:47:38"
+modified: "2026-12-21T05:32:04"
 slug: "la-idea-mas-peligrosa-del-momento-agentes-de-ia-con-claves-privadas"
 url: "https://manuherran.com/la-idea-mas-peligrosa-del-momento-agentes-de-ia-con-claves-privadas/"
 wordpress_id: 6619
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Artificial Intelligence", "Communication"]
+featured_image: "cabecera-agente-con-clave-blanco.png"
 excerpt: "English version Este artículo plantea una hipótesis de alto riesgo: si sistemas de IA llegan a disponer de capacidad de firma —directa o funcionalmente equivalente— …"
 ---
 

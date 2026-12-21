@@ -1,13 +1,13 @@
 ---
 title: "The irrelevance of the objective world"
 date: "2019-02-15T18:19:37"
-modified: "2020-01-12T09:45:37"
+modified: "2026-12-21T06:26:44"
 slug: "the-irrelevance-of-the-objective-world"
 url: "https://manuherran.com/the-irrelevance-of-the-objective-world/"
 wordpress_id: 1035
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: ["Scientific Methods"]
+tags: ["Epistemology", "Scientific Methods"]
 featured_image: "dogmo-comics-_dogmodog.jpg"
 excerpt: "Cover image source: Dogmo comics @dogmodog instagram Versión en español Atoms have no color All that we call Reality, it is actually interpretation. The visible …"
 ---

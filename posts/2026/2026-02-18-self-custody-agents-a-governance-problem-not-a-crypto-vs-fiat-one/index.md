@@ -1,13 +1,14 @@
 ---
 title: "Self-custody + agents: a governance problem, not a “crypto vs fiat” one"
 date: "2026-02-18T07:27:08"
-modified: "2026-09-12T07:47:29"
+modified: "2026-12-21T05:33:23"
 slug: "self-custody-agents-a-governance-problem-not-a-crypto-vs-fiat-one"
 url: "https://manuherran.com/self-custody-agents-a-governance-problem-not-a-crypto-vs-fiat-one/"
 wordpress_id: 6641
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: []
+tags: ["Artificial Intelligence"]
+featured_image: "cabecera-autocustodia-blanco.png"
 excerpt: "Versión en Español For the past few days, I’ve been turning over an idea that makes me uneasy—not because it’s “inevitable,” but because it combines …"
 ---
 

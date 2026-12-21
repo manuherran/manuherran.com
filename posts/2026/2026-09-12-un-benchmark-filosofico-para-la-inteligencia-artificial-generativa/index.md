@@ -1,13 +1,14 @@
 ---
 title: "Un benchmark filosófico para la inteligencia artificial generativa"
 date: "2026-09-12T09:34:03"
-modified: "2026-12-13T01:14:32"
+modified: "2026-12-21T05:31:52"
 slug: "un-benchmark-filosofico-para-la-inteligencia-artificial-generativa"
 url: "https://manuherran.com/un-benchmark-filosofico-para-la-inteligencia-artificial-generativa/"
 wordpress_id: 6759
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Artificial Intelligence", "Understanding Sentience"]
+featured_image: "cabecera-benchmark-blanco.png"
 excerpt: "Protocolo longitudinal para explorar razonamiento, creatividad conceptual y revisión crítica Fecha de creación: 12 de septiembre de 2026 · Documento marco · v1.0 Última modificación: …"
 ---
 

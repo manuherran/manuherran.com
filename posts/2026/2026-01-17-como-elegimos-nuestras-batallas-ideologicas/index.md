@@ -1,13 +1,14 @@
 ---
 title: "¿Cómo elegimos nuestras batallas ideológicas?"
 date: "2026-01-17T08:10:12"
-modified: "2026-12-13T01:14:52"
+modified: "2026-12-21T05:32:09"
 slug: "como-elegimos-nuestras-batallas-ideologicas"
 url: "https://manuherran.com/como-elegimos-nuestras-batallas-ideologicas/"
 wordpress_id: 6553
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Communication", "Identity", "Organizations", "Teaching"]
+featured_image: "cabecera-batallas-ideologicas-blanco.png"
 excerpt: "En política y otros asuntos sensibles, la intuición “debería debatirse con el extremo porque es más peligroso” choca con la práctica: muchas personas evitan el …"
 ---
 

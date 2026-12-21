@@ -1,13 +1,14 @@
 ---
 title: "Patterns, coherence, and the strange spaces of sentiocentrism / sentientism"
 date: "2016-02-07T16:22:56"
-modified: "2019-11-23T16:17:39"
+modified: "2026-12-21T05:32:50"
 slug: "patterns-coherence-and-the-strange-spaces-of-sentiocentrism"
 url: "https://manuherran.com/patterns-coherence-and-the-strange-spaces-of-sentiocentrism/"
 wordpress_id: 276
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Suffering Focused Ethics"]
+featured_image: "cabecera-patrones.png"
 excerpt: "‘The Universe’s instantaneous self-destruction button’, ‘to anesthetize and assassinate’ or ‘The undiscovered infidelity’ are all explained ignoring the existence of individuals in the habitual sense …"
 ---
 

@@ -1,13 +1,14 @@
 ---
 title: "Cuando no hay nada positivo que decir: el arte de la crítica amable por metaniveles"
 date: "2025-12-30T09:04:31"
-modified: "2026-12-13T01:14:54"
+modified: "2026-12-21T06:14:40"
 slug: "cuando-no-hay-nada-positivo-que-decir-el-arte-de-la-critica-amable-por-metaniveles"
 url: "https://manuherran.com/cuando-no-hay-nada-positivo-que-decir-el-arte-de-la-critica-amable-por-metaniveles/"
 wordpress_id: 6498
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: ["Communication", "Scientific Methods"]
+tags: ["Communication", "Epistemology", "Scientific Methods"]
+featured_image: "cabecera-critica-amable-blanco.png"
 excerpt: "English version La técnica conversacional del sándwich de una sola capa pretende explorar y sacar partido epistemológico de caminos indirectos cuando los buenos argumentos y …"
 ---
 

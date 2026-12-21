@@ -1,13 +1,13 @@
 ---
 title: "Un incómodo debate sobre el método científico"
 date: "2024-05-15T17:43:40"
-modified: "2026-12-13T00:35:38"
+modified: "2026-12-21T06:15:43"
 slug: "un-incomodo-debate-sobre-el-metodo-cientifico"
 url: "https://manuherran.com/un-incomodo-debate-sobre-el-metodo-cientifico/"
 wordpress_id: 5619
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: ["Scientific Methods"]
+tags: ["Epistemology", "Scientific Methods"]
 featured_image: "plane.png"
 excerpt: "English version Bueno, resulta que ahora estoy enseñando el método científico. La ciencia es la búsqueda del conocimiento (¡Me refiero al buen conocimiento!) y para …"
 ---

@@ -1,13 +1,14 @@
 ---
 title: "¿Por qué enfocarse en reducir el sufrimiento intenso?"
 date: "2019-01-11T06:50:49"
-modified: "2020-12-23T21:13:46"
+modified: "2026-12-21T06:27:16"
 slug: "por-que-enfocarse-en-reducir-el-sufrimiento-intenso"
 url: "https://manuherran.com/por-que-enfocarse-en-reducir-el-sufrimiento-intenso/"
 wordpress_id: 845
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: ["Negative Utilitarianism", "Reducing Suffering", "Suffering Focused Ethics"]
+tags: ["Axiology", "Negative Utilitarianism", "Reducing Suffering", "Suffering Focused Ethics"]
+featured_image: "cabecera-balanza-asimetrica.png"
 excerpt: "English | Español | Pусский ¿Por qué centrarse en reducir el sufrimiento intenso? En primer lugar, el sufrimiento es malo, por lo que reducir el …"
 ---
 

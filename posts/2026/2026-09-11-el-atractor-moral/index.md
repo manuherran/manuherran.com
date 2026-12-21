@@ -1,13 +1,14 @@
 ---
 title: "El atractor moral"
 date: "2026-09-11T10:51:48"
-modified: "2026-09-14T09:50:19"
+modified: "2026-12-21T06:27:06"
 slug: "el-atractor-moral"
 url: "https://manuherran.com/el-atractor-moral/"
 wordpress_id: 6707
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: ["Communication", "Identity", "Reducing Suffering", "Suffering Focused Ethics"]
+tags: ["Axiology", "Communication", "Identity", "Reducing Suffering", "Suffering Focused Ethics"]
+featured_image: "cabecera-atractor-moral-blanco.png"
 excerpt: "[English version] Resumen ¿Por qué algunos conflictos llegan a ocupar un espacio enorme en la conversación pública mientras otros, con un sufrimiento comparable o incluso …"
 ---
 

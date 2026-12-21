@@ -1,13 +1,14 @@
 ---
 title: "Cuando suena razonable decir: es verdad, pero no quiero amplificar a una persona tóxica"
 date: "2026-02-11T06:56:23"
-modified: "2026-12-13T01:14:50"
+modified: "2026-12-21T06:19:29"
 slug: "cuando-suena-razonable-decir-es-verdad-pero-no-quiero-amplificar-a-una-persona-toxica"
 url: "https://manuherran.com/cuando-suena-razonable-decir-es-verdad-pero-no-quiero-amplificar-a-una-persona-toxica/"
 wordpress_id: 6606
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Communication", "Epistemology"]
+featured_image: "cabecera-es-verdad-pero-blanco.png"
 excerpt: "English version Rechazar una tesis por quién la afirma o por el lugar del que proviene suele encajar en lo que se conoce como falacia …"
 ---
 

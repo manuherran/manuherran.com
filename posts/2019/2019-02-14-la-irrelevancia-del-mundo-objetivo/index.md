@@ -1,13 +1,13 @@
 ---
 title: "La irrelevancia del mundo objetivo"
 date: "2019-02-14T21:21:23"
-modified: "2020-01-12T09:45:54"
+modified: "2026-12-21T06:26:45"
 slug: "la-irrelevancia-del-mundo-objetivo"
 url: "https://manuherran.com/la-irrelevancia-del-mundo-objetivo/"
 wordpress_id: 992
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: ["Scientific Methods"]
+tags: ["Epistemology", "Scientific Methods"]
 featured_image: "dogmo-comics-_dogmodog.jpg"
 excerpt: "Cover image source: Dogmo comics @dogmodog instagram English version Los átomos no tienen color Todo lo que llamamos realidad, es realidad interpretada. El espectro visible, …"
 ---

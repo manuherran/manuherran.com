@@ -1,7 +1,7 @@
 ---
 title: "Escenarios de alineamiento de la AI (Inteligencia Artificial)"
 date: "2019-12-05T09:54:13"
-modified: "2026-12-13T01:16:41"
+modified: "2026-12-21T04:41:30"
 slug: "escenarios-de-alineamiento-de-la-ai-inteligencia-artificial"
 url: "https://manuherran.com/escenarios-de-alineamiento-de-la-ai-inteligencia-artificial/"
 wordpress_id: 2483
@@ -9,12 +9,14 @@ author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Artificial Intelligence", "Transhumanism"]
 featured_image: "20191105_105932.jpg"
-excerpt: "English version La creación de una Inteligencia General Artificial Utilitaria (IGAU), una especie de gran policía global automatizada que toma las mejores decisiones bajo el …"
+excerpt: "English version Continúo esta idea en Enriching Scenarios, una colección de futuros posibles con inteligencia artificial. La creación de una Inteligencia General Artificial Utilitaria (IGAU), …"
 ---
 
 # Escenarios de alineamiento de la AI (Inteligencia Artificial)
 
 [English version](https://manuherran.com/ai-artificial-intelligence-human-values-alignment-scenarios/)
+
+Continúo esta idea en [Enriching Scenarios](https://enrichingscenarios.org/es/), una colección de futuros posibles con inteligencia artificial.
 
 La creación de una Inteligencia General Artificial Utilitaria (IGAU), una especie de gran policía global automatizada que toma las mejores decisiones bajo el criterio de maximizar la felicidad y minimizar el sufrimiento, y que determinará muchos aspectos de la vida de casi todo lo que habitamos, nuestro planeta y sus provincias cercanas, es una posibilidad cada vez más real. Creo que esta creación es inevitable de una forma u otra. Un objetivo personal que tengo es influir en ello tanto como sea posible, para garantizar que ningún ser sensible quede fuera de consideración moral y que las decisiones sean las mejores. Esto puede hacerse, por supuesto, trabajando directamente en su construcción, o siendo de alguna manera más indirecta un asesor o influenciador que determina su funcionamiento. El efecto de este UAGI será extraordinario, radical, exponencialmente superior a cualquier precedente conocido. Estudiar e investigar problemas morales es, por esto, de extrema importancia y urgencia.
 

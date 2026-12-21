@@ -1,13 +1,14 @@
 ---
 title: "Nothing feeds on our suffering. Believing that something does causes it"
 date: "2026-12-12T23:42:07"
-modified: "2026-12-15T11:12:46"
+modified: "2026-12-21T05:41:59"
 slug: "nothing-feeds-on-our-suffering-believing-that-something-does-causes-it"
 url: "https://manuherran.com/nothing-feeds-on-our-suffering-believing-that-something-does-causes-it/"
 wordpress_id: 7073
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: []
+tags: ["Reducing Suffering", "Suffering Focused Ethics"]
+featured_image: "cabecera-nadie-se-alimenta-blanco.png"
 excerpt: "Versión en español There is an idea that keeps coming back, in times and places that have nothing to do with each other: that suffering …"
 ---
 
@@ -70,7 +71,7 @@ Take them seriously, but as a cause, not as an explanation. When suffering comes
 
 ## What if one of these theories were true?
 
-That possibility has to be considered, however remote. I myself take speculative hypotheses about suffering seriously: in [Types of suffering based on their uncertainty](https://manuherran.com/types-of-suffering-based-on-their-uncertainty/) I rank suffering from the well documented to the speculative, for which there is hardly any evidence, either for or against. Rejecting an idea only because it sounds far-fetched is not a scientific attitude.
+That possibility has to be considered, however remote. I myself take speculative hypotheses about suffering seriously: in [Types of suffering based on their uncertainty](https://manuherran.com/types-of-suffering-based-on-their-uncertainty/) I rank suffering from the well documented to the speculative, for which there is hardly any evidence, either for or against. Rejecting an idea only because it sounds far-fetched is not a scientific attitude. Taking it seriously without assuming it is true is what I try to do in [The Map of Fear](https://enrichingscenarios.org/scenarios/the-map-of-fear/), a very speculative scenario in which emotions have a place in the physical world: I say what would make it credible and what would rule it out.
 
 The charitable attitude is to treat these ideas as hypotheses, not as proven theories or revealed truths, and to look for evidence, without dismissing them on impulse. It is what is done with other metaphysical hypotheses, such as dualism and the other [models of sentience](https://sentience-research.org/category/models-of-sentience/): explore them, look for contradictions within their own logic, and compare them with what we know. In the field of philosophical ideas we cannot easily make predictions but, as I explain in [How to demonstrate sentience](https://manuherran.com/how-to-demonstrate-sentience/), we can demand of a hypothesis:
 

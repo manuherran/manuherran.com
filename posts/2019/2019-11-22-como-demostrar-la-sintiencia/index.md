@@ -1,13 +1,13 @@
 ---
 title: "¿Como demostrar la sintiencia?"
 date: "2019-11-22T07:59:51"
-modified: "2026-12-13T01:16:50"
+modified: "2026-12-21T06:18:02"
 slug: "como-demostrar-la-sintiencia"
 url: "https://manuherran.com/como-demostrar-la-sintiencia/"
 wordpress_id: 1330
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: ["Scientific Methods", "Sentience models", "Simulating Sentience", "Understanding Sentience"]
+tags: ["Epistemology", "Scientific Methods", "Sentience models", "Simulating Sentience", "Understanding Sentience"]
 featured_image: "deer.jpg"
 excerpt: "English version Artículo relacionado: ¿Cómo reconocer la sintiencia? (2016) Es común preguntarse ¿Cómo se puede demostrar la sintiencia (la capacidad de sentir)? Afortunadamente, podemos demostrar …"
 ---

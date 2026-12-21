@@ -1,6 +1,6 @@
 # Blog posts, newest first / Entradas del blog, de la más reciente a la más antigua
 
-287 entradas publicadas en https://manuherran.com.
+301 entradas publicadas en https://manuherran.com.
 
 - **Hypotheses with an immune system: when the objection is passed off as confirmation (2026)**
   - EN: [Hypotheses with an immune system: when the objection is passed off as confirmation](posts/2026/2026-12-13-hypotheses-with-an-immune-system/index.md) (https://manuherran.com/hypotheses-with-an-immune-system/)
@@ -363,8 +363,22 @@
 
 Entradas publicadas que no aparecen en la lista de https://manuherran.com/articles/.
 
+- 2026-12-21 [¿Y si nada sale como lo planeamos?](posts/2026/2026-12-21-y-si-nada-sale-como-lo-planeamos/index.md)
+- 2026-12-21 [What if nothing goes as planned?](posts/2026/2026-12-21-what-if-nothing-goes-as-planned/index.md)
+- 2026-12-21 [¿Y si no podemos alinear a las máquinas?](posts/2026/2026-12-21-y-si-no-podemos-alinear-a-las-maquinas/index.md)
+- 2026-12-21 [What if we cannot align the machines?](posts/2026/2026-12-21-what-if-we-cannot-align-the-machines/index.md)
 - 2026-12-18 [The alignment problem is not a problem, it is a solution](posts/2026/2026-12-18-the-alignment-problem-is-not-a-problem-it-is-a-solution/index.md)
 - 2026-12-18 [El problema del alineamiento no es un problema, es una solución](posts/2026/2026-12-18-el-problema-del-alineamiento-no-es-un-problema-es-una-solucion/index.md)
+- 2026-12-17 [Written with a typewriter](posts/2026/2026-12-17-written-with-a-typewriter/index.md)
+- 2026-12-17 [Escrito con máquina de escribir](posts/2026/2026-12-17-escrito-con-maquina-de-escribir/index.md)
+- 2026-12-16 [Did you write it with artificial intelligence?](posts/2026/2026-12-16-did-you-write-it-with-artificial-intelligence/index.md)
+- 2026-12-16 [¿Lo has escrito con inteligencia artificial?](posts/2026/2026-12-16-lo-has-escrito-con-inteligencia-artificial/index.md)
+- 2026-12-15 [Removing one piece from the ideal solution does not give the second best](posts/2026/2026-12-15-removing-one-piece-from-the-ideal-solution-does-not-give-the-second-best/index.md)
+- 2026-12-15 [Quitarle una pieza a la solución ideal no da la segunda mejor](posts/2026/2026-12-15-quitarle-una-pieza-a-la-solucion-ideal-no-da-la-segunda-mejor/index.md)
+- 2026-12-11 [What if artificial intelligence decides to leave Earth?](posts/2026/2026-12-11-what-if-artificial-intelligence-decides-to-leave-earth/index.md)
+- 2026-12-11 [¿Y si la inteligencia artificial decide marcharse de la Tierra?](posts/2026/2026-12-11-y-si-la-inteligencia-artificial-decide-marcharse-de-la-tierra/index.md)
+- 2026-12-11 [The taboo is good, but the taboo about the taboo is suspicious](posts/2026/2026-12-11-the-taboo-is-good-but-the-taboo-about-the-taboo-is-suspicious/index.md)
+- 2026-12-11 [El tabú es bueno, pero el tabú sobre el tabú es sospechoso](posts/2026/2026-12-11-el-tabu-es-bueno-pero-el-tabu-sobre-el-tabu-es-sospechoso/index.md)
 - 2026-09-12 [Benchmark filosófico de IA · Resultado 02](posts/2026/2026-09-12-benchmark-filosofico-de-ia-·-resultado-02/index.md)
 - 2026-09-12 [Benchmark filosófico de IA · Resultado 01](posts/2026/2026-09-12-benchmark-filosofico-de-ia-·-resultado-01/index.md)
 - 2023-05-30 [A sentient world that works by gradients of bliss](posts/2023/2023-05-30-a-sentient-world-that-works-by-gradients-of-bliss/index.md)

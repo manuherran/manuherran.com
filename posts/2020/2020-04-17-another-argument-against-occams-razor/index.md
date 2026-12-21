@@ -1,13 +1,13 @@
 ---
 title: "Another argument against Occam’s razor"
 date: "2020-04-17T06:11:17"
-modified: "2020-04-17T11:57:50"
+modified: "2026-12-21T06:18:00"
 slug: "another-argument-against-occams-razor"
 url: "https://manuherran.com/another-argument-against-occams-razor/"
 wordpress_id: 3439
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: []
+tags: ["Epistemology", "Scientific Methods"]
 featured_image: "Rasiermesser.jpg"
 excerpt: "Versión en español   “Everything should be made as simple as possible, but not simpler.” –Einstein?   Occam’s razor is usually summed up in a …"
 ---

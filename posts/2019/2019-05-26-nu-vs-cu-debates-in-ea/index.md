@@ -1,13 +1,13 @@
 ---
 title: "NU / SFE vs CU debates in EA"
 date: "2019-05-26T05:09:25"
-modified: "2022-09-14T08:13:33"
+modified: "2026-12-21T06:27:14"
 slug: "nu-vs-cu-debates-in-ea"
 url: "https://manuherran.com/nu-vs-cu-debates-in-ea/"
 wordpress_id: 1529
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: ["Effective Altruism", "Negative Utilitarianism", "Suffering Focused Ethics"]
+tags: ["Axiology", "Effective Altruism", "Negative Utilitarianism", "Suffering Focused Ethics"]
 featured_image: "Regnault_Socrates_Tears_Alcibiades_from_the_Embrace_of_Sensual_Pleasure.jpg"
 excerpt: "Negative Utilitarianism / Suffering Focused Ethics vs Classic utilitarianism (or simply “Utilitarianism”) debates in Effective Altruism I used to consider myself NU, by Kaj Sotala. …"
 ---

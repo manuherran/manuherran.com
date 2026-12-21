@@ -1,13 +1,14 @@
 ---
 title: "Los marketplaces del futuro"
 date: "2025-09-11T08:20:19"
-modified: "2025-09-11T08:30:36"
+modified: "2026-12-21T05:33:56"
 slug: "los-marketplaces-del-futuro"
 url: "https://manuherran.com/los-marketplaces-del-futuro/"
 wordpress_id: 6447
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Artificial Intelligence", "Transhumanism"]
+featured_image: "cabecera-marketplaces-blanco.png"
 excerpt: "English version La IA hará realidad el sueño húmedo comunista: fijar precios. Mejor aún, establecerá transacciones. La IA te dirá exactamente qué comprar, a qué …"
 ---
 

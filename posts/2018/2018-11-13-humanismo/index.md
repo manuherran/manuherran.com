@@ -1,13 +1,14 @@
 ---
 title: "Humanismo"
 date: "2018-11-13T11:26:00"
-modified: "2026-12-07T06:39:46"
+modified: "2026-12-21T05:32:34"
 slug: "humanismo"
 url: "https://manuherran.com/humanismo/"
 wordpress_id: 761
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Reducing Suffering", "Sentience in machines"]
+featured_image: "cabecera-humanismo.png"
 excerpt: "English version La clave del humanismo del futuro es 1) el anti-substratismo y 2) la compasión: 1) Da igual el substrato que genere la conciencia. …"
 ---
 

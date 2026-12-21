@@ -1,13 +1,13 @@
 ---
 title: "Sobre las evidencias"
 date: "2019-04-24T21:52:07"
-modified: "2026-12-13T01:22:36"
+modified: "2026-12-21T06:26:43"
 slug: "sobre-las-evidencias"
 url: "https://manuherran.com/sobre-las-evidencias/"
 wordpress_id: 1308
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: ["Optimization", "Scientific Methods"]
+tags: ["Epistemology", "Optimization", "Scientific Methods"]
 featured_image: "Evidencias-y-factores.png"
 excerpt: "English version   “¿Cómo sabes que la ciencia es un mejor sistema de creencias que otros? Porque funciona. Los aviones vuelan. Los autos ruedan. Las …"
 ---

@@ -1,13 +1,14 @@
 ---
 title: "The Shape Beneath the Music"
 date: "2026-09-03T11:45:15"
-modified: "2026-09-12T06:53:29"
+modified: "2026-12-21T05:33:27"
 slug: "the-shape-beneath-the-music"
 url: "https://manuherran.com/the-shape-beneath-the-music/"
 wordpress_id: 6731
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: []
+tags: ["Communication"]
+featured_image: "guitar.png"
 excerpt: "[Versión en español] Can we map minimal musical patterns, better understand their effects, and explore regions that remain relatively underused? A personal exploration of recurring …"
 ---
 

@@ -1,13 +1,13 @@
 ---
 title: "Coronavirus SARS-CoV-2 (COVID-19)"
 date: "2020-03-03T23:01:30"
-modified: "2026-12-13T01:16:25"
+modified: "2026-12-21T05:34:14"
 slug: "coronavirus"
 url: "https://manuherran.com/coronavirus/"
 wordpress_id: 3147
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Offtopic"]
 featured_image: "2019-nCoV-CDC-23311-e1583793728914.png"
 excerpt: "Automatic translation into english Primera versión 3/marzo/2020. Actualizado 14/marzo/2020. Índice: Resumen de la situación en el mundo Antes de contraer el virus. Cosas que puedes …"
 ---

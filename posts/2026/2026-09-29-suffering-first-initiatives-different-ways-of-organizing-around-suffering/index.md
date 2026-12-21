@@ -1,13 +1,14 @@
 ---
 title: "Suffering-First Initiatives. Different Ways of Organizing Around Suffering"
 date: "2026-09-29T04:27:41"
-modified: "2026-12-13T12:09:08"
+modified: "2026-12-21T05:31:45"
 slug: "suffering-first-initiatives-different-ways-of-organizing-around-suffering"
 url: "https://manuherran.com/suffering-first-initiatives-different-ways-of-organizing-around-suffering/"
 wordpress_id: 6863
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Axiology", "Communication", "Suffering Focused Ethics"]
+featured_image: "cabecera-iniciativas-blanco.png"
 excerpt: "Versión en Español Version française There is a relatively small but diverse set of people, projects, and organizations that share an especially strong concern with suffering. …"
 ---
 

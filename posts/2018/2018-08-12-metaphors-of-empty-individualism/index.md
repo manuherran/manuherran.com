@@ -1,13 +1,13 @@
 ---
 title: "Metaphors of empty individualism"
 date: "2018-08-12T05:57:16"
-modified: "2026-12-13T01:18:55"
+modified: "2026-12-21T05:34:07"
 slug: "metaphors-of-empty-individualism"
 url: "https://manuherran.com/metaphors-of-empty-individualism/"
 wordpress_id: 4388
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: []
+tags: ["Sentience models"]
 featured_image: "ants-and-plants.jpg"
 excerpt: "Versión en Español Video games and simulations The sequential processing of single-processor computers (or non-parallel algorithms in general, which only have one thread of execution) …"
 ---

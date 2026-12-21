@@ -1,13 +1,14 @@
 ---
 title: "Different ways to prevent or reduce suffering"
 date: "2022-04-06T18:22:05"
-modified: "2026-12-13T01:15:41"
+modified: "2026-12-21T05:33:10"
 slug: "different-ways-to-prevent-or-reduce-suffering"
 url: "https://manuherran.com/different-ways-to-prevent-or-reduce-suffering/"
 wordpress_id: 5009
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: []
+tags: ["Reducing Suffering", "Suffering Focused Ethics"]
+featured_image: "cabecera-formas-de-reducir.png"
 excerpt: "Versión en Español In this text I try to schematically conceptualize all possible possible ways to prevent or reduce suffering. In what follows, “suffering”, “pain” …"
 ---
 

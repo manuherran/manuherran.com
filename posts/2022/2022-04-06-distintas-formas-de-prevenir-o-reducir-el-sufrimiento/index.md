@@ -1,13 +1,14 @@
 ---
 title: "Distintas formas de prevenir o reducir el sufrimiento"
 date: "2022-04-06T10:43:37"
-modified: "2023-02-13T18:27:10"
+modified: "2026-12-21T05:33:11"
 slug: "distintas-formas-de-prevenir-o-reducir-el-sufrimiento"
 url: "https://manuherran.com/distintas-formas-de-prevenir-o-reducir-el-sufrimiento/"
 wordpress_id: 4737
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Reducing Suffering", "Suffering Focused Ethics"]
+featured_image: "cabecera-formas-de-reducir.png"
 excerpt: "English version En este texto trato de conceptualizar esquemáticamente todas las posibles posibles formas de prevenir o reducir el sufrimiento. En lo que sigue se …"
 ---
 

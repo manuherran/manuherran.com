@@ -1,13 +1,14 @@
 ---
 title: "Razonando con analogías y palitos de café: ¿los robots pueden sentir?"
 date: "2018-10-31T16:41:06"
-modified: "2019-12-01T08:24:04"
+modified: "2026-12-21T06:26:47"
 slug: "razonando-con-analogias-y-palitos-de-cafe-los-robots-pueden-sentir"
 url: "https://manuherran.com/razonando-con-analogias-y-palitos-de-cafe-los-robots-pueden-sentir/"
 wordpress_id: 747
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: ["Sentience in machines"]
+tags: ["Epistemology", "Sentience in machines"]
+featured_image: "cabecera-casa-de-palitos.png"
 excerpt: "English version 1. La experiencia del rojizo la obtenemos a partir de luz de longitud de onda de unos 660 nanómetros. Esto no quiere decir …"
 ---
 

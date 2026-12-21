@@ -1,13 +1,13 @@
 ---
 title: "Teorías de la sintiencia: una charla con Magnus Vinding"
 date: "2020-02-26T08:56:58"
-modified: "2021-01-05T06:52:57"
+modified: "2026-12-21T05:34:04"
 slug: "teorias-de-la-sintiencia-una-charla-con-magnus-vinding"
 url: "https://manuherran.com/teorias-de-la-sintiencia-una-charla-con-magnus-vinding/"
 wordpress_id: 2973
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Sentience models"]
 featured_image: "picc21.jpg"
 excerpt: "English version Manu Herrán: Comencemos por el principio. Usaré la palabra sintiencia para las experiencias de sufrimiento y disfrute, y conciencia para las experiencias subjetivas …"
 ---

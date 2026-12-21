@@ -1,13 +1,14 @@
 ---
 title: "Metáforas del Individualismo Abierto"
 date: "2018-06-06T17:25:52"
-modified: "2020-09-28T06:00:05"
+modified: "2026-12-21T04:07:26"
 slug: "metaforas-del-individualismo-abierto"
 url: "https://manuherran.com/metaforas-del-individualismo-abierto/"
 wordpress_id: 557
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Sentience models"]
+featured_image: "La-gota-y-el-mar-simbolismo-sufi.png"
 excerpt: "English version 1. La gota y el mar (simbolismo sufi)   Fuente: Platonismo sentiente y Simetría entre emergentismo e inmersionismo     2. Las islas …"
 ---
 

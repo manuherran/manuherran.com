@@ -1,13 +1,13 @@
 ---
 title: "El principio de la farola encendida"
 date: "2017-11-30T11:06:53"
-modified: "2023-06-15T17:41:06"
+modified: "2026-12-21T06:27:03"
 slug: "el-principio-de-la-farola-encendida"
 url: "https://manuherran.com/el-principio-de-la-farola-encendida/"
 wordpress_id: 2543
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: ["Optimization", "Scientific Methods"]
+tags: ["Epistemology", "Optimization", "Scientific Methods"]
 featured_image: "El-efecto-de-la-farola-encendida.png"
 excerpt: "“Las cosas que vemos son las mismas que hay en nosotros” –Hermann Hesse (Demián) English version La mayoría de los argumentos que se emplean para …"
 ---

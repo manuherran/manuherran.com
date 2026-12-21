@@ -1,13 +1,14 @@
 ---
 title: "An example of simulation of theories of sentience"
 date: "2018-10-25T15:35:38"
-modified: "2019-11-23T20:36:49"
+modified: "2026-12-21T04:35:08"
 slug: "an-example-of-simulation-of-theories-of-sintience"
 url: "https://manuherran.com/an-example-of-simulation-of-theories-of-sintience/"
 wordpress_id: 720
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Simulating Sentience"]
+featured_image: "particles-cabecera.png"
 excerpt: "Versión en español Simulating supernatural particles we can obtain a better understanding of theories about sentience, using the different configurations of the simulation to describe …"
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "¿Por qué es moralmente relevante la sintiencia de las máquinas?"
 date: "2019-09-15T04:25:11"
-modified: "2019-11-23T06:02:31"
+modified: "2026-12-21T05:38:09"
 slug: "por-que-es-moralmente-relevante-la-sintiencia-de-las-maquinas"
 url: "https://manuherran.com/por-que-es-moralmente-relevante-la-sintiencia-de-las-maquinas/"
 wordpress_id: 1287
@@ -20,7 +20,7 @@ Hay al menos dos formas de descubrir si las máquinas son sintientes. Una de ell
 
 La segunda es emplear las teorías de la sintiencia. ¿En cuál o cuales creemos? ¿Y que dicen acerca de la sintiencia en máquinas? En este articulo me centro en este segundo enfoque.
 
-En ambos casos es razonable considerar muy seriamente la posibilidad de una futura catástrofe moral con relación al sufrimiento de las máquinas.
+En ambos casos es razonable considerar muy seriamente la posibilidad de una [futura catástrofe moral](https://enrichingscenarios.org/es/escenarios/el-grito-copiado/) con relación al sufrimiento de las máquinas.
 
 **¿Quiénes son los seres moralmente relevantes?**
 

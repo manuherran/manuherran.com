@@ -1,13 +1,14 @@
 ---
 title: "Hypotesis: Subjectivity is neither created nor destroyed only revealed"
 date: "2015-09-05T12:38:22"
-modified: "2020-09-05T12:42:55"
+modified: "2026-12-21T05:32:52"
 slug: "hypotesis-subjectivity-is-neither-created-nor-destroyed-only-revealed"
 url: "https://manuherran.com/hypotesis-subjectivity-is-neither-created-nor-destroyed-only-revealed/"
 wordpress_id: 4320
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Sentience models"]
+featured_image: "cabecera-el-velo.png"
 excerpt: "Versión en Español Democritus wants to know first of all why the Good Lord created Ahriman. It’s a good question, that my grandfather answered once …"
 ---
 

@@ -1,13 +1,14 @@
 ---
 title: "Why are some sweeping generalizations more acceptable than others?"
 date: "2026-09-14T06:18:12"
-modified: "2026-12-13T01:14:25"
+modified: "2026-12-21T05:31:53"
 slug: "why-are-some-sweeping-generalizations-more-acceptable-than-others"
 url: "https://manuherran.com/why-are-some-sweeping-generalizations-more-acceptable-than-others/"
 wordpress_id: 6670
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Communication"]
+featured_image: "cabecera-generalizaciones-blanco.png"
 excerpt: "Tolerance, Taboo, and the Changing Dynamics of Power [Versión en español] In a broadly environmental and rhetorical context, someone can say that “humanity is a …"
 ---
 

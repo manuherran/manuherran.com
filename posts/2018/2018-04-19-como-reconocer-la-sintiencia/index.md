@@ -1,13 +1,14 @@
 ---
 title: "¿Cómo reconocer la sintiencia?"
 date: "2018-04-19T03:43:20"
-modified: "2026-12-13T01:19:21"
+modified: "2026-12-21T06:26:54"
 slug: "como-reconocer-la-sintiencia"
 url: "https://manuherran.com/como-reconocer-la-sintiencia/"
 wordpress_id: 50
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: ["Reducing Suffering", "Scientific Methods", "Sentience in machines", "Sentience models", "Suffering Focused Ethics", "Understanding Sentience"]
+tags: ["Epistemology", "Reducing Suffering", "Scientific Methods", "Sentience in machines", "Sentience models", "Suffering Focused Ethics", "Understanding Sentience"]
+featured_image: "yo-siento-cabecera.png"
 excerpt: "La maoría de los argumentos que se emplean para reconocer la sintiencia están basados en algún tipo de “parecido” o “cercanía” con uno mismo: mismo aspecto, mismo comportamiento, parecido o cercanía genética / evolutiva, misma utilidad, misma necesidad. Todos son “parecidos”. Así es cómo reconocemos, de hecho, la sintiencia en otros seres. ¿Por qué lo hacemos así? La respuesta está en “el principio de la farola encendida”. Lo hacemos así porque podemos hacerlo así. Si hemos perdido las llaves en la calle, de noche, las buscamos donde hay luz, porque donde hay luz, podemos ver. Esto no quiere decir que debajo de la farola sea el lugar más probable donde estén las llaves. En cambio, debajo de la farola es el lugar más probable donde podremos encontrar las llaves."
 ---
 

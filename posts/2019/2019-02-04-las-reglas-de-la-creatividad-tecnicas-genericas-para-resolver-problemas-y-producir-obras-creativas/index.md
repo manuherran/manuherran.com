@@ -1,13 +1,14 @@
 ---
 title: "Las reglas de la creatividad: técnicas genéricas para resolver problemas y producir obras creativas"
 date: "2019-02-04T04:28:26"
-modified: "2026-12-13T01:18:02"
+modified: "2026-12-21T05:32:29"
 slug: "las-reglas-de-la-creatividad-tecnicas-genericas-para-resolver-problemas-y-producir-obras-creativas"
 url: "https://manuherran.com/las-reglas-de-la-creatividad-tecnicas-genericas-para-resolver-problemas-y-producir-obras-creativas/"
 wordpress_id: 429
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Scientific Methods"]
+featured_image: "cabecera-reglas-creatividad.png"
 excerpt: "English version ¿Existen reglas para la creatividad? ¿Acaso no es esto una paradoja? No, no es una paradoja. Existen reglas, procedimientos, trucos y métodos para …"
 ---
 

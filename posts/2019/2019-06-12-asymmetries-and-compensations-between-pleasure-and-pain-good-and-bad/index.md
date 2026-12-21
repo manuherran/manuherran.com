@@ -1,13 +1,13 @@
 ---
 title: "Asymmetries and compensations between pleasure and pain, good and bad"
 date: "2019-06-12T19:43:28"
-modified: "2026-12-13T01:22:16"
+modified: "2026-12-21T06:27:11"
 slug: "asymmetries-and-compensations-between-pleasure-and-pain-good-and-bad"
 url: "https://manuherran.com/asymmetries-and-compensations-between-pleasure-and-pain-good-and-bad/"
 wordpress_id: 1767
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: ["Happiness", "Maps on Sentience", "Negative Utilitarianism", "Reducing Suffering", "Suffering Focused Ethics"]
+tags: ["Axiology", "Happiness", "Maps on Sentience", "Negative Utilitarianism", "Reducing Suffering", "Suffering Focused Ethics"]
 featured_image: "Asymmetries-and-compensations-between-pleasure-and-pain.png"
 excerpt: "Versión en español Summary of asymmetries between good and bad (relative to sentient beings as we know them) There are more laws that punish than …"
 ---

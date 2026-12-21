@@ -1,13 +1,14 @@
 ---
 title: "El sándwich de una sola capa"
 date: "2025-12-23T12:07:28"
-modified: "2026-12-13T01:14:56"
+modified: "2026-12-21T06:15:36"
 slug: "el-sandwich-de-una-sola-capa"
 url: "https://manuherran.com/el-sandwich-de-una-sola-capa/"
 wordpress_id: 6483
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: ["Communication", "Scientific Methods"]
+tags: ["Communication", "Epistemology", "Scientific Methods"]
+featured_image: "cabecera-sandwich-una-capa-blanco.png"
 excerpt: "English version Una técnica de comunicación para avanzar epistemológicamente cuando tener razón no sirve 1. Cuando el camino directo deja de funcionar Existe una intuición …"
 ---
 

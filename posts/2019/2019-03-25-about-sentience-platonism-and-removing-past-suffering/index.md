@@ -1,7 +1,7 @@
 ---
 title: "About Sentience Platonism and removing past suffering"
 date: "2019-03-25T12:58:43"
-modified: "2024-10-02T05:28:46"
+modified: "2026-12-21T05:38:02"
 slug: "about-sentience-platonism-and-removing-past-suffering"
 url: "https://manuherran.com/about-sentience-platonism-and-removing-past-suffering/"
 wordpress_id: 1249
@@ -24,6 +24,6 @@ This model is not intuitive (as a lot of things that are true but not intuitive)
 
 Sentience Platonism can be reinforced by the idea that perhaps we live in a simulation and beings may be “instantiated” from an ideal object, in the same way as “instances” of software objects in “Object-Oriented Programming“.
 
-If there were any way to eliminate the suffering of the past it would be under a paradigm like this. Reducing the suffering of the past is a little less implausible that it sounds. Under [eternalism](https://en.wikipedia.org/wiki/Eternalism_(philosophy_of_time)), past experiences are as real as present experiences. The bad news is that under this approach, past suffering experiences are real, like if they were happening now. The good news is that if they are real, we can act on them.
+If there were [any way to eliminate the suffering of the past](https://enrichingscenarios.org/scenarios/the-sodium-ion/) it would be under a paradigm like this. Reducing the suffering of the past is a little less implausible that it sounds. Under [eternalism](https://en.wikipedia.org/wiki/Eternalism_(philosophy_of_time)), past experiences are as real as present experiences. The bad news is that under this approach, past suffering experiences are real, like if they were happening now. The good news is that if they are real, we can act on them.
 
 The idea, therefore, is to make the past is “no more” rather than “never was”. To make past suffering “not real anymore” (thanks Vlastimil Vohánka).

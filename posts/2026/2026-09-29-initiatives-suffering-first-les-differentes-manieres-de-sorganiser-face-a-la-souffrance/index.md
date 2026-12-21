@@ -1,13 +1,14 @@
 ---
 title: "Initiatives Suffering First. Les différentes manières de s’organiser face à la souffrance"
 date: "2026-09-29T08:27:30"
-modified: "2026-12-13T12:09:09"
+modified: "2026-12-21T05:31:47"
 slug: "initiatives-suffering-first-les-differentes-manieres-de-sorganiser-face-a-la-souffrance"
 url: "https://manuherran.com/initiatives-suffering-first-les-differentes-manieres-de-sorganiser-face-a-la-souffrance/"
 wordpress_id: 6873
 author: "Manu Herrán"
 categories: ["Article", "Français"]
 tags: ["Axiology", "Reducing Suffering", "Suffering Focused Ethics"]
+featured_image: "cabecera-iniciativas-blanco.png"
 excerpt: "English version Versión en Español Il existe un ensemble relativement restreint mais diversifié de personnes, de projets et d’organisations qui partagent une préoccupation particulièrement forte …"
 ---
 

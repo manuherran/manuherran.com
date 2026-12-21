@@ -1,13 +1,14 @@
 ---
 title: "Why to focus on reducing intense suffering?"
 date: "2019-01-05T21:10:43"
-modified: "2020-12-23T21:14:14"
+modified: "2026-12-21T06:27:17"
 slug: "why-to-focus-on-reducing-intense-suffering"
 url: "https://manuherran.com/why-to-focus-on-reducing-intense-suffering/"
 wordpress_id: 837
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: ["Negative Utilitarianism", "Reducing Suffering", "Suffering Focused Ethics"]
+tags: ["Axiology", "Negative Utilitarianism", "Reducing Suffering", "Suffering Focused Ethics"]
+featured_image: "cabecera-balanza-asimetrica.png"
 excerpt: "English | Español | Pусский Why to focus on reducing intense suffering? First of all, suffering is bad, so reducing suffering is good (or less …"
 ---
 

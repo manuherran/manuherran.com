@@ -1,7 +1,7 @@
 ---
 title: "Sobre el platonismo de la sintiencia y la eliminación del sufrimiento del pasado"
 date: "2019-03-25T08:36:28"
-modified: "2024-10-02T05:29:03"
+modified: "2026-12-21T05:38:01"
 slug: "sobre-el-platonismo-de-la-sintiencia-y-la-eliminacion-del-sufrimiento-del-pasado"
 url: "https://manuherran.com/sobre-el-platonismo-de-la-sintiencia-y-la-eliminacion-del-sufrimiento-del-pasado/"
 wordpress_id: 4584
@@ -24,6 +24,6 @@ Este modelo no es intuitivo (muchas cosas son ciertas pero no intuitivas) pero e
 
 El platonismo de la sintiencia puede ser reforzado por la idea de que quizás vivimos en una simulación y los seres pueden ser “instanciados” de un objeto ideal, de la misma manera que las “instancias” de objetos de software en “Programación Orientada a Objetos”.
 
-Si hubiera alguna forma de eliminar el sufrimiento del pasado, sería bajo un paradigma como este. Reducir el sufrimiento del pasado es un poco menos inverosímil de lo que parece. Bajo el [Eternalismo](https://es.wikipedia.org/wiki/Eternalismo), las experiencias pasadas son tan reales como las experiencias actuales. La mala noticia es que, bajo este enfoque, las experiencias de sufrimiento pasadas son reales, como si estuvieran sucediendo ahora. La buena noticia es que si son reales, podemos actuar sobre ellos.
+Si hubiera [alguna forma de eliminar el sufrimiento del pasado](https://enrichingscenarios.org/es/escenarios/el-ion-de-sodio/), sería bajo un paradigma como este. Reducir el sufrimiento del pasado es un poco menos inverosímil de lo que parece. Bajo el [Eternalismo](https://es.wikipedia.org/wiki/Eternalismo), las experiencias pasadas son tan reales como las experiencias actuales. La mala noticia es que, bajo este enfoque, las experiencias de sufrimiento pasadas son reales, como si estuvieran sucediendo ahora. La buena noticia es que si son reales, podemos actuar sobre ellos.
 
 La idea, por tanto, es hacer que el pasado sea “nunca más” en lugar de “nunca ocurrió”. Hacer que el sufrimiento pasado “ya no sea real” (gracias Vlastimil Vohánka).

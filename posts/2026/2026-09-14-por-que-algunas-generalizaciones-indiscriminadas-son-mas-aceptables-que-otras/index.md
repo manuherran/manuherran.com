@@ -1,13 +1,14 @@
 ---
 title: "¿Por qué algunas generalizaciones indiscriminadas son más aceptables que otras?"
 date: "2026-09-14T06:12:42"
-modified: "2026-12-13T01:14:29"
+modified: "2026-12-21T05:31:52"
 slug: "por-que-algunas-generalizaciones-indiscriminadas-son-mas-aceptables-que-otras"
 url: "https://manuherran.com/por-que-algunas-generalizaciones-indiscriminadas-son-mas-aceptables-que-otras/"
 wordpress_id: 6672
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Communication"]
+featured_image: "cabecera-generalizaciones-blanco.png"
 excerpt: "Tolerancia, tabú y dinámicas cambiantes del poder [English version] En un contexto ampliamente ecologista y retórico, alguien puede afirmar que «la humanidad es un cáncer …"
 ---
 

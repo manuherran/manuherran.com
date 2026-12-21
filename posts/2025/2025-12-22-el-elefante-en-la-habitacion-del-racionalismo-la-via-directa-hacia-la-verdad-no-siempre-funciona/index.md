@@ -1,13 +1,14 @@
 ---
 title: "El elefante en la habitación del racionalismo: la vía directa hacia la verdad no siempre funciona"
 date: "2025-12-22T05:33:20"
-modified: "2026-01-06T10:42:56"
+modified: "2026-12-21T06:15:40"
 slug: "el-elefante-en-la-habitacion-del-racionalismo-la-via-directa-hacia-la-verdad-no-siempre-funciona"
 url: "https://manuherran.com/el-elefante-en-la-habitacion-del-racionalismo-la-via-directa-hacia-la-verdad-no-siempre-funciona/"
 wordpress_id: 6473
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: ["Communication", "Scientific Methods"]
+tags: ["Communication", "Epistemology", "Scientific Methods"]
+featured_image: "cabecera-elefante-blanco.png"
 excerpt: "English version Comunicación literal, caminos indirectos y sesgo de confirmación La comunicación literal, precisa y explícita es una excelente tecnología intelectual. Permite desacuerdos claros, facilita …"
 ---
 

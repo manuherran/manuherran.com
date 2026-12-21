@@ -1,13 +1,13 @@
 ---
 title: "Asimetrías y compensaciones entre placer y dolor, lo bueno y lo malo"
 date: "2019-06-12T19:43:26"
-modified: "2026-12-13T01:22:22"
+modified: "2026-12-21T06:27:13"
 slug: "asimetrias-y-compensaciones-entre-placer-y-dolor-lo-bueno-y-lo-malo"
 url: "https://manuherran.com/asimetrias-y-compensaciones-entre-placer-y-dolor-lo-bueno-y-lo-malo/"
 wordpress_id: 1765
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: ["Happiness", "Maps on Sentience", "Negative Utilitarianism", "Reducing Suffering", "Suffering Focused Ethics"]
+tags: ["Axiology", "Happiness", "Maps on Sentience", "Negative Utilitarianism", "Reducing Suffering", "Suffering Focused Ethics"]
 featured_image: "Asimetrías-y-compensaciones-entre-placer-y-dolor.png"
 excerpt: "English version Resumen de asimetrías entre lo bueno y lo malo (relativas a los seres que sienten tal como los conocemos) Hay más leyes que …"
 ---

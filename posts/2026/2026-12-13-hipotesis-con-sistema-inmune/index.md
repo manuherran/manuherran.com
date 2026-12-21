@@ -1,13 +1,14 @@
 ---
 title: "Hipótesis con sistema inmune: cuando la objeción se presenta como confirmación"
 date: "2026-12-13T00:36:56"
-modified: "2026-12-15T11:10:58"
+modified: "2026-12-21T06:13:07"
 slug: "hipotesis-con-sistema-inmune"
 url: "https://manuherran.com/hipotesis-con-sistema-inmune/"
 wordpress_id: 7087
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Communication", "Epistemology", "Scientific Methods"]
+featured_image: "cabecera-sistema-inmune-blanco.png"
 excerpt: "English version «Si aceptas mi tesis, tengo razón; si la rechazas, tu rechazo demuestra precisamente el mecanismo que describe mi tesis». ¿Qué tienen en común …"
 ---
 

@@ -1,13 +1,14 @@
 ---
 title: "Explicación de la metáfora de la radio en la descripción de la Realidad y la subjetividad"
 date: "2014-12-30T12:08:32"
-modified: "2022-04-20T15:38:07"
+modified: "2026-12-21T04:35:10"
 slug: "explicacion-de-la-metafora-de-la-radio-en-la-descripcion-de-la-realidad-y-la-subjetividad"
 url: "https://manuherran.com/explicacion-de-la-metafora-de-la-radio-en-la-descripcion-de-la-realidad-y-la-subjetividad/"
 wordpress_id: 267
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Sentience models"]
+featured_image: "radio-cabecera.png"
 excerpt: "Aparentemente, unos y otros somos personas diferentes, que nacemos y morimos. Sin embargo, es más lógico pensar que todos somos un único ser, que no …"
 ---
 

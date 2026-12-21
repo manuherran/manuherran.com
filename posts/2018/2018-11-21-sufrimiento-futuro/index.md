@@ -1,7 +1,7 @@
 ---
 title: "Sufrimiento futuro"
 date: "2018-11-21T11:35:05"
-modified: "2020-08-02T10:30:44"
+modified: "2026-12-21T05:38:03"
 slug: "sufrimiento-futuro"
 url: "https://manuherran.com/sufrimiento-futuro/"
 wordpress_id: 1095
@@ -30,7 +30,7 @@ En cualquier caso, esto difícilmente podrá hacerse creando o manteniendo seres
 
 Por supuesto, hay muchas cosas que no necesitan ser cambiadas ni desaparecer. Los mamíferos vertebrados con pelo, como los gatos, podrán seguir teniendo esa gracia, suavidad y espíritu juguetón. Los humanos podrán componer o disfrutar de sinfonías, o del fútbol, o de la expresión artística de cualquier tipo. El amor y la belleza, en todas sus formas, podrá seguir existiendo como hasta ahora. Lo que no podrá existir en un mundo feliz es el sufrimiento, el asesinato, la tortura, el odio, la envidia, etc.
 
-Siendo muy pesimistas, los seres humanos también podrían crear cantidades astronómicas de valor negativo en el futuro, en astronómicas granjas industriales de seres biológicos húmedos que sufren por todo el universo, o en un número astronómico de subrutinas, convirtiendo la materia seca del universo en agonizantes cerebros secos, hechos de arena, plástico y metal.
+Siendo muy pesimistas, los seres humanos también podrían crear cantidades astronómicas de valor negativo en el futuro, en astronómicas granjas industriales de seres biológicos húmedos que sufren por todo el universo, o en un [número astronómico de subrutinas](https://enrichingscenarios.org/es/escenarios/el-grito-copiado/), convirtiendo la materia seca del universo en agonizantes cerebros secos, hechos de arena, plástico y metal.
 
 En resumen, la situación actual es negativa, pero aún no es astronómicamente negativa, y los humanos podrían:
 

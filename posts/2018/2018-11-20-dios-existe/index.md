@@ -1,13 +1,14 @@
 ---
 title: "¿Dios existe?"
 date: "2018-11-20T09:39:54"
-modified: "2023-06-15T15:47:48"
+modified: "2026-12-21T05:32:30"
 slug: "dios-existe"
 url: "https://manuherran.com/dios-existe/"
 wordpress_id: 770
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Effective Altruism", "Reducing Suffering"]
+featured_image: "cabecera-dios-existe.png"
 excerpt: "English version “Ciertamente, una deidad que crea seres vivos para torturarlos debe ser, por definición, perfectamente maligna. Dicho de otro modo, el Sabio Señor no …"
 ---
 

@@ -1,13 +1,14 @@
 ---
 title: "Dan Geinster’s texts"
 date: "2022-04-06T09:57:11"
-modified: "2022-04-06T09:57:11"
+modified: "2026-12-21T05:34:08"
 slug: "dan-geinsters-texts"
 url: "https://manuherran.com/dan-geinsters-texts/"
 wordpress_id: 4637
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: []
+tags: ["Negative Utilitarianism", "Reducing Suffering"]
+featured_image: "NEG.gif"
 excerpt: "Negative Utilitarianism – A Manifesto by Dan Source: web.archive.org (Published here in order to preserve it, since the original website is not working) The doctrine …"
 ---
 

@@ -1,13 +1,14 @@
 ---
 title: "¿Qué puedo hacer para prevenir el sufrimiento intenso?"
 date: "2020-05-05T06:42:22"
-modified: "2023-07-30T09:09:44"
+modified: "2026-12-21T05:33:16"
 slug: "que-puedo-hacer-para-prevenir-el-sufrimiento-intenso"
 url: "https://manuherran.com/que-puedo-hacer-para-prevenir-el-sufrimiento-intenso/"
 wordpress_id: 3571
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Reducing Suffering", "Suffering Focused Ethics"]
+featured_image: "cabecera-parar-la-caida.png"
 excerpt: "English version Relacionado: ¿Qué puedo hacer para prevenir mi propio sufrimiento intenso? Estas son algunas cosas que podemos hacer para prevenir el sufrimiento intenso: Tomar …"
 ---
 

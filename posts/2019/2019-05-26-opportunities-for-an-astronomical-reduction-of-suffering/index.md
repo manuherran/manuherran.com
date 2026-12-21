@@ -1,7 +1,7 @@
 ---
 title: "Opportunities for an astronomical reduction of suffering"
 date: "2019-05-26T06:29:26"
-modified: "2026-12-13T01:17:39"
+modified: "2026-12-21T05:38:00"
 slug: "opportunities-for-an-astronomical-reduction-of-suffering"
 url: "https://manuherran.com/opportunities-for-an-astronomical-reduction-of-suffering/"
 wordpress_id: 1503
@@ -24,12 +24,12 @@ I insist that the only criterion to appear on this list is that the project or i
 2. That we develop a technology that allows us to eliminate suffering, such as those proposed by [David Pearce](https://en.wikipedia.org/wiki/David_Pearce_(philosopher)) related to genetics and neuroscience (actually, I think this is an option within the previous point) [2].
 3. That we discover some mechanism to act reducing the suffering in the multiverse (in other universes); or in our universe, but thanks to the multiverse [3].
 4. That there is some kind of multilevel reality, like [The Simulation Argument](https://www.simulation-argument.com/) and that we can act on that higher level [4].
-5. That digital sentience is a reality (suffering in software, suffering subroutines, reinforcement learning suffering), and we can somehow prevent this suffering (and in a way very related to the first point of this list) [5].
+5. That [digital sentience](https://enrichingscenarios.org/scenarios/the-copied-scream/) is a reality (suffering in software, suffering subroutines, reinforcement learning suffering), and we can somehow prevent this suffering (and in a way very related to the first point of this list) [5].
 6. That there is some kind of suffering in physics, like that atoms feel (suffer) and that in turn, we can somehow reduce their suffering [6].
 7. That there is some kind of Sentience Platonism and that in turn, we can in some way act on that Platonic world eliminating suffering, perhaps instantaneously, forever and even maybe including the suffering of the past [7].
 8. That we discover that intense suffering does not exist or at least does not exist for a multitude of cases in which we believed that there existed, for example, the suffering of insects, non human animals, or machines [8].
 9. That we discover that intense suffering is not so relevant and/or that it can be compensated with great amounts of pleasure and satisfaction [9].
-10. That we discover some mechanism to act reducing the suffering of the past [10].
+10. That we discover some mechanism to [act reducing the suffering of the past](https://enrichingscenarios.org/scenarios/the-sodium-ion/) [10].
 
 Reducing the suffering of the past is a little less implausible that it sounds. Under [Eternalism](https://en.wikipedia.org/wiki/Eternalism_(philosophy_of_time)), past experiencies are as real as present experiences. The bad news is that under this approach, past suffering experiences are real, like if they were happening now. The good news is that if they are real, we can act on them.
 

@@ -1,13 +1,14 @@
 ---
 title: "Chicken and pigs burned and boiled alive in Europe and USA"
 date: "2020-08-22T06:12:59"
-modified: "2026-12-13T01:22:03"
+modified: "2026-12-21T05:32:22"
 slug: "chicken-and-pigs-burned-and-boiled-alive-in-europe-and-usa"
 url: "https://manuherran.com/chicken-and-pigs-burned-and-boiled-alive-in-europe-and-usa/"
 wordpress_id: 4141
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Suffering Focused Ethics"]
+featured_image: "cabecera-gallina-cerdo-vela.png"
 excerpt: "2013 – Nearly one million chickens and turkeys are boiled alive as well each year in U.S. slaughterhouses, often because fast-moving lines fail to kill …"
 ---
 

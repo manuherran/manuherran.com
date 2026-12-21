@@ -1,13 +1,14 @@
 ---
 title: "Five common mistakes in the interpretation of the concept of speciesism"
 date: "2017-04-23T07:41:58"
-modified: "2026-12-13T01:19:36"
+modified: "2026-12-21T04:08:14"
 slug: "five-common-mistakes-in-the-interpretation-of-the-concept-of-speciesism"
 url: "https://manuherran.com/five-common-mistakes-in-the-interpretation-of-the-concept-of-speciesism/"
 wordpress_id: 3520
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Suffering Focused Ethics"]
+featured_image: "Cinco-errores-comunes-en-la-interpretación-del-concepto-de-especismo.png"
 excerpt: "Versión en español Speciesism is a moral preference that discriminates (positively or negatively) beings of certain species by the simple fact of belonging to that …"
 ---
 

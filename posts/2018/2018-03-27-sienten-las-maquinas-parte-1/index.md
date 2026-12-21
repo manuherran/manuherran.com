@@ -1,13 +1,14 @@
 ---
 title: "¿Sienten las máquinas? (Parte 1)"
 date: "2018-03-27T19:37:54"
-modified: "2019-11-23T16:21:02"
+modified: "2026-12-21T05:32:41"
 slug: "sienten-las-maquinas-parte-1"
 url: "https://manuherran.com/sienten-las-maquinas-parte-1/"
 wordpress_id: 474
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Sentience in machines"]
+featured_image: "cabecera-sienten-las-maquinas.png"
 excerpt: "¿Sienten las máquinas? Esta es la pregunta que he tratado de responder en la charla coloquio que di en el Grado en Diseño y Gestión …"
 ---
 

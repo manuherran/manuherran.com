@@ -1,13 +1,14 @@
 ---
 title: "Un mapa de las teorías metafísicas de la sintiencia"
 date: "2018-10-02T05:14:20"
-modified: "2026-12-13T01:18:50"
+modified: "2026-12-21T05:32:40"
 slug: "un-mapa-de-las-teorias-metafisicas-de-la-sintiencia"
 url: "https://manuherran.com/un-mapa-de-las-teorias-metafisicas-de-la-sintiencia/"
 wordpress_id: 531
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Maps on Sentience"]
+featured_image: "cabecera-mapa-de-teorias.png"
 excerpt: "English version Ver también este otro mapa Mapa de alternativas existenciales de la experiencia sintiente Primera versión 16/12/2014 Casi sin excepción se asume que la …"
 ---
 

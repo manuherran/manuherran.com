@@ -1,13 +1,14 @@
 ---
 title: "Consecuencias sociales, políticas y económicas del COVID-19"
 date: "2020-04-01T03:45:21"
-modified: "2026-12-13T01:16:23"
+modified: "2026-12-21T05:34:12"
 slug: "consecuencias-sociales-politicas-y-economicas-del-covid-19"
 url: "https://manuherran.com/consecuencias-sociales-politicas-y-economicas-del-covid-19/"
 wordpress_id: 3411
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Offtopic"]
+featured_image: "cabecera-mundo-con-mascarilla.png"
 excerpt: "¿Cómo será el mundo a partir del COVID-19? Al principio de la crisis todavía podíamos pensar que en un par de meses todo volvería a …"
 ---
 

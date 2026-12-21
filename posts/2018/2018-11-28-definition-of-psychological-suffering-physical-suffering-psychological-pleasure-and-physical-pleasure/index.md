@@ -1,13 +1,14 @@
 ---
 title: "Definition of psychological suffering, physical suffering, psychological pleasure and physical pleasure"
 date: "2018-11-28T07:05:54"
-modified: "2025-03-02T10:36:03"
+modified: "2026-12-21T05:32:52"
 slug: "definition-of-psychological-suffering-physical-suffering-psychological-pleasure-and-physical-pleasure"
 url: "https://manuherran.com/definition-of-psychological-suffering-physical-suffering-psychological-pleasure-and-physical-pleasure/"
 wordpress_id: 780
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Reducing Suffering", "Understanding Sentience"]
+featured_image: "cabecera-matriz-dolor-placer.png"
 excerpt: "Versión en Español Software is sometimes defined as “everything that can be transmitted over a telephone line” (as opposed to hardware, which is everything that …"
 ---
 

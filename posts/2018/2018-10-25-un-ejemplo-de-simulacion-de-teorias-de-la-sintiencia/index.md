@@ -1,13 +1,14 @@
 ---
 title: "Un ejemplo de simulación de teorías de la sintiencia"
 date: "2018-10-25T19:30:52"
-modified: "2019-11-23T20:36:40"
+modified: "2026-12-21T04:34:22"
 slug: "un-ejemplo-de-simulacion-de-teorias-de-la-sintiencia"
 url: "https://manuherran.com/un-ejemplo-de-simulacion-de-teorias-de-la-sintiencia/"
 wordpress_id: 718
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Simulating Sentience"]
+featured_image: "particles-cabecera.png"
 excerpt: "English version Simulando partículas sobrenaturales podemos obtener un mejor entendimiento de las teorías sobre la sintiencia, empleando las distintas configuraciones de la simulación para describir …"
 ---
 

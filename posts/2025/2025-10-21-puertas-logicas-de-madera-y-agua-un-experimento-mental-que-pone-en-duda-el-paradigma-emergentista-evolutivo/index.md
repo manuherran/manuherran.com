@@ -1,13 +1,14 @@
 ---
 title: "Puertas lógicas de madera y agua: un experimento mental que pone en duda el paradigma emergentista evolutivo"
 date: "2025-10-21T09:26:18"
-modified: "2025-10-21T09:26:18"
+modified: "2026-12-21T05:33:54"
 slug: "puertas-logicas-de-madera-y-agua-un-experimento-mental-que-pone-en-duda-el-paradigma-emergentista-evolutivo"
 url: "https://manuherran.com/puertas-logicas-de-madera-y-agua-un-experimento-mental-que-pone-en-duda-el-paradigma-emergentista-evolutivo/"
 wordpress_id: 6468
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Sentience in machines", "Sentience models", "Understanding Sentience"]
+featured_image: "cabecera-madera-y-agua-blanco.png"
 excerpt: "Puertas lógicas de madera y agua: un experimento mental sobre la conciencia El investigador Andrés Gómez Emilsson propuso un experimento mental que pone en duda …"
 ---
 

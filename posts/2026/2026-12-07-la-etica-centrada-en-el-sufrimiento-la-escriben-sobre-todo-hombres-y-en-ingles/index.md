@@ -1,13 +1,14 @@
 ---
 title: "La ética centrada en el sufrimiento la escriben, sobre todo, hombres y en inglés"
 date: "2026-12-07T23:26:16"
-modified: "2026-12-16T22:32:01"
+modified: "2026-12-21T05:33:31"
 slug: "la-etica-centrada-en-el-sufrimiento-la-escriben-sobre-todo-hombres-y-en-ingles"
 url: "https://manuherran.com/la-etica-centrada-en-el-sufrimiento-la-escriben-sobre-todo-hombres-y-en-ingles/"
 wordpress_id: 7035
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Organizations", "Suffering Focused Ethics"]
+featured_image: "cabecera-censo-blanco.png"
 excerpt: "English version Resultados de un censo de quién produce y organiza la ética centrada en el sufrimiento. Estado a 7 de diciembre de 2026. Actualización …"
 ---
 

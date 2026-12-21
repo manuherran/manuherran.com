@@ -1,13 +1,13 @@
 ---
 title: "Estamos usando mal el símbolo igual"
 date: "2025-03-02T07:46:21"
-modified: "2026-12-03T08:08:46"
+modified: "2026-12-21T05:33:59"
 slug: "estamos-usando-mal-el-simbolo-igual"
 url: "https://manuherran.com/estamos-usando-mal-el-simbolo-igual/"
 wordpress_id: 6044
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Reducing Suffering"]
 featured_image: "equal.png"
 excerpt: "English version No creo que haya en este momento una sola nación que esté contemplando la reducción de su presupuesto militar. Puede que estemos al …"
 ---

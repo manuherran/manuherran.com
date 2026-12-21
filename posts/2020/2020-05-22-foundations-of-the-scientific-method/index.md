@@ -1,13 +1,13 @@
 ---
 title: "Foundations of the scientific method"
 date: "2020-05-22T07:31:06"
-modified: "2020-06-07T04:28:22"
+modified: "2026-12-21T06:17:02"
 slug: "foundations-of-the-scientific-method"
 url: "https://manuherran.com/foundations-of-the-scientific-method/"
 wordpress_id: 3786
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: []
+tags: ["Epistemology", "Scientific Methods"]
 featured_image: "Madame-Curie.png"
 excerpt: "Versión en Español Which are the foundations of the scientific method? In relation to the scientific method, a series of concepts are handled such as: …"
 ---

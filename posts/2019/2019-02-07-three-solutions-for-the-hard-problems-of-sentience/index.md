@@ -1,13 +1,14 @@
 ---
 title: "Three solutions for the hard problems of sentience"
 date: "2019-02-07T21:11:44"
-modified: "2020-01-09T07:58:30"
+modified: "2026-12-21T05:32:30"
 slug: "three-solutions-for-the-hard-problems-of-sentience"
 url: "https://manuherran.com/three-solutions-for-the-hard-problems-of-sentience/"
 wordpress_id: 985
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Sentience models"]
+featured_image: "cabecera-tres-llaves.png"
 excerpt: "Versión en español In meeting of the group of Altruismo Eficaz Madrid dedicated to the future of Artificial Sentience and its ethical considerations last 29/01/2019 we were …"
 ---
 

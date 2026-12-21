@@ -1,13 +1,14 @@
 ---
 title: "Definición de sufrimiento psicológico, sufrimiento físico, placer psicológico y placer físico"
 date: "2018-11-28T07:00:01"
-modified: "2025-03-02T10:35:51"
+modified: "2026-12-21T05:32:51"
 slug: "definicion-de-sufrimiento-psicologico-sufrimiento-fisico-placer-psicologico-y-placer-fisico"
 url: "https://manuherran.com/definicion-de-sufrimiento-psicologico-sufrimiento-fisico-placer-psicologico-y-placer-fisico/"
 wordpress_id: 778
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Reducing Suffering", "Understanding Sentience"]
+featured_image: "cabecera-matriz-dolor-placer.png"
 excerpt: "English version El software se define a veces como “todo aquello que puede ser transmitido por una línea telefónica” (en oposición al hardware, que es …"
 ---
 

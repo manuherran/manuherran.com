@@ -1,13 +1,14 @@
 ---
 title: "Humans needed"
 date: "2018-10-07T16:58:42"
-modified: "2026-12-07T06:39:52"
+modified: "2026-12-21T05:32:38"
 slug: "humans-needed"
 url: "https://manuherran.com/humans-needed/"
 wordpress_id: 704
 author: "Manu Herrán"
-categories: ["English", "Very short"]
+categories: ["Article", "English", "Very short"]
 tags: ["Offtopic"]
+featured_image: "cabecera-se-necesitan-humanos.png"
 excerpt: "Versión en español We must protect the future of humanity. Not because the net balance of the human lives is possitive (probably it’s not), and …"
 ---
 

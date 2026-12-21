@@ -1,13 +1,14 @@
 ---
 title: "Patrones, coherencia y los lugares extraños del sensocentrismo / sintiencismo"
 date: "2016-02-07T16:21:58"
-modified: "2026-12-02T20:45:14"
+modified: "2026-12-21T05:32:48"
 slug: "patrones-coherencia-y-los-lugares-extranos-del-sensocentrismo"
 url: "https://manuherran.com/patrones-coherencia-y-los-lugares-extranos-del-sensocentrismo/"
 wordpress_id: 274
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Suffering Focused Ethics"]
+featured_image: "cabecera-patrones.png"
 excerpt: "“El botón de la autodestrucción instantánea del Universo”, “Anestesiar y asesinar” o “La infidelidad jamás descubierta” son explicados ignorando la existencia de individuos en el …"
 ---
 

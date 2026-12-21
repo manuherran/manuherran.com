@@ -1,13 +1,14 @@
 ---
 title: "Benchmark filosófico de IA · Resultado 01"
 date: "2026-09-12T09:31:54"
-modified: "2026-09-12T09:34:24"
+modified: "2026-12-21T05:33:45"
 slug: "benchmark-filosofico-de-ia-·-resultado-01"
 url: "https://manuherran.com/benchmark-filosofico-de-ia-%c2%b7-resultado-01/"
 wordpress_id: 6760
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Artificial Intelligence", "Understanding Sentience"]
+featured_image: "cabecera-benchmark-blanco.png"
 excerpt: "Primera exploración no estructurada: creatividad conceptual y dimensiones latentes de la experiencia 23 de enero de 2026 · Registro retrospectivo · antecedente del benchmark Documento …"
 ---
 

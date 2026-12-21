@@ -1,13 +1,14 @@
 ---
 title: "Masters of the Nematollahi sufi order"
 date: "2007-08-07T08:34:08"
-modified: "2020-09-04T08:17:21"
+modified: "2026-12-21T05:32:50"
 slug: "masters-of-the-nematollahi-sufi-order"
 url: "https://manuherran.com/masters-of-the-nematollahi-sufi-order/"
 wordpress_id: 2031
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Offtopic"]
+featured_image: "cabecera-cadena-de-maestros.png"
 excerpt: "HTML version Source: 2005. Maestros de la Senda. Dr. Javad Nurbakhsh. Ed. Nur. Wikipedia nematollahi.org"
 ---
 

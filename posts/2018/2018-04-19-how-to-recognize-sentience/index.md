@@ -1,13 +1,14 @@
 ---
 title: "How to recognize sentience?"
 date: "2018-04-19T09:23:58"
-modified: "2026-12-02T15:00:41"
+modified: "2026-12-21T06:26:49"
 slug: "how-to-recognize-sentience"
 url: "https://manuherran.com/how-to-recognize-sentience/"
 wordpress_id: 63
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: ["Reducing Suffering", "Scientific Methods", "Sentience in machines", "Sentience models", "Suffering Focused Ethics", "Understanding Sentience"]
+tags: ["Epistemology", "Reducing Suffering", "Scientific Methods", "Sentience in machines", "Sentience models", "Suffering Focused Ethics", "Understanding Sentience"]
+featured_image: "I-do-feel.png"
 excerpt: "All the arguments are used to recognize sentience are based on some kind of “similarity” or “closeness” with oneself: same aspect, same behavior, genetic / evolutionary similarity or closeness, same utility, same necessity. All are “alike”. This is how we recognize, in fact, sentience in other beings. Why do we do it like this? The answer is in the “Street lamp principle”. We do so because we can do so. If we have lost the keys in the street, at night, first we look for them where there is light, because where there is light, we can see. This does not mean that underneath the streetlight is the most likely place where the keys are. Instead, under the streetlight it is the most likely place where we can find the keys."
 ---
 

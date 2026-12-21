@@ -1,13 +1,13 @@
 ---
 title: "¿Sobre quién recae la carga de la prueba?"
 date: "2022-03-09T00:44:06"
-modified: "2026-12-13T01:15:43"
+modified: "2026-12-21T06:16:13"
 slug: "sobre-quien-recae-la-carga-de-la-prueba"
 url: "https://manuherran.com/sobre-quien-recae-la-carga-de-la-prueba/"
 wordpress_id: 4711
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: ["Optimization", "Scientific Methods"]
+tags: ["Epistemology", "Optimization", "Scientific Methods"]
 featured_image: "nepal-kathmandu.jpg"
 excerpt: "Este texto requiere una definición de evidencia. Las ideas principales de este texto son las siguientes: Las tesis serias requieren evidencias, tanto si son afirmativas …"
 ---

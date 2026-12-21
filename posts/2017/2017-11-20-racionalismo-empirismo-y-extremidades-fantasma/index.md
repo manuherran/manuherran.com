@@ -1,13 +1,13 @@
 ---
 title: "Racionalismo, empirismo y extremidades fantasma"
 date: "2017-11-20T13:47:32"
-modified: "2023-09-25T10:34:30"
+modified: "2026-12-21T06:27:04"
 slug: "racionalismo-empirismo-y-extremidades-fantasma"
 url: "https://manuherran.com/racionalismo-empirismo-y-extremidades-fantasma/"
 wordpress_id: 389
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: ["Scientific Methods"]
+tags: ["Epistemology", "Scientific Methods"]
 featured_image: "racionalismo-empirismo.jpg"
 excerpt: "English version Apología del racionalismo… La epilepsia ha sido considerada históricamente la “enfermedad sagrada” por su relación con estados alterados de conciencia vinculados a una …"
 ---

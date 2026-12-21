@@ -1,13 +1,14 @@
 ---
 title: "Cómo funciona el mecanismo que ignora la sintiencia de los animales no humanos"
 date: "2016-09-04T08:14:24"
-modified: "2026-12-02T20:45:16"
+modified: "2026-12-21T05:32:46"
 slug: "como-funciona-el-mecanismo-que-ignora-la-sintiencia-de-los-animales-no-humanos"
 url: "https://manuherran.com/como-funciona-el-mecanismo-que-ignora-la-sintiencia-de-los-animales-no-humanos/"
 wordpress_id: 4309
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Reducing Suffering"]
+featured_image: "cabecera-circulos-de-cercania.png"
 excerpt: "English version ¿Cómo funciona el mecanismo que ignora la sintiencia de los animales no humanos?   Manuel de la Herrán Gascón Primera versión 2016 Última …"
 ---
 

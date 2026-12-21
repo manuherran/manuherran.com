@@ -1,13 +1,14 @@
 ---
 title: "Iniciativas Suffering First. Las distintas formas de organizarse frente al sufrimiento"
 date: "2026-09-29T03:01:59"
-modified: "2026-12-13T12:09:05"
+modified: "2026-12-21T05:31:42"
 slug: "iniciativas-suffering-first-las-distintas-formas-de-organizarse-frente-al-sufrimiento"
 url: "https://manuherran.com/iniciativas-suffering-first-las-distintas-formas-de-organizarse-frente-al-sufrimiento/"
 wordpress_id: 6852
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Axiology", "Reducing Suffering", "Suffering Focused Ethics"]
+featured_image: "cabecera-iniciativas-blanco.png"
 excerpt: "English version Version française Existe un conjunto relativamente pequeño pero diverso de personas, proyectos y organizaciones que comparten una preocupación especialmente intensa por el sufrimiento. …"
 ---
 

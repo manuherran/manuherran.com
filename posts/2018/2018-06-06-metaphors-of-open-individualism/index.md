@@ -1,13 +1,14 @@
 ---
 title: "Metaphors of Open Individualism"
 date: "2018-06-06T17:30:44"
-modified: "2020-09-28T06:02:52"
+modified: "2026-12-21T04:08:09"
 slug: "metaphors-of-open-individualism"
 url: "https://manuherran.com/metaphors-of-open-individualism/"
 wordpress_id: 539
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Sentience models"]
+featured_image: "The-drop-and-the-sea-sufi-symbolism.png"
 excerpt: "Versión en español 1. The drop and the sea (sufi symbolism) Source: Sentience platonism and Symmetry between emergentism and immersionism     2. The islands …"
 ---
 

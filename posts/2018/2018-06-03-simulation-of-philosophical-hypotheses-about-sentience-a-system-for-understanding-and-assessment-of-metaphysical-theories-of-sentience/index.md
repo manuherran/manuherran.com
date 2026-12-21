@@ -1,13 +1,14 @@
 ---
 title: "Simulation of philosophical hypotheses about sentience: a system for understanding and assessment of metaphysical theories of sentience"
 date: "2018-06-03T21:03:06"
-modified: "2026-12-13T01:19:13"
+modified: "2026-12-21T05:32:42"
 slug: "simulation-of-philosophical-hypotheses-about-sentience-a-system-for-understanding-and-assessment-of-metaphysical-theories-of-sentience"
 url: "https://manuherran.com/simulation-of-philosophical-hypotheses-about-sentience-a-system-for-understanding-and-assessment-of-metaphysical-theories-of-sentience/"
 wordpress_id: 521
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Simulating Sentience"]
+featured_image: "cabecera-automata-celular.png"
 excerpt: "Versión en español Sentience is a fact. We recognize the sentience in others because of their resemblance to us. But how can we know if …"
 ---
 

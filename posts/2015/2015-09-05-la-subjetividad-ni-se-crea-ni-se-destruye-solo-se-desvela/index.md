@@ -1,13 +1,14 @@
 ---
 title: "La subjetividad ni se crea ni se destruye, sólo se desvela"
 date: "2015-09-05T12:38:13"
-modified: "2020-09-05T12:43:38"
+modified: "2026-12-21T05:32:50"
 slug: "la-subjetividad-ni-se-crea-ni-se-destruye-solo-se-desvela"
 url: "https://manuherran.com/la-subjetividad-ni-se-crea-ni-se-destruye-solo-se-desvela/"
 wordpress_id: 4321
 author: "Manu Herrán"
 categories: ["Article", "Español"]
 tags: ["Sentience models"]
+featured_image: "cabecera-el-velo.png"
 excerpt: "English version Demócrito quiere saber en primer término por qué el Sabio Señor creó a Ariman. Es una buena pregunta, que mi abuelo respondió una …"
 ---
 

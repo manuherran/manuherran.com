@@ -1,13 +1,14 @@
 ---
 title: "Definiciones"
 date: "2019-04-14T16:48:25"
-modified: "2026-12-13T01:22:39"
+modified: "2026-12-21T05:34:17"
 slug: "definiciones"
 url: "https://manuherran.com/definiciones/"
 wordpress_id: 1280
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Axiology", "Sentience models"]
+featured_image: "cabecera-definiciones.png"
 excerpt: "Estoy moviendo estas definiciones a la página de Definitions Índice Agente moral – Androcentrismo – Animalismo – Antropocentrismo – Biocentrismo – Casos marginales – Consciencia …"
 ---
 

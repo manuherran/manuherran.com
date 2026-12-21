@@ -1,13 +1,14 @@
 ---
 title: "The marketplaces of the future"
 date: "2025-09-11T08:20:28"
-modified: "2025-09-11T08:29:31"
+modified: "2026-12-21T05:33:57"
 slug: "the-marketplaces-of-the-future"
 url: "https://manuherran.com/the-marketplaces-of-the-future/"
 wordpress_id: 6448
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: []
+tags: ["Artificial Intelligence", "Transhumanism"]
+featured_image: "cabecera-marketplaces-blanco.png"
 excerpt: "Versión en Español AI will make the communist wet dream come true: setting prices. Better yet, it will set up transactions. AI will tell you …"
 ---
 

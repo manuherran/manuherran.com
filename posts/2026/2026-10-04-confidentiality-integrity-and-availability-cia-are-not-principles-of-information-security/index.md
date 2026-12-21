@@ -1,13 +1,14 @@
 ---
 title: "Confidentiality, Integrity and Availability (CIA) Are Not Principles of Information Security"
 date: "2026-10-04T06:40:04"
-modified: "2026-12-13T01:14:16"
+modified: "2026-12-21T05:32:00"
 slug: "confidentiality-integrity-and-availability-cia-are-not-principles-of-information-security"
 url: "https://manuherran.com/confidentiality-integrity-and-availability-cia-are-not-principles-of-information-security/"
 wordpress_id: 6895
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Teaching"]
+featured_image: "cabecera-cid-blanco.png"
 excerpt: "The triad of Confidentiality, Integrity and Availability (CIA) is frequently described as the set of “fundamental principles” of information security. This characterization, although widespread in …"
 ---
 

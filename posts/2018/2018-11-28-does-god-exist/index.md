@@ -1,13 +1,14 @@
 ---
 title: "Does god exist?"
 date: "2018-11-28T06:52:35"
-modified: "2023-06-15T15:46:56"
+modified: "2026-12-21T05:32:32"
 slug: "does-god-exist"
 url: "https://manuherran.com/does-god-exist/"
 wordpress_id: 772
 author: "Manu Herrán"
 categories: ["Article", "English"]
 tags: ["Effective Altruism", "Reducing Suffering"]
+featured_image: "cabecera-dios-existe.png"
 excerpt: "Versión en Español “Certainly, a deity who creates living beings to torture them must, by definition, be perfectly evil. In other words, the Wise Lord …"
 ---
 

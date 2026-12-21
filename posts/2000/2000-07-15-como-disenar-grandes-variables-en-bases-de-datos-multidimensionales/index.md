@@ -1,13 +1,14 @@
 ---
 title: "Cómo diseñar grandes variables en bases de datos multidimensionales"
 date: "2000-07-15T08:17:30"
-modified: "2026-12-13T01:20:04"
+modified: "2026-12-21T05:34:21"
 slug: "como-disenar-grandes-variables-en-bases-de-datos-multidimensionales"
 url: "https://manuherran.com/como-disenar-grandes-variables-en-bases-de-datos-multidimensionales/"
 wordpress_id: 5162
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Optimization"]
+featured_image: "dim123.jpg"
 excerpt: "Jul 2000 Cómo diseñar grandes variables en bases de datos multidimensionales. (**) Revista Digital Universitaria, nº 1. Dirección General de Servicios de Cómputo Académico-UNAM. Ciudad …"
 ---
 

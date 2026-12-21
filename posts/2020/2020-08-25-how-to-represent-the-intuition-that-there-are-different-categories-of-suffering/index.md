@@ -1,13 +1,13 @@
 ---
 title: "How to represent the intuition that there are different categories of suffering?"
 date: "2020-08-25T18:56:56"
-modified: "2026-12-13T01:15:54"
+modified: "2026-12-21T06:27:07"
 slug: "how-to-represent-the-intuition-that-there-are-different-categories-of-suffering"
 url: "https://manuherran.com/how-to-represent-the-intuition-that-there-are-different-categories-of-suffering/"
 wordpress_id: 4178
 author: "Manu Herrán"
 categories: ["Article", "English"]
-tags: ["Negative Utilitarianism", "Suffering Focused Ethics"]
+tags: ["Axiology", "Negative Utilitarianism", "Suffering Focused Ethics"]
 featured_image: "pleasure-and-pain-scales-of-a-totally-different-nature.png"
 excerpt: "Versión en español Are the intuitions related to negative utilitarianism mathematically contradictory, absurd? No. What happens is that to represent these intuitions we need more …"
 ---

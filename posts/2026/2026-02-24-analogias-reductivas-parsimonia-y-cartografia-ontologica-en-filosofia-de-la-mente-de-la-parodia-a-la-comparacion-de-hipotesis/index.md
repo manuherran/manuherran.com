@@ -1,13 +1,14 @@
 ---
 title: "Crítica a la parodia del dualismo y otras cartografías ontológicas en filosofía de la mente"
 date: "2026-02-24T06:52:39"
-modified: "2026-09-12T07:01:39"
+modified: "2026-12-21T05:33:51"
 slug: "analogias-reductivas-parsimonia-y-cartografia-ontologica-en-filosofia-de-la-mente-de-la-parodia-a-la-comparacion-de-hipotesis"
 url: "https://manuherran.com/analogias-reductivas-parsimonia-y-cartografia-ontologica-en-filosofia-de-la-mente-de-la-parodia-a-la-comparacion-de-hipotesis/"
 wordpress_id: 6632
 author: "Manu Herrán"
 categories: ["Article", "Español"]
-tags: []
+tags: ["Ontology", "Sentience models", "Understanding Sentience"]
+featured_image: "cabecera-cartografia-ontologica-blanco.png"
 excerpt: "English version Analogías reductivas, parsimonia y cartografía ontológica en filosofía de la mente: de la parodia a la comparación de hipótesis Resumen En la discusión …"
 ---
 
